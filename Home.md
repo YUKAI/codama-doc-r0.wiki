@@ -1,4 +1,4 @@
-### codamaとは？
+## codamaとは？
 
 「codama（こだま）」とは、ユカイ工学株式会社（以下、ユカイ工学）と株式会社NTTドコモ（以下、ドコモ）が、XMOS Ltd（以下、XMOS)のボイス・プロセッサーを採用した音声対話開発キットです。
 
@@ -10,16 +10,16 @@
 
 本ドキュメントは「codama」のセットアップ方法、およびAPIを利用したサンプルプログラムの説明、「codama」をもっと活用するための各パラーメータの設定方法を説明します。
 
-### codamaの設定方法
+## codamaの設定方法
 
 codamaを利用するためにはRaspberry Piが必要です。codamaはRaspberry Pi標準の40PINに接続し作動します。ここではRaspberry Piの設定方法および、codamaの設定方法を説明します。
 
 * [Raspberry Piの設定ガイド](https://github.com/YUKAI/codama-doc-test/wiki/Raspberry-Pi-Setup)
 * [codamaの取り付けおよび設定ガイド](https://github.com/YUKAI/codama-doc-test/wiki/Codama-Setup)
 
-### APIを利用したサンプルプログラムの実行
+## APIを利用したサンプルプログラムの実行
 
 codamaを取り付けたRaspberryPiはNTTドコモが提供する[/project:SEBASTIEN/](https://dev.smt.docomo.ne.jp/?p=common_page&p_name=sebastien_teaser)を利用して音声による対話を実装することが可能です。
 
 
-### その他の設定
+## その他の設定
