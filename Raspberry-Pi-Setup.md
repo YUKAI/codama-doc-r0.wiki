@@ -1,8 +1,8 @@
-## Raspberry Piの設定ガイド
+# Raspberry Piの設定ガイド
 
 ここでは、codamaを利用するためのRaspberry Piの設定方法を順を追って説明します。
 
-### 必要なハードウェア
+## 必要なハードウェア
 1. Raspberry Pi 3 Model B+ 以上 (動作確認済) 
 2. Micro USB 電源ケーブル （Raspberry Pi接続用）
 3. Micro SD (必要最低用量16GB)
@@ -10,7 +10,7 @@
 5. HDMIケーブルとモニター
 6. インターネット環境 (有線 or 無線)
 
-### [前準備] Raspberry Piのbootイメージの作成 
+## [前準備] Raspberry Piのbootイメージの作成 
 
 この操作は、パソコンで行います。
 
@@ -18,7 +18,7 @@
 2. 最新の「RASPBIAN STRETCH WITH DESKTOP」のイメージを[こちら](https://www.raspberrypi.org/downloads/raspbian/)からダウンロードします。
 3. Etcherを利用して、SDカードにイメージを書き込みます。詳しい利用方法[こちら](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)を参考にしてください。
 
-### Raspberry Piの初期設定
+## Raspberry Piの初期設定
 
 Etcherでの書き込みが終了したらSDカードをパソコンから抜き取り、RaspberryPiにSDカード、USBキーボードとマウス、およびモニターと接続したHDMIケーブルを差し込み、MicroUSBケーブルを電源に差し込み起動します。
 
