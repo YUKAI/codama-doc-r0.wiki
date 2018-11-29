@@ -29,4 +29,4 @@ codamaを取り付けたRaspberryPiはNTTドコモが提供する[/project:SEBAS
 
 * [APIを利用したサンプルプログラムの実行](Sebastien_Sample)
 
-## 設定ツールについて
+## ツールについて
