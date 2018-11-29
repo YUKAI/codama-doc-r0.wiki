@@ -1,11 +1,153 @@
 # codamaの取り付けおよび設定ガイド
 
-## codamaの取り付け方法
+ここでは、以下の手順に従って、codamaの設定を行います。全ての手順が終了すると、ウェイク・アップ・ワードでcodamaを起動することができます。
+
+1. [codamaの取り付け](#put_codama)
+2. [初期設定](#i2s_i2c)
+3. [マイクゲインの設定](#setup_gain)
+4. [ウェイク・アップ・ワードの登録](#wake_up_word)
+5. [動作の確認](#execute)
+
+
+<a name="put_codama"></a>
+## 1.codamaの取り付け
 
 電源を切ったRaspberry Piにcodamaを接続します。Raspberry Piのピンヘッダーがcodamaのボードで完全に見えなくなるように、以下のように取り付けを行います。
 
+[画像に置き換えて下さい]
 
-## I2S/I2Cの設定
+<a name="i2s_i2c"></a>
+## 2.初期設定
 
+ここからはターミナルを利用して設定を行います。
 
+### ツールダウンロードと動作確認の準備
 
+* ツールをダウンロードするためのディレクトリの作成を行います。
+
+```
+$ mkdir ~/codama
+$ cd codama
+```
+
+* XMOS社が提供する Raspberry Pi 設定スクリプトをcloneします。
+
+```
+$ git clone https://github.com/xmos/vocalfusion-rpi-setup/
+```
+
+* ユーティリティとサンプルを含む以下のファイルをcloneします。
+
+```
+$ git clone https://https://github.com/YUKAI/codama-doc.git
+```
+
+* ユーティリティ実行のためのライブラリのダウンロードします。
+
+```
+$ sudo apt-get install libusb-1.0-0-dev
+$ sudo apt-get install libreadline-dev
+$ sudo apt-get install libncurses-dev
+```
+
+* 基本動作確認のためのツールをダウンロードします。
+
+```
+$ sudo apt-get –y install audacity 
+```
+
+### I2S/I2Cの設定
+
+codamaはI2S/I2Cを利用します。それらの設定を行います。
+
+* XMOS社が提供する設定スクリプトを実行します。
+
+```
+$ cd vocalfusion-rpi-setup/
+$ ./setup.sh vocalfusion
+```
+
+* 音声を録音する Sample Rate を 16KHzに変更する必要があるため、ホームディレクトリ以下に存在する `.asoundrc` に変更を加えます。
+
+```
+$ chmod +w ~/.asoundrc
+$ vi ~/.asoundrc
+```
+
+viエディタを起動したら、`ppcm.i2s_48k` の `rate 48000` を `rate16000` となるように記述します。以下参考。
+
+```
+pcm.i2s_48k {
+    type hw
+    card sndrpisimplecar
+    device 0
+    format S32_LE
+    channels 2
+    rate 16000
+}
+```
+
+* 書き込み権限を戻し、Raspberry Piを再起動します。
+
+```
+$ chmod -w ~/.asoundrc
+$ sudo reboot
+```
+
+* 再起動後、以下のコマンドを実行して、codamaが認識されていることを確認します。
+
+```
+$ arecord -l
+**** ハードウェアデバイス CAPTURE のリスト ****
+カード 0: sndrpisimplecar [snd_rpi_simple_card], デバイス 0: simple-card_codec_link snd-soc-dummy-dai-0 []
+  サブデバイス: 1/1
+  サブデバイス #0: subdevice #0
+```
+
+<a name="setup_gain"></a>
+## 3.マイクゲインの設定
+
+[if required]
+
+<a name="wake_up_word"></a>
+## 4.ウェイク・アップ・ワードの登録
+
+初期状態ではcodamaにウェイク・アップ・ワードは設定されていません。ウェイク・アップ・ワードとは、音声スピーカーに対して音声アシスタント機能を呼び出す音声コマンドです。
+
+codamaはウェイク・アップ・ワードを自由に設定できます。
+
+ウェイク・アップ・ワードは[こちら]()の手順に従い作成してください。ダウンロードした`update.bin` を利用します。
+
+Raspberry Piの電源を落とし、ジャンパー線を以下のように取り付け、デフォルトのファームウェアで起動します。
+
+ウェイク・アップ・ワードの書き込みは `codama_dfu_i2c` を利用します。書き込みには数分かかります。
+
+```
+$ cd codama/codama-doc/utils
+$ ./codama_dfu_i2c write_upgrade {update.binファイルパス}
+Attempting to connect via I2C: connected
+Sending file size: 0x80000 padded to 0x80000
+Written bytes: 0x80000
+done
+```
+
+`done` 表示されたら書き込みが完了しています。エラーが発生する場合は何度か試して下さい。
+
+ジャンパー線を外し、以下のコマンドを実行し、更新したファームウェアで起動するように設定します。
+
+```
+$ ./codama_dfu_i2c reboot
+```
+
+<a name="execute"></a>
+## 5.動作確認
+
+再起動が出来たら登録したウェイク・アップ・ワードで話しかけてみましょう。以下のコマンドを実行するして、1が返ってくると検出に成功しています。
+
+```
+$ cd codama/codama-doc/utils
+$ ./codama_i2c KEYWORDDETECT
+KEYWORDDETECT:1
+```
+
+以上で、codamaの設定は終わりです。次はAPIを利用したプログラムを作成してみましょう。

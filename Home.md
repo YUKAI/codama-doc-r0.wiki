@@ -14,12 +14,15 @@
 
 codamaを利用するためにはRaspberry Piが必要です。codamaはRaspberry Pi標準の40PINに接続し作動します。ここではRaspberry Piの設定方法および、codamaの設定方法を説明します。
 
-* [Raspberry Piの設定ガイド](https://github.com/YUKAI/codama-doc-test/wiki/Raspberry-Pi-Setup)
-* [codamaの取り付けおよび設定ガイド](https://github.com/YUKAI/codama-doc-test/wiki/Codama-Setup)
+* [Raspberry Piの設定ガイド](Raspberry-Pi-Setup.md)
+* [codamaの取り付けおよび設定ガイド](Codama-Setup.md)
 
 ## APIを利用したサンプルプログラムの実行
 
 codamaを取り付けたRaspberryPiはNTTドコモが提供する[/project:SEBASTIEN/](https://dev.smt.docomo.ne.jp/?p=common_page&p_name=sebastien_teaser)を利用して音声による対話を実装することが可能です。
 
+* [APIを利用したサンプルプログラムの実行](Sebastien_Sample.md)
 
-## その他の設定
+
+
+## 設定ツールについて
