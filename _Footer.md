@@ -1,1 +1,1 @@
-© 2018 All Rights Reserved.
+Copyright © YUKAI Engineering Inc.
