@@ -4,9 +4,8 @@
 
 1. [codamaの取り付け](#put_codama)
 2. [初期設定](#i2s_i2c)
-3. [マイクゲインの設定](#setup_gain)
-4. [ウェイク・アップ・ワードの登録](#wake_up_word)
-5. [動作の確認](#execute)
+3. [ウェイク・アップ・ワードの登録](#wake_up_word)
+4. [動作の確認](#execute)
 
 
 <a name="put_codama"></a>
@@ -104,13 +103,8 @@ $ arecord -l
   サブデバイス #0: subdevice #0
 ```
 
-<a name="setup_gain"></a>
-## 3.マイクゲインの設定
-
-[if required]
-
 <a name="wake_up_word"></a>
-## 4.ウェイク・アップ・ワードの登録
+## 3.ウェイク・アップ・ワードの登録
 
 初期状態ではcodamaにウェイク・アップ・ワードは設定されていません。ウェイク・アップ・ワードとは、音声スピーカーに対して音声アシスタント機能を呼び出す音声コマンドです。
 
@@ -140,14 +134,27 @@ $ ./codama_dfu_i2c reboot
 ```
 
 <a name="execute"></a>
-## 5.動作確認
+## 4.動作確認
 
 再起動が出来たら登録したウェイク・アップ・ワードで話しかけてみましょう。以下のコマンドを実行します。"1"が返ってくると検出に成功しています。
 
 ```
 $ cd codama/codama-doc/utils
-$ ./codama_i2c KEYWORDDETECT
+$ while true; do `sleep 0.1s` ./codama_i2c KEYWORDDETECT ;done
+KEYWORDDETECT:0
+KEYWORDDETECT:0
+KEYWORDDETECT:0
 KEYWORDDETECT:1
+KEYWORDDETECT:1
+KEYWORDDETECT:1
+KEYWORDDETECT:0
+KEYWORDDETECT:0
+```
+
+また、ウェイク・アップ・ワードが反応するとGPIO27がHIGHになります。以下のコマンドでも確認可能です。
+
+```
+$ while true; do `sleep 0.2s` gpio -g read 27 ;done
 ```
 
 以上で、codamaの設定は終わりです。次は[APIを利用したプログラム](Sebastien_Sample)を作成してみましょう。
