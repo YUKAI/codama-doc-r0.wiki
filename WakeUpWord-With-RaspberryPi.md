@@ -9,7 +9,8 @@
 
 	コンソール画面を起動し、ダウンロードしたファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
 
-	```
+
+```
 $ cd codama/codama-doc/utils
 $ ./codama_dfu_i2c write_upgrade {update.binファイルパス}
 Attempting to connect via I2C: connected
@@ -26,10 +27,10 @@ Written bytes: 0x80000
 done
 ```
 
-	`done` 表示されたら書き込みが完了しています。
+`done` 表示されたら書き込みが完了しています。
 
 5. ジャンパーを外し、以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。
 
-	```
+```
 $ ./codama_dfu_i2c reboot
 ```
