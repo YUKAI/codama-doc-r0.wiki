@@ -17,11 +17,14 @@ codamaを利用するためにはRaspberry Piが必要です。codamaはRaspberr
 * [Raspberry Piの設定ガイド](Raspberry-Pi-Setup)
 * [codamaの取り付けおよび設定ガイド](Codama-Setup)
 
-## ウェイク・アップ・ワード作成ツールの利用方法
+## ウェイク・アップ・ワード作成ツール
 
 codamaはウェイク・アップ・ワードを自由に設定できます。ウェイク・アップ・ワードとは、音声スピーカーに対して音声アシスタント機能を呼び出す音声コマンドです。ウェイク・アップ・ワードの作成には専用のツールを利用します。
 
-* [ウェイク・アップ・ワード作成ツールの利用方法](How-To-Make-Wakeupword)
+ウェイク・アップ・ワードの作成は２種類の方法があります。
+
+* [Raspberry Piのブラウザを利用する方法](WakeUpWord-With-RaspberryPi)
+* [Windows/Mac/Linux/Androidのブラウザを利用する方法](WakeUpWord-With-PC)
 
 ## APIを利用したサンプルプログラムの実行
 
@@ -29,4 +32,4 @@ codamaを取り付けたRaspberryPiはNTTドコモが提供する[/project:SEBAS
 
 * [APIを利用したサンプルプログラムの実行](Sebastien_Sample)
 
-## ツールについて
+## その他ツールについて

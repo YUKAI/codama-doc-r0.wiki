@@ -3,7 +3,7 @@
 ここでは、codamaを利用するためのRaspberry Piの設定方法を順を追って説明します。
 
 ## 必要なハードウェア
-1. Raspberry Pi 3 Model B+ 以上 (動作確認済) 
+1. Raspberry Pi 2 Model B 以上 (動作確認済) 
 2. Micro USB 電源ケーブル （Raspberry Pi接続用）
 3. Micro SD (必要最低用量16GB)
 4. USBキーボードとUSBマウス
@@ -30,5 +30,5 @@ Etcherでの書き込みが終了したらSDカードをパソコンから抜き
 2. 全ての設定が完了したら、OSは最新のソフトウエアを自動的にダウロードします。
 3. 最新のソフトウエアのダウンロードとインストールが終わった後、案内に従いOSを再起動してください。
 
-Raspberry Piのセットアップが終了したら、一旦、OSをシャットダウンし、次は[codamaの取り付けおよび設定ガイド](https://github.com/YUKAI/codama-doc-test/wiki/Codama-Setup)に進んで下さい。
+Raspberry Piのセットアップが終了したら、一旦、OSをシャットダウンし、次は[codamaの取り付けおよび設定ガイド](https://github.com/YUKAI/codama-doc/wiki/Codama-Setup)に進んで下さい。
 

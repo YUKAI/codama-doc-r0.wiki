@@ -1,13 +1,14 @@
-## [Home](https://github.com/YUKAI/codama-doc-test/wiki)
+## [Home](https://github.com/YUKAI/codama-doc/wiki)
 
 ### codamaの設定方法
 
 * [Raspberry Piの設定ガイド](Raspberry-Pi-Setup)
 * [codamaの取り付けおよび設定ガイド](Codama-Setup)
 
-### APIを利用したサンプルプログラムの実行
+### ウェイク・アップ・ワード作成ツール
 
-* [ウェイク・アップ・ワード作成ツールの利用方法](How-To-Make-Wakeupword)
+* [Raspberry Piのブラウザを利用する方法](WakeUpWord-With-RaspberryPi)
+* [Windows/Mac/Linux/Androidのブラウザを利用する方法](WakeUpWord-With-PC)
 
 ### APIを利用したサンプルプログラムの実行
 

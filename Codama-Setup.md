@@ -4,8 +4,9 @@
 
 1. [codamaの取り付け](#put_codama)
 2. [初期設定](#i2s_i2c)
-3. [ウェイク・アップ・ワードの登録](#wake_up_word)
-4. [動作の確認](#execute)
+3. [マイクゲインの設定](#setup_gain)
+4. [ウェイク・アップ・ワードの登録](#wake_up_word)
+5. [動作の確認](#execute)
 
 
 <a name="put_codama"></a>
@@ -103,58 +104,69 @@ $ arecord -l
   サブデバイス #0: subdevice #0
 ```
 
+<a name="setup_gain"></a>
+## 3.マイクゲインの設定
+
+初期状態ではAutomatic Gain Control(AGC)はOFFになっています。推奨はOFFですが、適宜環境に合わせて設定を行います。
+
+* codamaの設定を行うツールが含まれるディレクトリに移動します。
+
+```
+$ cd codama/codama-doc/utils
+```
+
+* 以下のコマンドを実行し、AGCが20になるように設定します。
+    * AGCGAIN : 1.0 〜 1000.0の範囲で設定
+
+```
+$ ./codama_i2c AGCGAIN 20
+```
+
 <a name="wake_up_word"></a>
-## 3.ウェイク・アップ・ワードの登録
+## 4.ウェイク・アップ・ワードの登録
 
 初期状態ではcodamaにウェイク・アップ・ワードは設定されていません。ウェイク・アップ・ワードとは、音声スピーカーに対して音声アシスタント機能を呼び出す音声コマンドです。
 
 codamaはウェイク・アップ・ワードを自由に設定できます。
 
-ウェイク・アップ・ワードは[こちら](How-To-Make-Wakeupword)のツールを利用して作成してください。作成が完了すると`update.bin` がダウンロードできます。
+ウェイク・アップ・ワードの作成は２種類の方法があります。
 
-Raspberry Piの電源を落とし、ジャンパー線を以下のように取り付け、デフォルトのファームウェアで起動します。
+いずれかの方法を利用して、 ウェイク・アップ・ワードを登録してください。
 
-ウェイク・アップ・ワードの書き込みは `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
-
-```
-$ cd codama/codama-doc/utils
-$ ./codama_dfu_i2c write_upgrade {update.binファイルパス}
-Attempting to connect via I2C: connected
-Sending file size: 0x80000 padded to 0x80000
-Written bytes: 0x80000
-done
-```
-
-`done` 表示されたら書き込みが完了しています。
-
-ジャンパー線を外し、以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。
-
-```
-$ ./codama_dfu_i2c reboot
-```
+* [Raspberry Piのブラウザを利用する方法](WakeUpWord-With-RaspberryPi)
+* [Windows/Mac/Linux/Androidのブラウザを利用する方法](WakeUpWord-With-PC)
 
 <a name="execute"></a>
-## 4.動作確認
+## 5.動作確認
 
-再起動が出来たら登録したウェイク・アップ・ワードで話しかけてみましょう。以下のコマンドを実行します。"1"が返ってくると検出に成功しています。
+再起動が出来たら登録したウェイク・アップ・ワードで話しかけてみましょう。以下のコマンドを実行し、ウェイク・アップ・ワードを話しかけて下さい。"1"が返ってくると検出に成功しています。
 
 ```
 $ cd codama/codama-doc/utils
-$ while true; do `sleep 0.1s` ./codama_i2c KEYWORDDETECT ;done
-KEYWORDDETECT:0
+$ while true; do `sleep 0.2s` ./codama_i2c KEYWORDDETECT ;done
+...
 KEYWORDDETECT:0
 KEYWORDDETECT:0
 KEYWORDDETECT:1
-KEYWORDDETECT:1
-KEYWORDDETECT:1
 KEYWORDDETECT:0
-KEYWORDDETECT:0
+...
 ```
 
-また、ウェイク・アップ・ワードが反応するとGPIO27がHIGHになります。以下のコマンドでも確認可能です。
+Ctrl-cを押して、プログラムを終了させます。
+
+また、codamaはウェイク・アップ・ワードの検出が行われると、GPIO27をHIGHに設定します。以下のコマンドを実行し、GPIO27にHIGHが設定されることを確認しましょう。
 
 ```
-$ while true; do `sleep 0.2s` gpio -g read 27 ;done
+while true; do `sleep 0.2s` gpio -g read 27 ;done
+...
+0
+0
+1
+1
+1
+...
 ```
+
+Ctrl-cを押して、プログラムを終了させます。
 
 以上で、codamaの設定は終わりです。次は[APIを利用したプログラム](Sebastien_Sample)を作成してみましょう。
