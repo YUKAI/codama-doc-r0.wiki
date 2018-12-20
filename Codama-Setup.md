@@ -48,14 +48,6 @@ $ git clone https://github.com/xmos/vocalfusion-rpi-setup/
 $ git clone https://github.com/YUKAI/codama-doc.git
 ```
 
-* ユーティリティ実行のためのライブラリのダウンロードします。
-
-```
-$ sudo apt-get install libusb-1.0-0-dev
-$ sudo apt-get install libreadline-dev
-$ sudo apt-get install libncurses-dev
-```
-
 * 基本動作確認のためのツールをダウンロードします。
 
 ```
