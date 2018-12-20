@@ -15,11 +15,9 @@
 codamaとマイク基板を付属のケーブルで接続します。
 以下のように取り付けを行います。ピンヘッダ1番ピン(ケーブルの赤のライン)の場所に注意下さい。
 
-[画像に置き換えて下さい]
+![connecting1](https://user-images.githubusercontent.com/1875915/50277863-eb39ae00-0488-11e9-8bd9-33322a1c10a1.jpg)
 
 電源を切ったRaspberry Piにcodamaを接続します。Raspberry Piのピンヘッダーがcodamaのボードで完全に見えなくなるように、以下のように取り付けを行います。
-
-![connecting1](https://user-images.githubusercontent.com/1875915/50277863-eb39ae00-0488-11e9-8bd9-33322a1c10a1.jpg)
 
 ![connecting2](https://user-images.githubusercontent.com/1875915/50277886-f987ca00-0488-11e9-9060-4dc2bf22de9f.jpg)
 
@@ -117,7 +115,8 @@ $ arecord -l
 codamaのマイクで録音してみましょう。以下のコマンドを実行し、話しかけてください。
 
 ```
-record -c1 -fS16_LE -r16000 /tmp/test.wav
+
+record -c1 -fS16_LE -r16000 /tmp/test.wav
 Recording WAVE '/tmp/test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
 ```
 
