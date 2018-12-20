@@ -3,7 +3,7 @@
 ウェイク・アップ・ワードを作成するには、検出精度をあげるため、codamaのボードを利用して音声を録音する必要があります。ここでは、codamaを取り付けたRaspberry Piを利用する方法を説明します。
 
 1. Raspberry PiのWebブラウザを起動します。(Chromium)
-2. [https://codama.ux-xu.com](https://codama.ux-ux.com)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
+2. [https://tools.codama.me/](https://tools.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
 3. 作成が完了すると`update.bin` がダウンロードできます。
 4. Raspberry Piの電源を落とし、ジャンパーを取り付け、デフォルトのファームウェアで起動します。
 
