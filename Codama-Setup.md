@@ -14,7 +14,10 @@
 
 電源を切ったRaspberry Piにcodamaを接続します。Raspberry Piのピンヘッダーがcodamaのボードで完全に見えなくなるように、以下のように取り付けを行います。
 
-[画像に置き換えて下さい]
+![connecting1](https://user-images.githubusercontent.com/1875915/50277863-eb39ae00-0488-11e9-8bd9-33322a1c10a1.jpg)
+
+![connecting2](https://user-images.githubusercontent.com/1875915/50277886-f987ca00-0488-11e9-9060-4dc2bf22de9f.jpg)
+
 
 <a name="i2s_i2c"></a>
 ## 2.初期設定
