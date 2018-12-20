@@ -109,6 +109,26 @@ $ arecord -l
   サブデバイス #0: subdevice #0
 ```
 
+### 動作確認
+
+codamaのマイクで録音してみましょう。以下のコマンドを実行し、話しかけてください。
+
+```
+record -c1 -fS16_LE -r16000 /tmp/test.wav
+Recording WAVE '/tmp/test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
+```
+
+Ctrl-cを押して、プログラムを終了させます。
+
+録音した音声を再生してみましょう。以下コマンドを実行し、スピーカーから録音した音声が再生されることを確認しましょう。
+
+```
+$ aplay -c1 -fS16_LE -r16000 /tmp/test.wav
+Playing WAVE '/tmp/test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
+```
+
+再生されたなら、接続に問題ありません。
+
 <a name="setup_gain"></a>
 ## 3.マイクゲインの設定 (オプション)
 
