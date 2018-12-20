@@ -4,13 +4,18 @@
 
 1. [codamaの取り付け](#put_codama)
 2. [初期設定](#i2s_i2c)
-3. [マイクゲインの設定](#setup_gain)
+3. [マイクゲインの設定 (オプション)](#setup_gain)
 4. [ウェイク・アップ・ワードの登録](#wake_up_word)
-5. [動作の確認](#execute)
+5. [ウェイク・アップ・ワードの動作確認](#execute)
 
 
 <a name="put_codama"></a>
 ## 1.codamaの取り付け
+
+codamaとマイク基板を付属のケーブルで接続します。
+以下のように取り付けを行います。ピンヘッダ1番ピン(ケーブルの赤のライン)の場所に注意下さい。
+
+[画像に置き換えて下さい]
 
 電源を切ったRaspberry Piにcodamaを接続します。Raspberry Piのピンヘッダーがcodamaのボードで完全に見えなくなるように、以下のように取り付けを行います。
 
@@ -107,8 +112,28 @@ $ arecord -l
   サブデバイス #0: subdevice #0
 ```
 
+### 動作確認
+
+codamaのマイクで録音してみましょう。以下のコマンドを実行し、話しかけてください。
+
+```
+record -c1 -fS16_LE -r16000 /tmp/test.wav
+Recording WAVE '/tmp/test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
+```
+
+Ctrl-cを押して、プログラムを終了させます。
+
+録音した音声を再生してみましょう。以下コマンドを実行し、スピーカーから録音した音声が再生されることを確認しましょう。
+
+```
+$ aplay -c1 -fS16_LE -r16000 /tmp/test.wav
+Playing WAVE '/tmp/test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
+```
+
+再生されたなら、接続に問題ありません。
+
 <a name="setup_gain"></a>
-## 3.マイクゲインの設定
+## 3.マイクゲインの設定 (オプション)
 
 初期状態ではAutomatic Gain Control(AGC)はOFFになっています。NTT ドコモ AIエージェントAPIと接続する際の推奨はOFFです。
 
@@ -140,7 +165,7 @@ codamaはウェイク・アップ・ワードを自由に設定できます。
 * [Windows/Mac/Linux/Androidのブラウザを利用する方法](WakeUpWord-With-PC)
 
 <a name="execute"></a>
-## 5.動作確認
+## 5.ウェイク・アップ・ワードの動作確認
 
 再起動が出来たら登録したウェイク・アップ・ワードで話しかけてみましょう。以下のコマンドを実行し、ウェイク・アップ・ワードを話しかけて下さい。"1"が返ってくると検出に成功しています。
 
