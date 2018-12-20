@@ -21,10 +21,16 @@ codamaを利用するためにはRaspberry Piが必要です。codamaはRaspberr
 
 codamaはウェイク・アップ・ワードを自由に設定できます。ウェイク・アップ・ワードとは、音声スピーカーに対して音声アシスタント機能を呼び出す音声コマンドです。ウェイク・アップ・ワードの作成には専用のツールを利用します。
 
-ウェイク・アップ・ワードの作成は２種類の方法があります。
+ウェイク・アップ・ワードの作成は3種類の方法があります。
 
-* [Raspberry Piのブラウザを利用する方法](WakeUpWord-With-RaspberryPi)
-* [Windows/Mac/Linux/Androidのブラウザを利用する方法](WakeUpWord-With-PC)
+ウェイク・アップ・ワードの認識精度を上げるには
+
+* Raspberry Piで作成する方法
+	* [Raspberry Piのブラウザを利用する方法](WakeUpWord-With-RaspberryPi)
+
+* PCを利用する方法
+	* [PC内蔵マイクで作成する方法](WakeUpWord-With-PC)
+	* [codamaのボードを利用して作成する方法（オプション）](WakeUpWord-With-Codama-PC)
 
 ## APIを利用したサンプルプログラムの実行
 

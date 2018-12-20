@@ -7,8 +7,12 @@
 
 ### ウェイク・アップ・ワード作成ツール
 
-* [Raspberry Piのブラウザを利用する方法](WakeUpWord-With-RaspberryPi)
-* [Windows/Mac/Linux/Androidのブラウザを利用する方法](WakeUpWord-With-PC)
+* Raspberry Piで作成する方法
+	* [Raspberry Piのブラウザを利用する方法](WakeUpWord-With-RaspberryPi)
+
+* PCを利用する方法
+	* [PC内蔵マイクで作成する方法](WakeUpWord-With-PC)
+	* [codamaのボードを利用して作成する方法（オプション）](WakeUpWord-With-Codama-PC)
 
 ### APIを利用したサンプルプログラムの実行
 
