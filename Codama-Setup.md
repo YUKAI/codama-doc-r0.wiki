@@ -39,7 +39,7 @@ $ git clone https://github.com/xmos/vocalfusion-rpi-setup/
 * ユーティリティとサンプルを含む以下のファイルをcloneします。
 
 ```
-$ git clone https://https://github.com/YUKAI/codama-doc.git
+$ git clone https://github.com/YUKAI/codama-doc.git
 ```
 
 * ユーティリティ実行のためのライブラリのダウンロードします。
@@ -53,7 +53,7 @@ $ sudo apt-get install libncurses-dev
 * 基本動作確認のためのツールをダウンロードします。
 
 ```
-$ sudo apt-get –y install audacity 
+$ sudo apt-get -y install audacity
 ```
 
 ### I2S/I2Cの設定
@@ -74,7 +74,7 @@ $ chmod +w ~/.asoundrc
 $ vi ~/.asoundrc
 ```
 
-viエディタを起動したら、`ppcm.i2s_48k` の `rate 48000` を `rate16000` となるように記述します。以下参考。
+viエディタを起動したら、`ppcm.i2s_48k` の `rate 48000` を `rate 16000` となるように記述します。以下参考。
 
 ```
 pcm.i2s_48k {
