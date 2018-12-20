@@ -1,6 +1,6 @@
 # codamaのボードを利用して作成する方法（オプション）
 
-Windows/Mac/Linux/Androidのブラウザを利用してウェイク・アップ・ワードを作成できます。ここでは、codamaをPCにUSBで接続し、音声入力装置として動作させて、ウェイク・アップ・ワードを作成する方法について説明します。
+Windows/Mac/Linuxのブラウザを利用してウェイク・アップ・ワードを作成できます。ここでは、codamaをPCにUSBで接続し、音声入力装置として動作させて、ウェイク・アップ・ワードを作成する方法について説明します。
 
 1. codama を USB Audio として使用するためのファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
 
@@ -26,7 +26,7 @@ done
 2. Raspberry Piをシャットダウンします。
 3. SDカードをRaspberry Piから取り外します。
 4. ジャンパーを外し、Raspberry Pi の USBコネクターを電源に接続します。
-5. codama の USB コネクターを、Windows/Mac/Linux/AndroidのUSB端子に接続します。(Androidの場合はUSB OTGケーブルを利用してください。)
+5. codama の USB コネクターを、Windows/Mac/LinuxのUSB端子に接続します。
 6. [https://tools.codama.me/](https://tools.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
 7. 作成が完了すると`update.bin` がダウンロードできます。
 8. Raspberry Piの電源を抜き、codamaからUSBケーブルを取り外します。
