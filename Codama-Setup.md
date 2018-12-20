@@ -4,7 +4,7 @@
 
 1. [codamaの取り付け](#put_codama)
 2. [初期設定](#i2s_i2c)
-3. [マイクゲインの設定](#setup_gain)
+3. [マイクゲインの設定 (オプション)](#setup_gain)
 4. [ウェイク・アップ・ワードの登録](#wake_up_word)
 5. [動作の確認](#execute)
 
@@ -105,7 +105,7 @@ $ arecord -l
 ```
 
 <a name="setup_gain"></a>
-## 3.マイクゲインの設定
+## 3.マイクゲインの設定 (オプション)
 
 初期状態ではAutomatic Gain Control(AGC)はOFFになっています。NTT ドコモ AIエージェントAPIと接続する際の推奨はOFFです。
 
