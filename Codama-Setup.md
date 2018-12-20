@@ -188,4 +188,4 @@ while true; do `sleep 0.2s` gpio -g read 27 ;done
 
 Ctrl-cを押して、プログラムを終了させます。
 
-以上で、codamaの設定は終わりです。次は[APIを利用したプログラム](Sebastien_Sample)を作成してみましょう。
+以上で、codamaの設定は終わりです。次は[Sebastienを利用したプログラム](https://github.com/YUKAI/codama-doc/tree/master/sebastien)を試してみましょう。

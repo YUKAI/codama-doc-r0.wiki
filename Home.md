@@ -32,10 +32,8 @@ codamaはウェイク・アップ・ワードを自由に設定できます。�
 	* [PC内蔵マイクで作成する方法](WakeUpWord-With-PC)
 	* [codamaのボードを利用して作成する方法（オプション）](WakeUpWord-With-Codama-PC)
 
-## APIを利用したサンプルプログラムの実行
+## Sebastienを利用したサンプルプログラムの実行
 
 codamaを取り付けたRaspberryPiはNTTドコモが提供する[/project:SEBASTIEN/](https://dev.smt.docomo.ne.jp/?p=common_page&p_name=sebastien_teaser)を利用して音声による対話を実装することが可能です。
 
-* [APIを利用したサンプルプログラムの実行](Sebastien_Sample)
-
-## その他ツールについて
+* [Sebastienを利用したサンプルプログラムの実行](https://github.com/YUKAI/codama-doc/tree/master/sebastien)
