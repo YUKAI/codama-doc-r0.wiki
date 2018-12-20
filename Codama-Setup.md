@@ -107,7 +107,7 @@ $ arecord -l
 <a name="setup_gain"></a>
 ## 3.マイクゲインの設定
 
-マイクゲインを20になるように設定します。この操作はcodamaの設定ツールで行います。
+初期状態ではAutomatic Gain Control(AGC)はOFFになっています。NTT ドコモ AIエージェントAPIと接続する際の推奨はOFFです。
 
 * codamaの設定を行うツールが含まれるディレクトリに移動します。
 
