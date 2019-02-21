@@ -1,6 +1,6 @@
 ## Raspberry PiのUSBコネクターにcodamaを接続して、USBマイクとして利用する
 
-ここではcodamaをRasberry PiのUSB接続し、USBマイクとして利用する方法を説明します。
+ここではcodamaをRaspberry PiのUSB接続し、USBマイクとして利用する方法を説明します。
 
 XMOS社が提供するRaspberry Pi設定スクリプトを実行した場合には、Raspbian のインストールから再実行する必要があります。
 
