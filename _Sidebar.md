@@ -8,12 +8,12 @@
 ### ウェイク・アップ・ワード作成ツール
 
 * Raspberry Piで作成する方法
+	* [codamaをUSBマイクボードとして設定する方法](USB-Microphone-With-Raspberry-Pi)
 	* [Raspberry Piのブラウザを利用する方法](WakeUpWord-With-RaspberryPi)
 
 * PCを利用する方法
 	* [PC内蔵マイクで作成する方法](WakeUpWord-With-PC)
 	* [codamaのボードを利用して作成する方法（オプション）](WakeUpWord-With-Codama-PC)
-	     * [USBマイクボードの設定](USB-Microphone-With-Raspberry-Pi)
 
 
 ### APIを利用したサンプルプログラムの実行
