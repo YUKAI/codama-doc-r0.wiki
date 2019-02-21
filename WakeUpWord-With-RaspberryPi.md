@@ -1,5 +1,8 @@
 # Raspberry Piのブラウザを利用してウェイク・アップ・ワードを作成する
 
+> Raspberry Piのブラウザを利用するには、codamaをUSBマイクとしてRaspberry Piに接続する必要があります。
+> [codamaをUSBマイクボードとして設定する方法](USB-Microphone-With-Raspberry-Pi)の手順でUSBマイクとして認識させてください。
+
 ウェイク・アップ・ワードを作成するには、検出精度をあげるため、codamaのボードを利用して音声を録音する必要があります。ここでは、codamaを取り付けたRaspberry Piを利用する方法を説明します。
 
 1. Raspberry PiのWebブラウザを起動します。(Chromium)
