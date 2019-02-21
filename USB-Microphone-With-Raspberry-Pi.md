@@ -73,4 +73,4 @@ done
 $ arecord -l
 ```
 
-設定が完了したら[Raspberry Piのブラウザを利用してウェイク・アップ・ワードを作成する](WakeUpWord-With-RaspberryPi)に進んでください。
+設定が完了したら「[Raspberry Piのブラウザを利用してウェイク・アップ・ワードを作成する]」(WakeUpWord-With-RaspberryPi)に進んでください。
