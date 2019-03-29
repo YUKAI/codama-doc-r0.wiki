@@ -141,6 +141,8 @@ $ cd codama/codama-doc/utils
 $ ./codama_i2c AGCGAIN 20
 ```
 
+このページはここで終わりにし，以下はウェイクアップワード登録のページに移植 --吉岡
+
 <a name="wake_up_word"></a>
 ## 4.ウェイク・アップ・ワードの登録
 
