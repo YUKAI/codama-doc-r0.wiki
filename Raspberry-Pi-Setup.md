@@ -27,8 +27,12 @@ Etcherでの書き込みが終了したらSDカードをパソコンから抜き
 以下の操作は起動したRaspberry Pi上で行います。
 
 1. OSの起動後、表示された案内に従って言語の設定やネットワークの設定をStep-by-Stepで行います。
-2. 全ての設定が完了したら、OSは最新のソフトウエアを自動的にダウロードします。
-3. 最新のソフトウエアのダウンロードとインストールが終わった後、案内に従いOSを再起動してください。
+2. モジュールを最新にするために、ターミナルを起動し、以下のコマンドを実行します。<br/>**本操作はcodamaのソフトウエアをインストールする前に必ず行ってください**
 
-Raspberry Piのセットアップが終了したら、一旦、OSをシャットダウンし、次は[codamaの取り付けおよび設定ガイド](https://github.com/YUKAI/codama-doc/wiki/Codama-Setup)に進んで下さい。
+```
+$ sudo apt-get install --reinstall raspberrypi-bootloader raspberrypi-kernel
+$ sudo reboot
+```
+
+Raspberry Piのセットアップが終了したら、一旦、OSをシャットダウンし、次は[codamaの取り付けおよび設定ガイド](https://github.com/YUKAI/codama-doc-test/wiki/Codama-Setup)に進んで下さい。
 
