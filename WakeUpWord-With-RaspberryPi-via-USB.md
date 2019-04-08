@@ -75,7 +75,11 @@ done
 
 `done` 表示されたら書き込みが完了しています。
 
-10. [codamaをUSBマイクとして使用するための設定](USB-Microphone-With-Raspberry-Pi)をもう1度行ってください。
+10. codamaを**Raspberry PiにUSB接続したマイク**として使用したい場合は、[codamaをUSBマイクとして使用するための設定](USB-Microphone-With-Raspberry-Pi)をもう1度行ってください。この場合はこれで終了となります。
+
+11. 希望する形態に応じて機器を接続してください。
+	* Raspberry PiとI2C接続 ---- そのままでOKです。
+	* PCとUSB接続 ---- [PCのブラウザでウェイクアップワード作成](WakeUpWord-With-Codama-PC)の手順3から6を行ってください。
 
 以上で設定は終了です。早速動作確認してみましょう。
 * [ウェイクアップワードの動作確認](Codama-Setup#5ウェイクアップワードの動作確認)
