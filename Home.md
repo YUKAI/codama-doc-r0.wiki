@@ -34,6 +34,11 @@ codamaはウェイク・アップ・ワードを自由に設定できます。�
 	* [Raspberry Piのブラウザを利用する](WakeUpWord-With-RaspberryPi-via-USB)
 	* [PCのブラウザを利用する](WakeUpWord-With-Codama-PC)
 
+## codamaのパラメータ調整
+codamaには多数のパラメータが存在し、自由に調整することができます。
+* [codamaのパラメータ一覧](Codama-Parameters)
+* [パラメータの調整方法](Codama-How-to-Change-Parameters)
+
 ## Sebastienを利用したサンプルプログラムの実行
 
 codamaを取り付けたRaspberryPiはNTTドコモが提供する[/project:SEBASTIEN/](https://dev.smt.docomo.ne.jp/?p=common_page&p_name=sebastien_teaser)を利用して音声による対話を実装することが可能です。
