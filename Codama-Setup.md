@@ -202,7 +202,6 @@ KEYWORDDETECT:0
 ```
 
 * PCとUSB接続している場合
-* I2C接続の場合
 ```
 $ git clone https://github.com/YUKAI/codama-doc.git
 $ cd codama-doc/utils
