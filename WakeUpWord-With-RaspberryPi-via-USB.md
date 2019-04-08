@@ -49,11 +49,12 @@ done
 
 3. [codamaをUSBマイクとして使用するための設定](USB-Microphone-With-Raspberry-Pi)を行ってください。
 
-4. [https://tools.codama.me/](https://tools.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
-5. 作成が完了すると`update.bin` がダウンロードできます。
-6. [codamaをI2S/I2Cで利用するための設定](Codama-Setup#i2si2cの設定)をもう1度行ってください。
-7. ダウンロードした`update.bin`を`scp`等でRaspberry Piにコピーします。
-8. コンソール画面を起動し、ダウンロードしたファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
+4. Raspberry PiのWebブラウザを起動します。(Chromium)
+5. [https://tools.codama.me/](https://tools.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
+6. 作成が完了すると`update.bin` がダウンロードできます。
+7. [codamaをI2S/I2Cで利用するための設定](Codama-Setup#i2si2cの設定)をもう1度行ってください。
+8. ダウンロードした`update.bin`を`scp`等でRaspberry Piにコピーします。
+9. コンソール画面を起動し、ダウンロードしたファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
 
 ```
 $ cd codama/codama-doc/utils
@@ -74,4 +75,4 @@ done
 
 `done` 表示されたら書き込みが完了しています。
 
-9. [codamaをUSBマイクとして使用するための設定](USB-Microphone-With-Raspberry-Pi)をもう1度行ってください。
+10. [codamaをUSBマイクとして使用するための設定](USB-Microphone-With-Raspberry-Pi)をもう1度行ってください。
