@@ -146,14 +146,15 @@ $ ./codama_i2c AGCGAIN 20
 
 初期状態ではcodamaにウェイク・アップ・ワードは設定されていません。ウェイク・アップ・ワードとは、音声スピーカーに対して音声アシスタント機能を呼び出す音声コマンドです。codamaではこれを自由に設定することができます。
 
-ウェイク・アップ・ワードの作成は4種類の方法があります。([PCの内蔵マイクを使う方法](WakeUpWord-With-PC)もありますが、認識精度の都合上非推奨です。)
+ウェイク・アップ・ワードの作成は、最終的にcodamaをI2C接続で用いるか、USB接続で用いるかに応じて手順が変化します。([PCの内蔵マイクを使う方法](WakeUpWord-With-PC)もありますが、認識精度の都合上非推奨です。)
 
-* codamaをRaspberry PiとI2C接続するマイクとして扱う方法
+
+* codamaをI2C接続するマイクとして使用する場合
 	* [Raspberry Piのブラウザを利用する](WakeUpWord-With-RaspberryPi)
 	* [PCのブラウザを利用する](WakeUpWord-With-Codama-PC)
 
-* codamaをUSBマイクとして扱う方法
-	* [Raspberry Piのブラウザを利用する方法](WakeUpWord-With-RaspberryPi-via-USB)
+* codamaをUSB接続するマイクとして使用する場合 
+	* [Raspberry Piのブラウザを利用する](WakeUpWord-With-RaspberryPi-via-USB)
 	* [PCのブラウザを利用する](WakeUpWord-With-Codama-PC)
 
 
