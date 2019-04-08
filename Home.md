@@ -30,7 +30,7 @@ codamaはウェイク・アップ・ワードを自由に設定できます。�
 	* [PCのブラウザを利用する](WakeUpWord-With-Codama-PC)
 
 * codamaをUSBマイクとして扱う方法
-	* [Raspberry Piのブラウザを利用する方法](WakeUpWord-With-RaspberryPi-via-USB)
+	* [Raspberry Piのブラウザを利用する](WakeUpWord-With-RaspberryPi-via-USB)
 	* [PCのブラウザを利用する](WakeUpWord-With-Codama-PC)
 
 ## Sebastienを利用したサンプルプログラムの実行
