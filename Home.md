@@ -12,7 +12,7 @@
 
 ## codamaの設定方法
 
-codamaを利用するためにはRaspberry Piが必要です。codamaはRaspberry Pi標準の40PINに接続し作動します。ここではRaspberry Piの設定方法および、codamaの設定方法を説明します。
+codamaを利用するためにはRaspberry Piが必要です。codamaはRaspberry Pi標準の40PINに接続し作動します。ここではRaspberry Piの設定方法および、codamaの設定方法を説明します。初めてcodamaを使用される場合、以下のRaspberri Piの設定からページに沿って順に行ってください。
 
 * [Raspberry Piの設定ガイド](Raspberry-Pi-Setup)
 * [codamaの取り付けおよび設定ガイド](Codama-Setup)
