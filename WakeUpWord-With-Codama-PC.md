@@ -52,7 +52,7 @@ done
 5. codamaのジャンパーピンを外し、Raspberry Pi の USBコネクターを電源に接続します。(画像参照のこと)
 6. codama の USB コネクターを、Windows/Mac/LinuxのUSB端子に接続します。
 ![image](https://user-images.githubusercontent.com/14104069/54332508-cad15800-4661-11e9-89cf-137351ab1f09.JPG)
-7. [https://tools.codama.me/](https://tools.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。<br>
+7. [https://tools.codama.me/](https://tools.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。<br><br>
 **(注意)この時ブラウザ上でI2C接続用とUSB接続用、どちらのファームウェアをダウンロードするかを選んでください。デフォルトはI2C用となっています。**
 
 8. 作成が完了すると`update.bin` がダウンロードできます。
@@ -80,8 +80,7 @@ done
 
 `done` 表示されたら書き込みが完了しています。
 
-13. codamaを**Raspberry Piに**USB接続して用いたい場合、[USBマイクとして扱うための設定](USB-Microphone-With-Raspberry-Pi)を行ってください。この場合はこれで設定完了となります。<br><br>
-それ以外の場合には、再び白色のジャンパーピンを外し、以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。<br><br>
+13. 再び白色のジャンパーピンを外し、以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。<br><br>
 **(注意) ジャンパーピンを外さないで実行すると、デフォルトの設定のままとなり、登録したトリガーワードが呼ばれません。必ず外してcodamaを使用して下さい**
 ```
 $ ./codama_dfu_i2c reboot
