@@ -1,4 +1,4 @@
-## [Home](https://github.com/YUKAI/codama-doc/wiki)
+## [Home](https://github.com/YUKAI/codama-doc-test/wiki)
 
 ### codamaの設定方法
 
