@@ -23,16 +23,29 @@ codamaを利用するためにはRaspberry Piが必要です。codamaはRaspberr
 
 codamaはウェイク・アップ・ワードを自由に設定できます。ウェイク・アップ・ワードとは、音声スピーカーに対して音声アシスタント機能を呼び出す音声コマンドです。ウェイク・アップ・ワードの作成にはYUKAIが提供する専用のツールを利用します。
 
-ウェイク・アップ・ワードの作成は、最終的にcodamaをI2C接続で用いるか、USB接続で用いるかに応じて手順が変化します。([PCの内蔵マイクを使う方法](WakeUpWord-With-PC)もありますが、認識精度の都合上非推奨です。)
+codamaには大きく分けて3通りの使用法が存在します。ウェイクアップワード作成終了後に希望の形式になるよう接続してください。
 
+1. Raspberry PiとI2C接続するマイクとして使用する場合
+	* 最終的にRaspberry Pi上で完結するためコンパクトになります。
+<br>
 
-* codamaをI2C接続するマイクとして使用する場合
-	* [Raspberry Piのブラウザを利用する](WakeUpWord-With-RaspberryPi)
-	* [PCのブラウザを利用する](WakeUpWord-With-Codama-PC)
+2. Raspberry PiとUSB接続するマイクとして使用する場合
+	* 録音手順が冗長になるので、特に理由がない場合はこの方法ではなく1を推奨します。
+<br>
 
-* codamaをUSB接続するマイクとして使用する場合 
-	* [Raspberry Piのブラウザを利用する](WakeUpWord-With-RaspberryPi-via-USB)
-	* [PCのブラウザを利用する](WakeUpWord-With-Codama-PC)
+3. PCとUSB接続するマイクとして使用する場合
+	* 操作が基本的にPC上で完結するためディスプレイが不要です。<br>
+<br>
+
+また、ウェイクアップワードの作成にも以下の3通りの録音方法があります。
+
+しかしRaspberry Piの処理能力の都合上、PCを用いて録音する方が高い精度でウェイクアップワードを検知することが可能です。([PCの内蔵マイクを使う方法](WakeUpWord-With-PC)もありますが、認識精度の都合上非推奨です。)
+
+* [Raspberry PiとI2C接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi)
+
+* [Raspberry PiとUSB接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi-via-USB)
+* [PCとUSB接続した外部マイクとして使用して録音する場合](WakeUpWord-With-Codama-PC)
+
 
 ## codamaのパラメータ調整
 codamaには多数のパラメータが存在し、自由に調整することができます。
