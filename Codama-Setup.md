@@ -146,16 +146,30 @@ $ ./codama_i2c AGCGAIN 20
 
 初期状態ではcodamaにウェイク・アップ・ワードは設定されていません。ウェイク・アップ・ワードとは、音声スピーカーに対して音声アシスタント機能を呼び出す音声コマンドです。codamaではこれを自由に設定することができます。
 
-ウェイク・アップ・ワードの作成は、最終的にcodamaをI2C接続で用いるか、USB接続で用いるかに応じて手順が変化します。([PCの内蔵マイクを使う方法](WakeUpWord-With-PC)もありますが、認識精度の都合上非推奨です。)
+codamaはウェイク・アップ・ワードを自由に設定できます。ウェイク・アップ・ワードとは、音声スピーカーに対して音声アシスタント機能を呼び出す音声コマンドです。ウェイク・アップ・ワードの作成にはYUKAIが提供する専用のツールを利用します。
 
+codamaには大きく分けて3通りの使用法が存在します。ウェイクアップワード作成終了後に希望の形式になるよう接続してください。
 
-* codamaをI2C接続するマイクとして使用する場合
-	* [Raspberry Piのブラウザを利用する](WakeUpWord-With-RaspberryPi)
-	* [PCのブラウザを利用する](WakeUpWord-With-Codama-PC)
+1. Raspberry PiとI2C接続するマイクとして使用する場合
+	* 最終的にRaspberry Pi上で完結するためコンパクトになります。
+<br>
 
-* codamaをUSB接続するマイクとして使用する場合 
-	* [Raspberry Piのブラウザを利用する](WakeUpWord-With-RaspberryPi-via-USB)
-	* [PCのブラウザを利用する](WakeUpWord-With-Codama-PC)
+2. Raspberry PiとUSB接続するマイクとして使用する場合
+	* 録音手順が冗長になるので、特に理由がない場合はこの方法ではなく1を推奨します。
+<br>
+
+3. PCとUSB接続するマイクとして使用する場合
+	* 操作が基本的にPC上で完結するためディスプレイが不要です。<br>
+<br>
+
+また、ウェイクアップワードの作成にも以下の3通りの録音方法があります。
+
+しかしRaspberry Piの処理能力の都合上、**PCを用いて録音する方が高い精度でウェイクアップワードを検知することが可能です。**([PCの内蔵マイクを使う方法](WakeUpWord-With-PC)もありますが、認識精度の都合上非推奨です。)
+
+* [Raspberry PiとI2C接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi)
+
+* [Raspberry PiとUSB接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi-via-USB)
+* [PCとUSB接続した外部マイクとして使用して録音する場合](WakeUpWord-With-Codama-PC)
 
 
 <a name="execute"></a>
@@ -163,8 +177,7 @@ $ ./codama_i2c AGCGAIN 20
 
 再起動が出来たら登録したウェイク・アップ・ワードで話しかけてみましょう。以下のコマンドを実行し、ウェイク・アップ・ワードを話しかけて下さい。"1"が返ってくると検出に成功しています。
 
-codamaをUSB接続で用いる場合、codama_i2c ではなく codama_usb を実行してください。
-
+* Raspberry PiとI2C接続しているの場合
 ```
 $ cd codama/codama-doc/utils
 $ while true; do `sleep 0.2s` ./codama_i2c KEYWORDDETECT ;done
@@ -176,9 +189,35 @@ KEYWORDDETECT:0
 ...
 ```
 
+* Raspberry PiとUSB接続している場合
+```
+$ cd codama/codama-doc/utils
+$ while true; do `sleep 0.2s` ./codama_usb KEYWORDDETECT ;done
+...
+KEYWORDDETECT:0
+KEYWORDDETECT:0
+KEYWORDDETECT:1
+KEYWORDDETECT:0
+...
+```
+
+* PCとUSB接続している場合
+* I2C接続の場合
+```
+$ git clone https://github.com/YUKAI/codama-doc.git
+$ cd codama-doc/utils
+$ while true; do `sleep 0.2s` python codama_usb.py KEYWORDDETECT ;done
+...
+KEYWORDDETECT:0
+KEYWORDDETECT:0
+KEYWORDDETECT:1
+KEYWORDDETECT:0
+...
+```
+
 Ctrl-cを押して、プログラムを終了させます。
 
-また、codamaはウェイク・アップ・ワードの検出が行われると、GPIO27をHIGHに設定します。以下のコマンドを実行し、GPIO27にHIGHが設定されることを確認しましょう。
+またRaspberry Piと接続している場合、codamaはウェイク・アップ・ワードの検出が行われると、GPIO27をHIGHに設定します。以下のコマンドを実行し、GPIO27にHIGHが設定されることを確認しましょう。
 
 ```
 while true; do `sleep 0.2s` gpio -g read 27 ;done
