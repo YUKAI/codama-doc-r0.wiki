@@ -35,6 +35,7 @@ codamaはウェイク・アップ・ワードを自由に設定できます。�
 
 * codamaをRaspberry PiとI2C接続するマイクとして扱う方法
 	* [Raspberry Piのブラウザを利用する](WakeUpWord-With-RaspberryPi)
+	* [PCのブラウザを利用する](WakeUpWord-With-Codama-PC)
 
 ## Sebastienを利用したサンプルプログラムの実行
 
