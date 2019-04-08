@@ -162,6 +162,8 @@ $ ./codama_i2c AGCGAIN 20
 
 再起動が出来たら登録したウェイク・アップ・ワードで話しかけてみましょう。以下のコマンドを実行し、ウェイク・アップ・ワードを話しかけて下さい。"1"が返ってくると検出に成功しています。
 
+codamaをUSB接続で用いる場合、codama_i2c ではなく codama_usb を実行してください。
+
 ```
 $ cd codama/codama-doc/utils
 $ while true; do `sleep 0.2s` ./codama_i2c KEYWORDDETECT ;done
