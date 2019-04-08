@@ -53,7 +53,7 @@ done
 6. codama の USB コネクターを、Windows/Mac/LinuxのUSB端子に接続します。
 ![image](https://user-images.githubusercontent.com/14104069/54332508-cad15800-4661-11e9-89cf-137351ab1f09.JPG)
 7. [https://tools.codama.me/](https://tools.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。<br>
-**(注意)この時ブラウザ上でI2C接続用とUSB接続用、どちらのファームウェアをダウンロードするかを選ぶ。デフォルトはI2C用。**
+**(注意)この時ブラウザ上でI2C接続用とUSB接続用、どちらのファームウェアをダウンロードするかを選んでください。デフォルトはI2C用となっています。**
 
 8. 作成が完了すると`update.bin` がダウンロードできます。
 9. Raspberry Piの電源を抜き、codamaからUSBケーブルを取り外します。
