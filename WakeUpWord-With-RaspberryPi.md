@@ -1,17 +1,40 @@
 # Raspberry Piのブラウザを利用してウェイク・アップ・ワードを作成する
 
-> Raspberry Piのブラウザを利用するには、codamaをUSBマイクとしてRaspberry Piに接続する必要があります。
-> [codamaをUSBマイクボードとして設定する方法](USB-Microphone-With-Raspberry-Pi)の手順でUSBマイクとして認識させてください。
-
 ウェイク・アップ・ワードを作成するには、検出精度をあげるため、codamaのボードを利用して音声を録音する必要があります。ここでは、codamaを取り付けたRaspberry Piを利用する方法を説明します。
 
 1. Raspberry PiのWebブラウザを起動します。(Chromium)
 2. [https://tools.codama.me/](https://tools.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
 3. 作成が完了すると`update.bin` がダウンロードできます。
-4. Raspberry Piの電源を落とし、ジャンパーを取り付け、デフォルトのファームウェアで起動します。
+4. Raspberry Piの電源を落とし、白色のジャンパーピンを取り付け、デフォルトのファームウェアで起動します。(ジャンパーピンは画像を参照)
 
-	コンソール画面を起動し、ダウンロードしたファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
+![image](https://user-images.githubusercontent.com/14104069/54332361-3c5cd680-4661-11e9-9d0b-e3fedce37466.JPG)
 
+5. コンソール画面を起動し、`load_i2c_gpio_driver.sh`ファイルをエディタ開きます。
+ 
+```
+$ cd codama/vocalfusion-rpi-setup/resources/
+$ vi load_i2c_gpio_driver.sh 
+```
+エディタでファイルを開いたら、下記コードで示すように`sudo insmod i2c-gpio-param.ko`の次の行にスリープコマンドを追加します。
+
+```
+cd /home/pi/codama/vocalfusion-rpi-setup/i2c-gpio-param
+# Load the i2c bit banged driver
+sudo insmod i2c-gpio-param.ko
+
+sleep 3 #<----------------add 3sec sleep 
+
+# Instantiate a driver at bus id=1 on same pins as hw i2c with 1sec timeout
+sudo sh -c 'echo 1 2 3 5 100 0 0 0 > /sys/class/i2c-gpio/add_bus'
+# Remove the default i2c-gpio instance
+sudo sh -c 'echo 7 > /sys/class/i2c-gpio/remove_bus'
+# Run Alsa at startup so that alsamixer configures
+arecord -d 1 > /dev/null 2>&1
+aplay dummy > /dev/null 2>&1
+```
+追加したら保存し、エディタを終了してください。
+
+6. 先ほどダウンロードした`update.bin`ファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
 
 ```
 $ cd codama/codama-doc/utils
@@ -32,8 +55,9 @@ done
 
 `done` 表示されたら書き込みが完了しています。
 
-5. ジャンパーを外し、以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。
+7. 白色のジャンパーピンを外し、以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。
 
+**(注意) ジャンパーピンを外さないで実行すると、デフォルトの設定のままとなり、登録したトリガーワードが呼ばれません。必ず外してcodamaを使用して下さい**
 ```
 $ ./codama_dfu_i2c reboot
 ```
