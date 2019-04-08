@@ -61,7 +61,10 @@ done
 ```
 $ ./codama_dfu_i2c reboot
 ```
-
+8. 希望する形態に応じて機器を接続してください。
+	* Raspberry PiとI2C接続 ---- そのままでOKです。
+	* Raspberry PiとUSB接続 ---- [codamaをUSBマイクとして用いる設定](USB-Microphone-With-Raspberry-Pi)を行ってください。
+	* PCとUSB接続 ---- [PCのブラウザでウェイクアップワード作成](WakeUpWord-With-Codama-PC)の手順3から6を行ってください。
 
 以上で設定は終了です。希望する形式に応じて接続したら、早速動作確認をしてみましょう。
 * [ウェイクアップワードの動作確認](Codama-Setup#5ウェイクアップワードの動作確認)
