@@ -41,10 +41,11 @@ codamaには大きく分けて3通りの使用法が存在します。ウェイ�
 
 しかしRaspberry Piの処理能力の都合上、**PCを用いて録音する方が高い精度でウェイクアップワードを検知することが可能です。**([PCの内蔵マイクを使う方法](WakeUpWord-With-PC)もありますが、認識精度の都合上非推奨です。)
 
+* [PCとUSB接続した外部マイクとして使用して録音する場合](WakeUpWord-With-Codama-PC)
+
 * [Raspberry PiとI2C接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi)
 
 * [Raspberry PiとUSB接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi-via-USB)
-* [PCとUSB接続した外部マイクとして使用して録音する場合](WakeUpWord-With-Codama-PC)
 
 
 ## codamaのパラメータ調整
