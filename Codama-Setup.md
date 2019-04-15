@@ -202,6 +202,7 @@ KEYWORDDETECT:0
 ```
 
 * PCとUSB接続している場合
+
 初めてこの操作をする場合、PythonでUSBを操作するライブラリをインストールします。
 ```
 $ pip install libusb pyusb
