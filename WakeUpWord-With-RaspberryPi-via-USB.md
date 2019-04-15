@@ -51,6 +51,9 @@ done
 
 4. Raspberry PiのWebブラウザを起動します。(Chromium)
 5. [https://tools.codama.me/](https://tools.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
+
+**(注意)この時ブラウザ上でI2C接続用とUSB接続用、どちらのファームウェアをダウンロードするかを最初に選んでください。デフォルトはI2C用となっています。**
+
 6. 作成が完了すると`update.bin` がダウンロードできます。
 7. [codamaをI2S/I2Cで利用するための設定](Codama-Setup#i2si2cの設定)をもう1度行ってください。
 8. ダウンロードした`update.bin`を`scp`等でRaspberry Piにコピーします。
