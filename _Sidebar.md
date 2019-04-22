@@ -17,8 +17,8 @@
 * [codamaのパラメータ一覧](Codama-Parameters)
 * [パラメータの調整方法](Codama-How-to-Change-Parameters)
 
-### APIを利用したサンプルプログラムの実行
+### Sebastienを利用したサンプルプログラムの実行
 
-* [APIを利用したサンプルプログラムの実行](Sebastien_Sample)
+* [Sebastienを利用したサンプルプログラムの実行](Sebastien_Sample)
 
 ### ツールについて
