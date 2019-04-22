@@ -54,6 +54,14 @@ $ git clone https://github.com/YUKAI/codama-doc.git
 $ sudo apt-get -y install audacity
 ```
 
+<a name="pc_setting"></a>
+#### PC側の設定
+* PCとcodamaをUSB接続して用いる場合、以下の設定を行っておきます。
+```
+$ git clone https://github.com/YUKAI/codama-doc.git
+$ pip install pyusb # PythonでUSBを動かすライブラリをインストール
+```
+
 ### I2S/I2Cの設定
 
 codamaはI2S/I2Cを利用します。それらの設定を行います。
@@ -203,13 +211,9 @@ KEYWORDDETECT:0
 
 * PCとUSB接続している場合
 
-初めてこの操作をする場合、PythonでUSBを操作するライブラリをインストールします。
+[PC側での設定](#pc_setting)を終えていない場合は先にそちらを実行しておきます。
 ```
-$ pip install libusb pyusb
-```
-```
-$ git clone https://github.com/YUKAI/codama-doc.git
-$ cd codama-doc/utils
+$ cd ~/codama-doc/utils
 $ while true; do `sleep 0.2s` python codama_usb.py KEYWORDDETECT ;done
 ...
 KEYWORDDETECT:0
