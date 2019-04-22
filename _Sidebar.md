@@ -7,13 +7,15 @@
 
 ### ウェイク・アップ・ワード作成ツール
 
-* codamaをRaspberry PiとI2C接続するマイクとして扱う方法
-	* [Raspberry Piのブラウザを利用する](WakeUpWord-With-RaspberryPi)
-	* [PCのブラウザを利用する](WakeUpWord-With-Codama-PC)
+* [PCとUSB接続した外部マイクとして使用して録音する場合](WakeUpWord-With-Codama-PC)
 
-* codamaをUSBマイクとして扱う方法
-	* [Raspberry Piのブラウザを利用する方法](WakeUpWord-With-RaspberryPi-via-USB)
-	* [PCのブラウザを利用する](WakeUpWord-With-Codama-PC)
+* [Raspberry PiとI2C接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi)
+
+* [Raspberry PiとUSB接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi-via-USB)
+
+### codamaのパラメータ調整
+* [codamaのパラメータ一覧](Codama-Parameters)
+* [パラメータの調整方法](Codama-How-to-Change-Parameters)
 
 ### APIを利用したサンプルプログラムの実行
 
