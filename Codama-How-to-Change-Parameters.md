@@ -5,13 +5,24 @@
 codamaのパラメータ値を変更する、もしくは参照する場合、次のコマンドを用います。<br/>
 もしツールのダウンロードを行っていない場合はインストールしてください。 [ツールダウンロードと動作確認の準備](Codama-Setup#ツールダウンロードと動作確認の準備)
 
+まずは実行ファイルのあるディレクトリに移動
 ```
-$ cd ~/codama/codama-doc/util # 実行ファイルのあるディレクトリへ移動
+$ cd ~/codama/codama-doc/utils
 ```
+
+* codamaをI2C経由で接続した場合
 ```
-$ ./codama_i2c # codamaをI2C経由で接続した場合
-$ sudo ./codama_usb # codamaをUSB経由でRaspberry Piと接続した場合
-$ python codama_usb.py # codamaをUSB経由でPCと接続した場合
+$ ./codama_i2c
+```
+
+* codamaをUSB経由でRaspberry Piと接続した場合
+```
+$ sudo ./codama_usb
+```
+
+* codamaをUSB経由でRaspberry Piと接続した場合
+```
+$ python codama_usb.py
 ```
 
 ## コマンドのヘルプを見る
