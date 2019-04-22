@@ -118,3 +118,12 @@ $ python codama_usb.py -p
 もしくは、次のドキュメントを参照してください。
 
 [codamaパラメータ一覧](Codama-Parameters)
+
+## 設定例
+### ノイズ圧縮機能を強めに設定する
+```
+$ ./codama_i2c GAMMA_NS 2.5
+$ ./codama_i2c GAMMA_NN 2.5
+$ ./codama_i2c MIN_NS 0.1
+$ ./codama_i2c MIN_NN 0.1
+```
