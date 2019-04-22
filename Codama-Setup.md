@@ -192,7 +192,7 @@ KEYWORDDETECT:0
 * Raspberry PiとUSB接続している場合
 ```
 $ cd codama/codama-doc/utils
-$ while true; do `sleep 0.2s` ./codama_usb KEYWORDDETECT ;done
+$ while true; do `sleep 0.2s` sudo ./codama_usb KEYWORDDETECT ;done
 ...
 KEYWORDDETECT:0
 KEYWORDDETECT:0
