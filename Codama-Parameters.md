@@ -37,12 +37,3 @@ codamaで設定もしくは参照可能なパラメータは以下のとおり�
 ### BEAMWIDTH / BEAMANGLE パラメータ補足(イメージ図)
 
 ![BEAMWIDTH / BEAMANGLE パラメータ補足(イメージ図)](https://user-images.githubusercontent.com/1274659/53228550-e087d900-36c4-11e9-8d19-dc2f87328e35.png)
-
-## 設定例
-### ノイズ圧縮機能を強めに設定する
-```
-$ ./codama_i2c GAMMA_NS 2.5
-$ ./codama_i2c GAMMA_NN 2.5
-$ ./codama_i2c MIN_NS 0.1
-$ ./codama_i2c MIN_NN 0.1
-```
