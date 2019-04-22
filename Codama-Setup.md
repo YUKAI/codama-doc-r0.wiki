@@ -56,7 +56,7 @@ $ sudo apt-get -y install audacity
 
 <a name="pc_setting"></a>
 #### PC側の設定
-* PCとcodamaをUSB接続して用いる場合、以下の設定を行っておきます。
+* PCとcodamaをUSB接続して用いる場合、以下の設定をPC上で行っておきます。
 ```
 $ git clone https://github.com/YUKAI/codama-doc.git
 $ pip install pyusb # PythonでUSBを動かすライブラリをインストール
@@ -211,7 +211,12 @@ KEYWORDDETECT:0
 
 * PCとUSB接続している場合
 
-[PC側での設定](#pc_setting)を終えていない場合は先にそちらを実行しておきます。
+[初期設定](#i2s_i2c)でPC側での設定を終えていない場合は以下を先に実行します。
+```
+$ git clone https://github.com/YUKAI/codama-doc.git
+$ pip install pyusb # PythonでUSBを動かすライブラリをインストール
+```
+
 ```
 $ cd ~/codama-doc/utils
 $ while true; do `sleep 0.2s` python codama_usb.py KEYWORDDETECT ;done
