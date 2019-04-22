@@ -7,7 +7,8 @@ codamaのパラメータ値を変更する、もしくは参照する場合、�
 
 ```
 $ ./codama_i2c # codamaをI2C経由で接続した場合
-$ ./codama_usb # codamaをUSB経由で接続した場合
+$ sudo ./codama_usb # codamaをUSB経由でRaspberry Piと接続した場合
+$ python codama_usb.py # codamaをUSB経由でPCと接続した場合
 ```
 
 ## コマンドのヘルプを見る
@@ -16,12 +17,27 @@ $ ./codama_usb # codamaをUSB経由で接続した場合
 
 #### 出力例
 ```
-$ ./codama_i2c -h
+$ ./codama_i2c -h 
 <parameter>		Return the current value of <parameter>
 <parameter> <value>	Assign <value> to <parameter>
 --help (-h)		Display this information
 --help (-h) <parameter>	Display information for <parameter>
 parameters (-p)		Display the list of parameters
+```
+```
+$ sudo ./codama_usb -h 
+<parameter>		Return the current value of <parameter>
+<parameter> <value>	Assign <value> to <parameter>
+--help (-h)		Display this information
+--help (-h) <parameter>	Display information for <parameter>
+parameters (-p)		Display the list of parameters
+```
+```
+$ python codama_usb.py
+Usage: python codama_usb.py -h
+        -p      show all parameters
+        NAME    get the parameter with the NAME
+        NAME VALUE  set the parameter with the NAME and the VALUE
 ```
 
 ## パラメータ値を参照する
@@ -32,6 +48,14 @@ parameters (-p)		Display the list of parameters
 
 ```
 $ ./codama_i2c DOAANGLE
+DOAANGLE:116
+```
+```
+$ sudo ./codama_usb DOAANGLE
+DOAANGLE:116
+```
+```
+$ python codama_usb.py DOAANGLE
 DOAANGLE:116
 ```
 
@@ -45,6 +69,14 @@ DOAANGLE:116
 $ ./codama_i2c ECHOONOFF 1
 ECHOONOFF:1
 ```
+```
+$ sudo ./codama_usb ECHOONOFF 1
+ECHOONOFF:1
+```
+```
+$ python codama_usb.py ECHOONOFF 1
+ECHOONOFF:1
+```
 
 ## 参照もしくは変更できるパラメータの一覧
 
@@ -53,7 +85,12 @@ ECHOONOFF:1
 ```
 $ ./codama_i2c -p
 ```
-
+```
+$ sudo ./codama_usb -p
+```
+```
+$ python codama_usb.py -p
+```
 もしくは、次のドキュメントを参照してください。
 
 [codamaパラメータ一覧](Codama-Parameters)
