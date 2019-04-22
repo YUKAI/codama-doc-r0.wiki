@@ -20,7 +20,7 @@ $ ./codama_i2c
 $ sudo ./codama_usb
 ```
 
-* codamaをUSB経由でRaspberry Piと接続した場合
+* codamaをUSB経由でPCと接続した場合
 ```
 $ python codama_usb.py
 ```
@@ -30,6 +30,7 @@ $ python codama_usb.py
 `--help(もしくは-p)` でコマンドの簡単な使い方が出力されます。
 
 #### 出力例
+* codamaをI2C経由で接続した場合
 ```
 $ ./codama_i2c -h 
 <parameter>		Return the current value of <parameter>
@@ -38,6 +39,7 @@ $ ./codama_i2c -h
 --help (-h) <parameter>	Display information for <parameter>
 parameters (-p)		Display the list of parameters
 ```
+* codamaをUSB経由でRaspberry Piと接続した場合
 ```
 $ sudo ./codama_usb -h 
 <parameter>		Return the current value of <parameter>
@@ -46,6 +48,7 @@ $ sudo ./codama_usb -h
 --help (-h) <parameter>	Display information for <parameter>
 parameters (-p)		Display the list of parameters
 ```
+* codamaをUSB経由でPCと接続した場合
 ```
 $ python codama_usb.py
 Usage: python codama_usb.py -h
@@ -59,15 +62,17 @@ Usage: python codama_usb.py -h
 パラメータ値を参照する場合、コマンドに *<パラメータ名>* を与えます。次の例はDOAANGLE(音源定位)を指定した場合の例となります。
 
 #### 出力例
-
+* codamaをI2C経由で接続した場合
 ```
 $ ./codama_i2c DOAANGLE
 DOAANGLE:116
 ```
+* codamaをUSB経由でRaspberry Piと接続した場合
 ```
 $ sudo ./codama_usb DOAANGLE
 DOAANGLE:116
 ```
+* codamaをUSB経由でPCと接続した場合
 ```
 $ python codama_usb.py DOAANGLE
 DOAANGLE:116
@@ -78,15 +83,17 @@ DOAANGLE:116
 パラメータ値を変更する場合、コマンドに *<パラメータ名>* *<値>* を与えます。次の例はECHOONOFF(エコーキャンセルの有無)を変更した場合の例となります。
 
 #### 出力例
-
+* codamaをI2C経由で接続した場合
 ```
 $ ./codama_i2c ECHOONOFF 1
 ECHOONOFF:1
 ```
+* codamaをUSB経由でRaspberry Piと接続した場合
 ```
 $ sudo ./codama_usb ECHOONOFF 1
 ECHOONOFF:1
 ```
+* codamaをUSB経由でPCと接続した場合
 ```
 $ python codama_usb.py ECHOONOFF 1
 ECHOONOFF:1
@@ -96,12 +103,15 @@ ECHOONOFF:1
 
 パラメータ一覧については次のようなコマンドで表示するか、
 
+* codamaをI2C経由で接続した場合
 ```
 $ ./codama_i2c -p
 ```
+* codamaをUSB経由でRaspberry Piと接続した場合
 ```
 $ sudo ./codama_usb -p
 ```
+* codamaをUSB経由でPCと接続した場合
 ```
 $ python codama_usb.py -p
 ```
