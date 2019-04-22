@@ -195,6 +195,7 @@ $ while true; do `sleep 0.2s` ./codama_i2c KEYWORDDETECT ;done
 KEYWORDDETECT:0
 KEYWORDDETECT:0
 KEYWORDDETECT:1
+KEYWORDDETECT:1
 KEYWORDDETECT:0
 ...
 ```
@@ -207,6 +208,7 @@ $ while true; do `sleep 0.2s` sudo ./codama_usb KEYWORDDETECT ;done
 KEYWORDDETECT:0
 KEYWORDDETECT:0
 KEYWORDDETECT:1
+KEYWORDDETECT:1
 KEYWORDDETECT:0
 ...
 ```
@@ -215,6 +217,8 @@ KEYWORDDETECT:0
 
 [初期設定](#i2s_i2c)でPC側での設定を終えていない場合は以下を先に実行します。
 ```
+$ mkdir codama
+$ cd codama
 $ git clone https://github.com/YUKAI/codama-doc.git
 $ pip install pyusb # PythonでUSBを動かすライブラリをインストール
 ```
@@ -225,6 +229,7 @@ $ while true; do `sleep 0.2s` python codama_usb.py KEYWORDDETECT ;done
 ...
 KEYWORDDETECT:0
 KEYWORDDETECT:0
+KEYWORDDETECT:1
 KEYWORDDETECT:1
 KEYWORDDETECT:0
 ...
