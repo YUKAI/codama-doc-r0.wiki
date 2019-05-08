@@ -39,7 +39,7 @@ codamaのスピーカー出力はモノラル音声ではありますが、ス�
 ## 2.codamaの初期設定
 
 Raspberry Piの初期設定同様、Raspberry piのターミナルを利用して設定を行います。
-
+![terminal](https://user-images.githubusercontent.com/14104069/57363837-dd2cc580-71bc-11e9-8b13-5607b5d9fd8e.png)<br>
 ターミナルがよくわからない方はそのまま "$"より後ろを１行ずつコピー&ペーストして実行してください。
 
 ### ツールダウンロードと動作確認の準備
@@ -126,32 +126,34 @@ $ arecord -l
   サブデバイス: 1/1
   サブデバイス #0: subdevice #0
 ```
+このようにデバイスが見つかればOKです。codamaの認識ができていることを表しています。
 
 ### 動作確認
 
-codamaのマイクで録音してみましょう。以下のコマンドを実行し、話しかけてください。
+実際にcodamaのマイクで録音してみましょう。以下のコマンドを実行し、適当に話しかけてください。
 
 ```
 
 record -c1 -fS16_LE -r16000 /tmp/test.wav
 Recording WAVE '/tmp/test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
 ```
+上記のコマンドの場合、録音は自動的に終わらないので、
+Ctrl + c を押して、プログラムを終了させます。<br>
 
-Ctrl-cを押して、プログラムを終了させます。
-
-録音した音声を再生してみましょう。以下コマンドを実行し、スピーカーから録音した音声が再生されることを確認しましょう。
+それでは録音した音声を再生してみましょう。以下コマンドを実行し、スピーカーから録音した音声が再生されることを確認しましょう。
 
 ```
 $ aplay -c1 -fS16_LE -r16000 /tmp/test.wav
 Playing WAVE '/tmp/test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
 ```
 
-再生されたなら、接続に問題ありません。
+先ほど録音した音声が再生されたなら、接続に問題ありません。
 
 <a name="setup_gain"></a>
 ## 3.マイクゲインの設定 (オプション)
-
+次はマイクゲインの設定を行います。<br>
 初期状態ではAutomatic Gain Control(AGC)はOFFになっています。NTT ドコモ AIエージェントAPIと接続する際の推奨はOFFです。
+サンプルプログラムを動かすために調整しているので、他のサービスと連携するとき等、このパラメーターを変更することをお勧めします。
 
 * codamaの設定を行うツールが含まれるディレクトリに移動します。
 
@@ -165,6 +167,7 @@ $ cd codama/codama-doc/utils
 ```
 $ ./codama_i2c AGCGAIN 20
 ```
+これでcodamaの設定は完了です。
 
 <a name="wake_up_word"></a>
 ## 4.ウェイク・アップ・ワードの登録
