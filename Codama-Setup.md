@@ -4,7 +4,6 @@
 
 1. [codamaの取り付け](#put_codama)
 2. [初期設定](#i2s_i2c)
-3. [マイクゲインの設定 (オプション)](#setup_gain)
 4. [ウェイク・アップ・ワードの登録](#wake_up_word)
 5. [ウェイク・アップ・ワードの動作確認](#execute)
 
@@ -146,27 +145,7 @@ $ aplay -c1 -fS16_LE -r16000 /tmp/test.wav
 Playing WAVE '/tmp/test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
 ```
 
-先ほど録音した音声が再生されれば、codamaとの接続は完了です。
-
-<a name="setup_gain"></a>
-## 3.マイクゲインの設定 (オプション)
-次はマイクゲインの設定を行います。<br>
-初期状態ではAutomatic Gain Control(AGC)はOFFになっています。またNTT ドコモ AIエージェントAPIと接続する際の推奨はOFFです。
-サンプルプログラムを動かすために調整しているので、他のサービスと連携するとき等、このパラメーターを変更することをお勧めします。
-
-* codamaの設定を行うツールが含まれるディレクトリに移動します。
-
-```
-$ cd codama/codama-doc/utils
-```
-
-* 以下のコマンドを実行し、AGCが20になるように設定します。
-    * AGCGAIN : 1.0 〜 1000.0の範囲で設定
-
-```
-$ ./codama_i2c AGCGAIN 20
-```
-これでcodamaの設定は完了です。
+先ほど録音した音声が再生されれば、codamaとの接続設定は完了です。
 
 <a name="wake_up_word"></a>
 ## 4.ウェイク・アップ・ワードの登録
