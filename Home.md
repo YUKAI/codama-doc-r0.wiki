@@ -81,9 +81,9 @@ codama設定が完了したらRaspberry pi用のSebastienを利用したサン�
 このサンプルに留まらず、オリジナルのプロダクト開発を楽しんでください。
 いくつか作例がありますので、開発の参考にしていただければと思います。
 
-[codamaで遊んでみた](https://qiita.com/dolphin5430/items/3213dd91d26d29aa4c0a)
+* [codamaで遊んでみた](https://qiita.com/dolphin5430/items/3213dd91d26d29aa4c0a)
 
-[Codamaを用いた対話できるロボットの作成](https://qiita.com/mozzz1100/items/2afdf01f89cdb8d99bcc)
+* [Codamaを用いた対話できるロボットの作成](https://qiita.com/mozzz1100/items/2afdf01f89cdb8d99bcc)
 
-[音声認識デバイスを使って声に反応するラジコンを作ってみた](https://qiita.com/KousukeAraki/items/63347ece41a7999916ac)
+* [音声認識デバイスを使って声に反応するラジコンを作ってみた](https://qiita.com/KousukeAraki/items/63347ece41a7999916ac)
 
