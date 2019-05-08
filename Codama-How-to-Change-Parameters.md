@@ -126,7 +126,7 @@ $ ./codama_i2c MIN_NS 0.1
 $ ./codama_i2c MIN_NN 0.1
 ```
 
-### マイクゲインの設定 (オプション)
+### マイクゲインの設定をする
 初期状態ではAutomatic Gain Control(AGC)はOFFになっています。
 またNTT ドコモ AIエージェントAPIと接続する際の推奨はOFFです。<br>
 * codamaの設定を行うツールが含まれるディレクトリに移動します。
