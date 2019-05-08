@@ -31,7 +31,7 @@ codamaを使えば"ジャービス"という言葉をウェイク・アップ・
 
 まず最初にcodamaの使い方(録音の方法)を決めます。<br>
 codamaには大きく分けて3通りの使用法があり、これはcodamaの使い方に限らず、ウェイクアップワード作成の方法でもあります。
-お好きな方法でウェイクワードの録音、登録を行いましょう。
+お好きな方法でウェイクアップワードの録音、登録を行いましょう。決まったら、手順に沿ってウェイクアップワードを作りましょう。
 
 **1. Raspberry PiとI2C接続するマイクとして使用する場合(オススメ)**
 
@@ -39,7 +39,6 @@ codamaには大きく分けて3通りの使用法があり、これはcodamaの�
 <br>この使い方はRaspberryPiの40ピンを利用し電源給電と通信を行います。最終的にRaspberry Pi上で完結するためコンパクトになります。
 <br>
 * [Raspberry PiとI2C接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi)
-
 
 **2. Raspberry PiとUSB接続するマイクとして使用する場合**
 
@@ -59,18 +58,17 @@ codamaには大きく分けて3通りの使用法があり、これはcodamaの�
 
 Raspberry Piの処理能力の都合上、**PCを用いて録音する方が高い精度でウェイクアップワードを検知することが可能です。**([PCの内蔵マイクを使う方法](WakeUpWord-With-PC)もありますが、認識精度の都合上非推奨です。)
 
-
-## 3. codamaのパラメータ調整
-codamaには多数のパラメータが存在し、自由に調整することができます。
-* [codamaのパラメータ一覧](Codama-Parameters)
-* [パラメータの調整方法](Codama-How-to-Change-Parameters)
-
-
-## 4. Sebastienを利用したサンプルプログラムの実行
+## 3. Sebastienを利用したサンプルプログラムの実行
 
 codamaを取り付けたRaspberryPiはNTTドコモが提供する[/project:SEBASTIEN/](https://dev.smt.docomo.ne.jp/?p=common_page&p_name=sebastien_teaser)を利用して音声による対話を実装することが可能です。
 
 * [Sebastienを利用したサンプルプログラムの実行](https://github.com/YUKAI/codama-doc/tree/master/sebastien)
+
+# codamaのパラメータ調整や他の機能
+ウェイクアップワードの処理以外にも、codamaには多数のパラメータが存在し、自由に調整することができます。
+
+* [codamaのパラメータ一覧](Codama-Parameters)
+* [パラメータの調整方法](Codama-How-to-Change-Parameters)
 
 
 # codamaを使ってものづくりを楽しむ
