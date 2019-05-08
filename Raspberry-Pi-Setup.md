@@ -3,7 +3,7 @@
 ここでは、codamaを利用するためのRaspberry Piの設定方法を順を追って説明します。
 
 ## 必要なハードウェア
-1. Raspberry Pi 2 Model B 以上 (動作確認済) 
+1. Raspberry Pi 2 Model B 以上
 2. Micro USB 電源ケーブル （Raspberry Pi接続用）
 3. Micro SD (必要最低用量16GB)
 4. USBキーボードとUSBマウス
