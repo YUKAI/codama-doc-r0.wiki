@@ -4,11 +4,11 @@ codamaはRaspberry Piで使用することを想定して開発されており�
 そのため、PCからはUSBオーディオとして利用することで、PCアプリケーションと組み合わせたシステムを作ることが可能です。
 ここでは、そのために必要な準備を説明します。
 
-## PC側の設定
+## PythonでUSBを動かすライブラリをインストールする
 PCとcodamaをUSB接続して用いたい場合は、以下の設定をPC上で行っておきます。
 ```
 $ mkdir codama
 $ cd codama
 $ git clone https://github.com/YUKAI/codama-doc.git
-$ pip install pyusb # PythonでUSBを動かすライブラリをインストール
+$ pip install pyusb 
 ```
