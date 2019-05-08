@@ -17,7 +17,7 @@ codamaとマイク基板を付属のケーブルで接続します。
 
 ![connecting1](https://user-images.githubusercontent.com/1875915/50277863-eb39ae00-0488-11e9-8bd9-33322a1c10a1.jpg)
 
-電源を切ったRaspberry Piにcodamaを接続します。Raspberry Piのピンヘッダーがcodamaのボードで完全に見えなくなるように、以下のように取り付けを行います。
+電源を切ったRaspberry Piにcodamaを接続します。写真のようにRaspberry Piのピンヘッダーがcodamaのボードで完全に見えなくなるように、以下のように取り付けを行います。
 
 ![connecting2](https://user-images.githubusercontent.com/1875915/50277886-f987ca00-0488-11e9-9060-4dc2bf22de9f.jpg)
 
@@ -25,10 +25,21 @@ codamaとマイク基板を付属のケーブルで接続します。
 
 ![IMG_1003](https://user-images.githubusercontent.com/14104069/57359617-0ea09380-71b3-11e9-9538-fdfdf87083e4.jpeg)
 
+次にcodamaにスピーカーを取り付けます。
+codamaのスピーカー出力はモノラル音声ではありますが、スレテオで出力できるようになっています。
+
+スピーカー単体の場合は端子台に以下のように取り付けてください。(スピーカーは1つだけでも問題ありません)<br>
+端子台の出力は手前にアンプがあるため、スピーカー単体でも大きな音が出せるようになっています<br>
+![IMG_1004](https://user-images.githubusercontent.com/14104069/57362181-2f6be780-71b9-11e9-9970-daa3275fdadf.jpeg)
+<br>
+イヤホンや外部アンプといったアンプを介さずに出力する場合は、3.5mmのフォーンプラグに接続してください。
+![IMG_1005](https://user-images.githubusercontent.com/14104069/57362872-af468180-71ba-11e9-8a3e-695eca4e4220.jpeg)
+
 <a name="i2s_i2c"></a>
 ## 2.codamaの初期設定
 
 Raspberry Piの初期設定同様、Raspberry piのターミナルを利用して設定を行います。
+
 ターミナルがよくわからない方はそのまま "$"より後ろを１行ずつコピー&ペーストして実行してください。
 
 ### ツールダウンロードと動作確認の準備
