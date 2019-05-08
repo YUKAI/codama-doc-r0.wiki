@@ -22,25 +22,6 @@ codamaを使えば"ジャービス"という言葉をウェイク・アップ・
 ここではRaspberry Piの設定方法および、codamaの設定方法を説明します。
 1. [Raspberry Piを設定する](Raspberry-Pi-Setup)
 2. [codamaをRaspberry Piに取り付け、設定する](Codama-Setup)
-3. codamaの使い方を決める
-
-codamaには大きく分けて3通りの使用法が存在します。ウェイクアップワード作成終了後に希望の形式になるよう接続してください。
-
-1. Raspberry PiとI2C接続するマイクとして使用する場合(オススメ)
-![IMG_0999](https://user-images.githubusercontent.com/14104069/57345692-bbb0e700-7186-11e9-9db1-a19789d3481f.jpeg)
-	* 最終的にRaspberry Pi上で完結するためコンパクトになります。
-<br>
-
-2. Raspberry PiとUSB接続するマイクとして使用する場合
-![IMG_0998](https://user-images.githubusercontent.com/14104069/57345673-a8058080-7186-11e9-9806-e966fec16f4c.jpeg)
-	* 録音手順が冗長になるので、特に理由がない場合はこの方法ではなく1を推奨します。
-<br>
-
-3. PCとUSB接続するマイクとして使用する場合
-![IMG_5740](https://user-images.githubusercontent.com/14104069/57345706-c7041280-7186-11e9-929a-2a80ef499a52.JPG)
-	* 操作が基本的にPC上で完結するためディスプレイが不要です。<br>
-<br>
-
 
 ## ２. ウェイク・アップ・ワードを作成する
 "ジャービス","アスラーダ"等あなたの好きな言葉でウェイク・アップ・ワードを作ってみましょう。
@@ -48,6 +29,21 @@ codamaには大きく分けて3通りの使用法が存在します。ウェイ�
 ウェイク・アップ・ワードとは、音声スピーカーに対して音声アシスタント機能を呼び出す音声コマンドです。
 このウェイク・アップ・ワードの作成には、YUKAIが提供する専用のツールを利用します。
 
+まず最初にcodamaの使い方を決めます。<br>
+codamaには大きく分けて3通りの使用法が存在します。ウェイクアップワード作成終了後に希望の形式になるよう接続してください。
+
+1. Raspberry PiとI2C接続するマイクとして使用する場合(オススメ)<br>
+![IMG_0999](https://user-images.githubusercontent.com/14104069/57345692-bbb0e700-7186-11e9-9db1-a19789d3481f.jpeg)
+	* この使い方はRaspberryPiの40ピンを利用し電源給電と通信を行います。最終的にRaspberry Pi上で完結するためコンパクトになります。
+<br>
+2. Raspberry PiとUSB接続するマイクとして使用する場合<br>
+![IMG_0998](https://user-images.githubusercontent.com/14104069/57345673-a8058080-7186-11e9-9806-e966fec16f4c.jpeg)
+	* この使い方はRaspberryPiの40ピンから給電し、通信をUSBケーブル経由で行う方法です。Raspberry Pi上でUSBオーディオとして見ることができるようになりますが、録音方法が冗長になるので、特に理由がない場合は推奨しません。
+<br>
+3. PCとUSB接続するマイクとして使用する場合<br>
+![IMG_5740](https://user-images.githubusercontent.com/14104069/57345706-c7041280-7186-11e9-929a-2a80ef499a52.JPG)
+	* この使い方は、RaspberryPiの40ピンから給電し、PCとUSBケーブル経由で通信を行う方法です。codamaの操作が基本的にPC上で完結するためPCでアプリケーションを開発する場合に使用します。<br>
+<br>
 
 ウェイクアップワードの作成は以下の3通りの録音方法があります。
 
