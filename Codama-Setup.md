@@ -22,16 +22,18 @@ codamaとマイク基板を付属のケーブルで接続します。
 ![connecting2](https://user-images.githubusercontent.com/1875915/50277886-f987ca00-0488-11e9-9060-4dc2bf22de9f.jpg)
 
 **(注意) Raspberry Piとcodamaを40ピンのコネクタでのみの接続でも問題はありませんが、グラグラします。Raspberry piとcodamaが接触すると、最悪の場合壊れる恐れがあるので、Raspberrypi用のスペーサーの取り付けをお勧めします。**
+
 ![IMG_1003](https://user-images.githubusercontent.com/14104069/57359617-0ea09380-71b3-11e9-9538-fdfdf87083e4.jpeg)
 
 <a name="i2s_i2c"></a>
-## 2.初期設定
+## 2.codamaの初期設定
 
-ここからはターミナルを利用して設定を行います。
+Raspberry Piの初期設定同様、Raspberry piのターミナルを利用して設定を行います。
+ターミナルがよくわからない方はそのまま "$"より後ろを１行ずつコピー&ペーストして実行してください。
 
 ### ツールダウンロードと動作確認の準備
 
-* ツールをダウンロードするためのディレクトリの作成を行います。
+* codamaのツールをダウンロードするためのフォルダの作成を行います。
 
 ```
 $ mkdir ~/codama
@@ -57,8 +59,8 @@ $ sudo apt-get -y install audacity
 ```
 
 <a name="pc_setting"></a>
-#### PC側の設定
-* PCとcodamaをUSB接続して用いる場合、以下の設定をPC上で行っておきます。
+#### PC側の設定(必要な場合のみ)
+* PCとcodamaをUSB接続して用いたい場合は、以下の設定をPC上で行っておきます。
 ```
 $ mkdir codama
 $ cd codama
@@ -66,9 +68,9 @@ $ git clone https://github.com/YUKAI/codama-doc.git
 $ pip install pyusb # PythonでUSBを動かすライブラリをインストール
 ```
 
-### I2S/I2Cの設定
+### Raspberry Piの I2S/I2Cの設定
 
-codamaはI2S/I2Cを利用します。それらの設定を行います。
+codamaはRaspberry PiのI2S(音声データ通信)/I2C(コマンドデータ通信)を利用します。それらを使えるように設定を行います。
 
 * XMOS社が提供する設定スクリプトを実行します。
 
@@ -77,13 +79,13 @@ $ cd vocalfusion-rpi-setup/
 $ ./setup.sh vocalfusion
 ```
 
-* 音声を録音する Sample Rate を 16KHzに変更する必要があるため、ホームディレクトリ以下に存在する `.asoundrc` に変更を加えます。
+* 音声を録音する Sample Rate を 16KHzに変更する必要があるため、viエディタを使ってホームディレクトリ以下に存在する `.asoundrc` に変更を加えます。
 
 ```
 $ chmod +w ~/.asoundrc
 $ vi ~/.asoundrc
 ```
-
+viエディタの使い方がわからない方は[こちらを参照](https://eng-entrance.com/linux-command-vi)してください<br>
 viエディタを起動したら、`ppcm.i2s_48k` の `rate 48000` を `rate 16000` となるように記述します。以下参考。
 
 ```
