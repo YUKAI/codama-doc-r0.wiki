@@ -1,6 +1,7 @@
 # Raspberry Piの設定ガイド
 
 ここでは、codamaを利用するためのRaspberry Piの設定方法を順を追って説明します。
+すでにRaspberry Piのセットアップが終わっている方は、sshを使って、リモートで[初期設定]をを行っていただいても問題ありません。
 
 ## 必要なハードウェア
 1. Raspberry Pi 2 Model B 以上
