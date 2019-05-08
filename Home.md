@@ -59,8 +59,10 @@ codamaには大きく分けて3通りの使用法があり、これはcodamaの�
 Raspberry Piの処理能力の都合上、**PCを用いて録音する方が高い精度でウェイクアップワードを検知することが可能です。**([PCの内蔵マイクを使う方法](WakeUpWord-With-PC)もありますが、認識精度の都合上非推奨です。)
 
 ## 3. Sebastienを利用したサンプルプログラムの実行
+codama設定が完了したらRaspberry pi用のSebastienを利用したサンプルプログラムが動かせるようになります。<br>
+サンプルプログラムを動かすにはcodamaをRaspberry PiとI2Cで接続するように設定を行なってください。
 
-codamaを取り付けたRaspberryPiはNTTドコモが提供する[/project:SEBASTIEN/](https://dev.smt.docomo.ne.jp/?p=common_page&p_name=sebastien_teaser)を利用して音声による対話を実装することが可能です。
+またサンプルプログラムはNTTドコモが提供する[/project:SEBASTIEN/](https://dev.smt.docomo.ne.jp/?p=common_page&p_name=sebastien_teaser)を利用しており、サンプルをカスタマイズすることで音声による対話を実装することが可能です。
 
 * [Sebastienを利用したサンプルプログラムの実行](https://github.com/YUKAI/codama-doc/tree/master/sebastien)
 
