@@ -5,11 +5,13 @@ Raspberry Piのセットアップが終わっている方は、sshを使って�
 
 ## 必要なハードウェア
 1. Raspberry Pi 2 Model B 以上
-2. Micro USB 電源ケーブル （Raspberry Pi接続用）
+2. Micro USB 電源ケーブルとUSB ACアダプター または Raspberry Pi用ACアダプター(5V 3A以上を推奨)<br>
+   [推奨アダプターはこちらです](https://www.switch-science.com/catalog/2801/)
 3. Micro SD (必要最低用量16GB)
 4. USBキーボードとUSBマウス
 5. HDMIケーブルとモニター
 6. インターネット環境 (有線 or 無線)
+　 
 
 ## [前準備] Raspberry Piのbootイメージの作成 
 
