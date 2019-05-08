@@ -1,4 +1,8 @@
-## codamaとは？
+# codamaとは？
+"ジャービス、今日の天気を教えて"
+
+こんなことができたら面白いですよね。
+codamaを使えば"ジャービス"という言葉をウェイク・アップ・ワードにした音声対話開発ができるようになります。
 
 「codama（こだま）」とは、ユカイ工学株式会社（以下、ユカイ工学）と株式会社NTTドコモ（以下、ドコモ）が、XMOS Ltd（以下、XMOS)のボイス・プロセッサーを採用した音声対話開発キットです。
 
@@ -10,20 +14,22 @@
 
 本ドキュメントは「codama」のセットアップ方法、およびAPIを利用したサンプルプログラムの説明、「codama」をもっと活用するための各パラーメータの設定方法を説明します。
 
-## codamaの設定方法
+# セットアップ方法
+ここではRaspberry piの初期設定から、codamaを使ったウェイク・アップ・ワードの作成を行い、そのウェイク・アップ・ワードを使ってドコモAIエージェントAPIを動かす手順を説明します。
+以下で示す順序通りに設定を進めてください。
 
-codamaを利用するためにはRaspberry Piが必要です。codamaはRaspberry Pi標準の40PINに接続し作動します。ここではRaspberry Piの設定方法および、codamaの設定方法を説明します。
+## 1. codamaの設定方法
+ここではRaspberry Piの設定方法および、codamaの設定方法を説明します。
+1. [Raspberry Piを設定する](Raspberry-Pi-Setup)
+2. [codamaをRaspberry Piに取り付け、設定する](Codama-Setup)
 
-初めてcodamaを使用される場合、以下のRaspberri Piの設定からページに沿って順に行ってください。
+## ２. ウェイク・アップ・ワードを作成する
+"ジャービス","アスラーダ"等あなたの好きな言葉でウェイク・アップ・ワードを作ってみましょう。
 
-* [Raspberry Piの設定ガイド](Raspberry-Pi-Setup)
-* [codamaの取り付けおよび設定ガイド](Codama-Setup)
+ウェイク・アップ・ワードとは、音声スピーカーに対して音声アシスタント機能を呼び出す音声コマンドです。
+このウェイク・アップ・ワードの作成には、YUKAIが提供する専用のツールを利用します。
 
-## ウェイク・アップ・ワード作成ツール
-
-codamaはウェイク・アップ・ワードを自由に設定できます。ウェイク・アップ・ワードとは、音声スピーカーに対して音声アシスタント機能を呼び出す音声コマンドです。ウェイク・アップ・ワードの作成にはYUKAIが提供する専用のツールを利用します。
-
-codamaには大きく分けて3通りの使用法が存在します。ウェイクアップワード作成終了後に希望の形式になるよう接続してください。
+またウェイク・アップ・ワードを作る方法は3通り存在します。ウェイクアップワード作成終了後に希望の形式になるよう接続してください。
 
 1. Raspberry PiとI2C接続するマイクとして使用する場合
 	* 最終的にRaspberry Pi上で完結するためコンパクトになります。
@@ -48,13 +54,24 @@ codamaには大きく分けて3通りの使用法が存在します。ウェイ�
 * [Raspberry PiとUSB接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi-via-USB)
 
 
-## codamaのパラメータ調整
+## 3. codamaのパラメータ調整
 codamaには多数のパラメータが存在し、自由に調整することができます。
 * [codamaのパラメータ一覧](Codama-Parameters)
 * [パラメータの調整方法](Codama-How-to-Change-Parameters)
 
-## Sebastienを利用したサンプルプログラムの実行
+## 4. Sebastienを利用したサンプルプログラムの実行
 
 codamaを取り付けたRaspberryPiはNTTドコモが提供する[/project:SEBASTIEN/](https://dev.smt.docomo.ne.jp/?p=common_page&p_name=sebastien_teaser)を利用して音声による対話を実装することが可能です。
 
 * [Sebastienを利用したサンプルプログラムの実行](https://github.com/YUKAI/codama-doc/tree/master/sebastien)
+
+## 5. codamaを使ってものづくりを楽しむ
+このサンプルに留まらず、オリジナルのプロダクト開発を楽しんでください。
+いくつか作例がありますので、開発の参考にしていただければと思います。
+
+[codamaで遊んでみた](https://qiita.com/dolphin5430/items/3213dd91d26d29aa4c0a)
+
+[Codamaを用いた対話できるロボットの作成](https://qiita.com/mozzz1100/items/2afdf01f89cdb8d99bcc)
+
+[音声認識デバイスを使って声に反応するラジコンを作ってみた](https://qiita.com/KousukeAraki/items/63347ece41a7999916ac)
+
