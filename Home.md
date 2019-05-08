@@ -73,6 +73,8 @@ codama設定が完了したらRaspberry pi用のSebastienを利用したサン�
 調整の詳細に関しては下記ご確認ください。
 * [codamaのパラメータ一覧](Codama-Parameters)
 * [パラメータの調整方法](Codama-How-to-Change-Parameters)
+またcodamaはRaspberry Piに留まらず、PCでの開発も可能です。
+＊ [codamaをPCからUSBデバイスとして認識して開発を行う準備]
 
 # codamaを使ってものづくりを楽しむ
 このサンプルに留まらず、オリジナルのプロダクト開発を楽しんでください。
