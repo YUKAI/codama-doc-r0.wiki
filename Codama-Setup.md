@@ -21,6 +21,8 @@ codamaとマイク基板を付属のケーブルで接続します。
 
 ![connecting2](https://user-images.githubusercontent.com/1875915/50277886-f987ca00-0488-11e9-9060-4dc2bf22de9f.jpg)
 
+**(注意) Raspberry Piとcodamaを40ピンのコネクタでのみの接続でも問題はありませんが、グラグラします。Raspberry piとcodamaが接触すると、最悪の場合壊れる恐れがあるので、Raspberrypi用のスペーサーの取り付けをお勧めします。**
+![IMG_1003](https://user-images.githubusercontent.com/14104069/57359617-0ea09380-71b3-11e9-9538-fdfdf87083e4.jpeg)
 
 <a name="i2s_i2c"></a>
 ## 2.初期設定
