@@ -69,6 +69,8 @@ $ crontab -e
 ```
 このI2Cに関する２行の記述を全て削除し、保存してください。
 
+これでRaspberry Pi上の設定変更は全て完了です。
+
 ### codamaとRaspberry PiをUSB接続する。
 Raspberry PiはcodamaとUSBで接続できるようになったので、実際にcodamaとRaspberry PiをUSBケーブルで接続しましょう。
 
@@ -79,4 +81,13 @@ Raspberry PiはcodamaとUSBで接続できるようになったので、実際�
 Raspberry Piでターミナルを起動し、以下のコマンドを入力してください。
 ```
 $ arecord -l
+**** ハードウェアデバイス CAPTURE のリスト ****
+カード 0: sndrpisimplecar [snd_rpi_simple_card], デバイス 0: simple-card_codec_link snd-soc-dummy-dai-0 []
+  サブデバイス: 1/1
+  サブデバイス #0: subdevice #0
 ```
+この様にデバイスが認識されていればUSB接続ができています。
+
+もし何も見つからず、codamaのUSB接続用のファームウェアの書き込みを行なっていない場合は
+[Raspberry PiとUSB接続にてウェイクアップワードを登録する方法](https://github.com/YUKAI/codama-doc-test/wiki/WakeUpWord-With-RaspberryPi-via-USB#raspberry-pi%E3%81%A8usb%E6%8E%A5%E7%B6%9A%E3%81%AB%E3%81%A6%E3%82%A6%E3%82%A7%E3%82%A4%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%83%AF%E3%83%BC%E3%83%89%E3%82%92%E7%99%BB%E9%8C%B2%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
+の1番、2番を行なってください。
