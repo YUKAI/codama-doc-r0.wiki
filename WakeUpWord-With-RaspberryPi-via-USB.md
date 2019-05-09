@@ -53,18 +53,33 @@ done
 3. [codamaをUSBマイクとして使用するための設定](USB-Microphone-With-Raspberry-Pi)を行ってください。
 
 4. Raspberry PiのWebブラウザを起動します。(Chromium)
-5. [https://tools.codama.me/](https://tools.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
 
-**(注意)この時ブラウザ上でI2C接続用とUSB接続用、どちらのファームウェアをダウンロードするかを最初に選んでください。デフォルトはI2C用となっています。**
+![chromium](https://user-images.githubusercontent.com/14104069/57433022-563a2480-7272-11e9-9d43-8becc70c8791.png)
 
-6. 作成が完了すると`update.bin` がダウンロードできます。
+5. [https://tools-stg.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。この時、I2C接続をしているので、図のようにダウンロードするファームウェアはI2Cを選んでください。デフォルトはI2C用になっています。
+
+![choose I2C](https://user-images.githubusercontent.com/14104069/57433079-7bc72e00-7272-11e9-851b-572ccacf01ec.png)
+
+6. 同じウェイクワードをを４回録音し、ウェイクワードデータを作りましょう。作成が完了すると`update.bin` がダウンロードできます。
 7. [codamaをI2S/I2Cで利用するための設定](Codama-Setup#i2si2cの設定)をもう1度行ってください。
-8. ダウンロードした`update.bin`を`scp`等でRaspberry Piにコピーします。
-9. コンソール画面を起動し、ダウンロードしたファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
-
+8. codamaの真ん中あたりにある白色のジャンパーピンが付いていなかったら、取り付けて、codamaを再起動してください。<br>
+既に白色のジャンパーピンが付いていれば、再起動をする必要はありません。
 ```
+$ ./codama_dfu_i2c reboot
+```
+(ジャンパーピンは画像を参照)
+
+![IMG_1006](https://user-images.githubusercontent.com/14104069/57435375-3148b000-7278-11e9-9750-83330b3c526d.jpeg)
+
+**白色のジャンパーピンについて**<br>
+このジャンパーピンをcodamaに取り付けているかいないかで、ウェイクアップワードを使うのか、それとも使わないのかを判断しています。
+* 取り付けている -> ウェイクアップワードを使わない(登録していたとしても、呼びかけても反応しない。)
+* 取り付けていない -> ウェイクアップワードを使用する。登録したウェイクアップワードに反応するようになる。
+
+9. 先ほどダウンロードした`update.bin`ファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
+``` 
 $ cd codama/codama-doc/utils
-$ ./codama_dfu_i2c write_upgrade {update.binファイルパス}
+$ ./codama_dfu_i2c write_upgrade {update.binファイルパス} 
 Attempting to connect via I2C: connected
 Sending file size: 0x80000 padded to 0x80000
 Info: (writing to i2c. -1 of 3 bytes sent)
@@ -78,14 +93,31 @@ Info: ...DFU_CMD_WRITE_UPGRADE...
 Written bytes: 0x80000
 done
 ```
+ファイルパスの例ですが、Raspberry Piの場合、特に設定していなければdownloadフォルダに`update.bin`ファイルはダウンロードされます。
+特に設定していない場合は
+```
+$ cd codama/codama-doc/utils
+$ ./codama_dfu_i2c write_upgrade /home/pi/Downloads/update.bin
+```
+と入力することで実行できます。
 
 `done` 表示されたら書き込みが完了しています。
 
-10. codamaを**Raspberry PiにUSB接続したマイク**として使用したい場合は、[codamaをUSBマイクとして使用するための設定](USB-Microphone-With-Raspberry-Pi)をもう1度行ってください。この場合はこれで終了となります。
+10. 白色のジャンパーピンを外したら以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。
 
-11. 希望する形態に応じて機器を接続してください。
-	* Raspberry PiとI2C接続 ---- そのままでOKです。
+```
+$ ./codama_dfu_i2c reboot
+```
+![IMG_1008](https://user-images.githubusercontent.com/14104069/57436042-dca63480-7279-11e9-8900-a9dc23e4619c.jpeg)
+
+**(注意) ジャンパーピンを外さないで実行すると、デフォルトの設定のままとなり、登録したトリガーワードが呼ばれません。必ず外してcodamaを使用して下さい**
+
+11. 接続方法を切り替える(必要がある場合のみ)
+録音方法とは別の方法で動作させる時は以下で示す手順に沿って変更してください。
+	* Raspberry PiとI2C接続 ---- 10番の手順で出来たシステムのままでOKです。
+        * Raspberry PiとUSB接続 ---- [codamaをUSBマイクとして用いる設定](USB-Microphone-With-Raspberry-Pi)もう1度行ってください。
 	* PCとUSB接続 ---- [PCのブラウザでウェイクアップワード作成](WakeUpWord-With-Codama-PC)の手順3から6を行ってください。
 
 以上で設定は終了です。早速動作確認してみましょう。
-* [ウェイクアップワードの動作確認](Codama-Setup#5ウェイクアップワードの動作確認)
+
+* [ウェイクアップワードの動作確認](https://github.com/YUKAI/codama-doc-test/wiki/regist-wake-up-word#%E3%82%A6%E3%82%A7%E3%82%A4%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%83%AF%E3%83%BC%E3%83%89%E3%81%AE%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D)
