@@ -7,7 +7,9 @@ Windows/Mac/Linuxのブラウザを利用してウェイク・アップ・ワー
 **この選択は最終的なcodamaの利用方法をI2CでRaspberry Piと組み合わせて使うのか、それともUSB機器として使うのかのどちらかで決めるものです。I2Cで録音をしているのでI2Cというわけではありません。**
 
 ![choose I2C](https://user-images.githubusercontent.com/14104069/57433079-7bc72e00-7272-11e9-851b-572ccacf01ec.png)
+
 2. 作成が完了すると`update.bin` がダウンロードできます。
+
 3. PCでダウンロードした`update.bin`をRaspberry Piに送ります。<br>
 このやり方は`scp`等色々ありますが、慣れていない方はUSBメモリなどを使うことでデータを送るのが良いのではないかと思います。
 
