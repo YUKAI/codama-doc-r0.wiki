@@ -71,9 +71,11 @@ done
 
 ![chromium](https://user-images.githubusercontent.com/14104069/57433022-563a2480-7272-11e9-9d43-8becc70c8791.png)
 
-6. [https://tools-stg.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。この時、USB接続をしているので、図のようにダウンロードするファームウェアはUSBを選んでください。デフォルトはI2C用になっています。ご注意ください。
+6. [https://tools-stg.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
+<br>途中にI2CかUSBを選ぶ項目があります。デフォルトではI2Cになっています。<br>
+**この選択は最終的なcodamaの利用方法をI2CでRaspberry Piと組み合わせて使うのか、それともUSB機器として使うのかのどちらかで決めるものです。I2Cで録音をしているのでI2Cというわけではありません。**
 
-![chooseUSB](https://user-images.githubusercontent.com/14104069/57448177-b7262480-7293-11e9-9bd1-0a835dec2e0e.png)
+![choose I2C](https://user-images.githubusercontent.com/14104069/57433079-7bc72e00-7272-11e9-851b-572ccacf01ec.png)
 
 7. 同じウェイクワードをを４回録音し、ウェイクワードデータを作りましょう。作成が完了すると`update.bin` がダウンロードできます。
 8. [codamaをI2S/I2Cで利用するための設定](Codama-Setup#i2s_i2c)をもう1度行ってください。
