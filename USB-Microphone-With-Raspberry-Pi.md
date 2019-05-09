@@ -1,4 +1,4 @@
-## Raspberry PiのUSBコネクターにcodamaを接続して、USBマイクとして利用する
+## Raspberry PiのUSBコネクタにcodamaを接続して、USBマイクとして利用する
 
 ここではcodamaをRaspberry PiのUSB接続し、USBマイクとして利用する方法を説明します。
 
@@ -55,20 +55,28 @@ $ vi /usr/share/alsa/alsa.conf
 ```
 
 ### xmosのスクリプトの実行を停止させる。
-
-```bash
+Raspberry Piとcodamaを接続していると、デフォルトではI2C接続されるように設定されています。<br>
+これをRaspberry Pi起動時に起動しないようにします。
+Raspberry pi上のターミナルで以下のコマンドを入力してください。
+```
 $ crontab -e
 ```
-* 上記でI2Cに関する記述を削除し、保存して終了。
+するとエディタが起動し、以下の２行が記述されたファイルが表示されます。
+```
+@reboot sh /home/pi/codama/vocalfusion-rpi-setup/resources/load_i2s_driver.sh
+@reboot sh /home/pi/codama/vocalfusion-rpi-setup/resources/load_i2c_gpio_driver.sh
 
-### 接続
-* RaspberryPiをシャットダウンし、電源ケーブルを抜きます。
-* codamaのUSBコネクターをRaspberry PiのUSBコネクターに接続します。
-* ジャンパーを取り外します。<br><br>
-**(注意) ジャンパーピンを外さないで実行すると、デフォルトの設定のままとなります。必ず外してcodamaを使用して下さい**
+```
+このI2Cに関する２行の記述を全て削除し、保存してください。
 
-* Raspberry Piを起動します。事前にUSB接続用のファームウェアを書き込んでいる場合、以下のコマンドでUSBマイクとして認識されていることが確認できます。
+### codamaとRaspberry PiをUSB接続する。
+Raspberry PiはcodamaとUSBで接続できるようになったので、実際にcodamaとRaspberry PiをUSBケーブルで接続しましょう。
 
+1. 安全のため、RaspberryPiをシャットダウンし、電源ケーブルを抜きます。
+2. codamaのUSBコネクタをRaspberry PiのUSBコネクタに接続します。
+3. Raspberry Piに電源ケーブルを接続し、起動します。<br>
+事前にUSB接続用のファームウェアを書き込んでいる場合、以下のコマンドでUSBマイクとして認識されていることが確認できます。
+Raspberry Piでターミナルを起動し、以下のコマンドを入力してください。
 ```
 $ arecord -l
 ```
