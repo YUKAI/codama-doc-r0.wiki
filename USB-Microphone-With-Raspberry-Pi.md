@@ -5,26 +5,36 @@
 **I2C接続に戻す場合はこれらの設定は消去(元の状態に戻す)してください**
 
 ### 設定ファイルの追加
+Raspberry Pi上でUSBマイクとして利用するための設定ファイルを作成します。
+Raspberry Piでターミナルを起動します。
 
-`/etc/modprobe.d/alsa-base.conf` を新規に作成し、以下の設定を記述します。
-
-* `/etc/modprobe.d/alsa-base.conf` をエディタで作成する
+起動したら、`etc/modprobe.d`ディレクトリに移動します
+そして`/etc/modprobe.d/alsa-base.conf` を新規に作成し、以下の設定を記述します。
 
 ```
-$ /etc/modprobe.d/alsa-base.conf
+$ cd /etc/modprobe.d/
+$ vi alsa-base.conf
 ```
-
-* 以下の内容を記述します
+すると`alsa-base.conf`という名前のファイルが生成され、viエディタが表示されます
+<br>
+続けて以下の内容を記述します。
+viエディタの使い方がわからない方は[こちらを参照](https://eng-entrance.com/linux-command-vi)してください<br>
 
 ```
 options snd slots=snd_usb_audio
 options snd_usb_audio index=0
 ```
+記述したら保存し、viエディタを終了してください。  
 
 ### 設定ファイルの編集
+次にRaspbery Pi上のターミナルで`/usr/share/alsa/alsa.conf`の編集をします。<br>
+以下のコマンドを入力してviエディタを表示します。
 
-* `/usr/share/alsa/alsa.conf` の `@hooks` に含まれる ` "~/.asoundrc"` をコメントアウトします
-
+```
+$ vi /usr/share/alsa/alsa.conf
+```
+表示できたら、`@hooks` に含まれる ` "~/.asoundrc"` をコメントアウトします。<br>
+` "~/.asoundrc"`が記述されている行の一番前に`#`を記述ことでコメントアウトになります。
 ```
 @hooks [
         {
@@ -38,7 +48,7 @@ options snd_usb_audio index=0
                                 ]
                         }
                         "/etc/asound.conf"
-#                        "~/.asoundrc"   ← コメントアウト
+#                        "~/.asoundrc"   ← "#"をつけてコメントアウト
                 ]
                 errors false
         }
