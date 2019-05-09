@@ -68,6 +68,7 @@ done
 6. codamaのジャンパーピンを外し、Raspberry Pi の USBコネクターを電源に接続します。<br>
    また、codama の USB コネクターを、Windows/Mac/LinuxのUSB端子に接続します。(画像参照のこと)
 ![image](https://user-images.githubusercontent.com/14104069/54332508-cad15800-4661-11e9-89cf-137351ab1f09.JPG)
+
 7.[https://tools-stg.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。この時、USB接続をしているので、図のようにダウンロードするファームウェアはUSBを選んでください。デフォルトはI2C用になっています。ご注意ください。
 
 ![chooseUSB](https://user-images.githubusercontent.com/14104069/57448177-b7262480-7293-11e9-9bd1-0a835dec2e0e.png)
@@ -76,7 +77,7 @@ done
 9. Raspberry Piの電源を抜き、codamaからUSBケーブルを取り外します。
 10. SDカードをRaspberry Piに取りつけ、codamaに白色のジャンパーピンを取り付け、電源ケーブルを接続。RaspberryPiを起動します。
 11. PCでダウンロードした`update.bin`をRaspberry Piに送ります。<br>
-　　 このやり方は`scp`等色々ありますが、慣れていない方はUSBメモリなどを使うことでデータを送るのが良いのではないかと思います。
+このやり方は`scp`等色々ありますが、慣れていない方はUSBメモリなどを使うことでデータを送るのが良いのではないかと思います。
 12. Raspberry Piでターミナルを起動し、ダウンロードしたファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
 
 ```
@@ -95,19 +96,28 @@ Info: ...DFU_CMD_WRITE_UPGRADE...
 Written bytes: 0x80000
 done
 ```
+ファイルパスの例ですが、Raspberry Pi上のdownloadフォルダに`update.bin`ファイルがある場合は、
+```
+$ cd codama/codama-doc/utils
+$ ./codama_dfu_i2c write_upgrade /home/pi/Downloads/update.bin
+```
+と入力することで実行できます。
 
 `done` 表示されたら書き込みが完了しています。
 
-13. 再び白色のジャンパーピンを外し、以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。<br><br>
-**(注意) ジャンパーピンを外さないで実行すると、デフォルトの設定のままとなり、登録したトリガーワードが呼ばれません。必ず外してcodamaを使用して下さい**
+13. codamaに取り付けられている白色のジャンパーピンを外したら以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。
+
 ```
 $ ./codama_dfu_i2c reboot
 ```
+![IMG_1008](https://user-images.githubusercontent.com/14104069/57436042-dca63480-7279-11e9-8900-a9dc23e4619c.jpeg)
 
-14. 希望する形態に応じて機器を接続してください。
+**(注意) ジャンパーピンを外さないで実行すると、デフォルトの設定のままとなり、登録したトリガーワードが呼ばれません。必ず外してcodamaを使用して下さい**
+
+14. 接続方法を切り替える(必要がある場合のみ)
 	* Raspberry PiとI2C接続 ---- そのままでOKです。
 	* Raspberry PiとUSB接続 ---- [codamaをUSBマイクとして用いる設定](USB-Microphone-With-Raspberry-Pi)を行ってください。
-	* PCとUSB接続 ---- [PCのブラウザでウェイクアップワード作成](WakeUpWord-With-Codama-PC)の手順3から6を行ってください。
+	* PCとUSB接続 ---- Raspberry Piをシャットダウンし、SＤカードを抜いて、再び電源を起動してください。そして、PCとcodamaのUSBポートをUSBケーブルで繋いでください。
 
 以上で設定は終了です。早速動作確認してみましょう。
-* [ウェイクアップワードの動作確認](Codama-Setup#5ウェイクアップワードの動作確認)
+* [ウェイクアップワードの動作確認](regist-wake-up-word#confirm)
