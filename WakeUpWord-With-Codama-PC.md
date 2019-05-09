@@ -70,12 +70,14 @@ done
 
 ![image](https://user-images.githubusercontent.com/14104069/54332508-cad15800-4661-11e9-89cf-137351ab1f09.JPG)
 
-7.[https://tools-stg.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。この時、USB接続をしているので、図のようにダウンロードするファームウェアはUSBを選んでください。デフォルトはI2C用になっています。ご注意ください。
+7.[https://tools-stg.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
+<br>途中にI2CかUSBを選ぶ項目があります。デフォルトではI2Cになっています。<br>
+**この選択は最終的なcodamaの利用方法をI2CでRaspberry Piと組み合わせて使うのか、それともUSB機器として使うのかのどちらかで決めるものです。I2Cで録音をしているのでI2Cというわけではありません。**
 
-![chooseUSB](https://user-images.githubusercontent.com/14104069/57448177-b7262480-7293-11e9-9bd1-0a835dec2e0e.png)
+![choose I2C](https://user-images.githubusercontent.com/14104069/57433079-7bc72e00-7272-11e9-851b-572ccacf01ec.png)
 
 8. 同じウェイクワードをを４回録音し、ウェイクワードデータを作りましょう。作成が完了すると`update.bin` がダウンロードできます。
-9. Raspberry Piの電源を抜き、codamaからUSBケーブルを取り外します。
+9. Raspberry Piの電源を抜き、codama からUSBケーブルを取り外します。
 10. SDカードをRaspberry Piに取りつけ、codamaに白色のジャンパーピンを取り付け、電源ケーブルを接続。RaspberryPiを起動します。
 11. PCでダウンロードした`update.bin`をRaspberry Piに送ります。<br>
 このやり方は`scp`等色々ありますが、慣れていない方はUSBメモリなどを使うことでデータを送るのが良いのではないかと思います。
