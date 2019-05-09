@@ -97,4 +97,4 @@ $ ./codama_dfu_i2c reboot
 
 以上で設定は終了です。早速動作確認をしてみましょう。
 
-* [ウェイクアップワードの動作確認](https://github.com/YUKAI/codama-doc-test/wiki/regist-wake-up-word#%E3%82%A6%E3%82%A7%E3%82%A4%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%83%AF%E3%83%BC%E3%83%89%E3%81%AE%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D)
+* [ウェイクアップワードの動作確認](regist-wake-up-word#confirm)
