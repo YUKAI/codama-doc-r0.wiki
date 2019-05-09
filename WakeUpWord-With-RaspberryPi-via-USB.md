@@ -76,7 +76,7 @@ $ ./codama_dfu_i2c reboot
 ![choose I2C](https://user-images.githubusercontent.com/14104069/57433079-7bc72e00-7272-11e9-851b-572ccacf01ec.png)
 
 7. 同じウェイクワードをを４回録音し、ウェイクワードデータを作りましょう。作成が完了すると`update.bin` がダウンロードできます。
-8. [codamaをI2S/I2Cで利用するための設定](Codama-Setup#i2si2cの設定)をもう1度行ってください。
+8. [codamaをI2S/I2Cで利用するための設定](Codama Setup#i2si2cの設定)をもう1度行ってください。
 9. 先ほどダウンロードした`update.bin`ファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
 ``` 
 $ cd codama/codama-doc/utils
