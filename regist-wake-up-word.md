@@ -63,7 +63,7 @@ KEYWORDDETECT:0
 
 * PCとUSB接続している場合
 
-[PC側での設定を終えていない場合](codama use PC)は以下を先に実行します。
+[PC側での設定を終えていない場合](codama-use-PC)は以下を先に実行します。
 ```
 $ mkdir codama
 $ cd codama
