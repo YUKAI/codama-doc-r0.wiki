@@ -91,7 +91,7 @@ KEYWORDDETECT:0
 
 Ctrl + cを押して、プログラムを終了させます。
 
-またRaspberry Piと接続している場合、codamaはウェイク・アップ・ワードの検出が行われると、GPIO27をHIGHに設定します。以下のコマンドを実行し、GPIO27にHIGHが設定されることを確認しましょう。
+またRaspberry Piと接続している場合、codamaはウェイク・アップ・ワードの検出が行われると、GPIO27がHIGHになります。以下のコマンドを実行し、GPIO27にHIGHが設定されることを確認しましょう。
 
 ```
 while true; do `sleep 0.2s` gpio -g read 27 ;done
