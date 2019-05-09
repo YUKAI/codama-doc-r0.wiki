@@ -76,6 +76,9 @@ Raspberry PiはcodamaとUSBで接続できるようになったので、実際�
 
 1. 安全のため、RaspberryPiをシャットダウンし、電源ケーブルを抜きます。
 2. codamaのUSBコネクタをRaspberry PiのUSBコネクタに接続します。
+
+![IMG_1009](https://user-images.githubusercontent.com/14104069/57453498-81883800-72a1-11e9-903a-1ff7e110b1de.jpeg)
+
 3. Raspberry Piに電源ケーブルを接続し、起動します。<br>
 事前にUSB接続用のファームウェアを書き込んでいる場合、以下のコマンドでUSBマイクとして認識されていることが確認できます。
 Raspberry Piでターミナルを起動し、以下のコマンドを入力してください。
