@@ -68,16 +68,6 @@ $ git clone https://github.com/YUKAI/codama-doc.git
 $ sudo apt-get -y install audacity
 ```
 
-<a name="pc_setting"></a>
-#### PC側の設定(必要な場合のみ)
-* PCとcodamaをUSB接続して用いたい場合は、以下の設定をPC上で行っておきます。
-```
-$ mkdir codama
-$ cd codama
-$ git clone https://github.com/YUKAI/codama-doc.git
-$ pip install pyusb # PythonでUSBを動かすライブラリをインストール
-```
-
 ### Raspberry Piの I2S/I2Cの設定
 
 codamaはRaspberry PiのI2S(音声データ通信)/I2C(コマンドデータ通信)を利用します。それらを使えるように設定を行います。
