@@ -2,13 +2,15 @@
 
 Raspberry Piのブラウザを利用してウェイク・アップ・ワードを作成できます。ここでは、codamaをRaspberry PiにUSBで接続し、音声入力装置として動作させて、ウェイク・アップ・ワードを作成する方法について説明します。
 
-1. コンソール画面を起動し、`load_i2c_gpio_driver.sh`ファイルをエディタ開きます。
+1. Raspberry Pi上でターミナルを起動し、`load_i2c_gpio_driver.sh`ファイルをviエディタ開きます。<br>
+ターミナルで以下の内容を１行ずつ入力してください。
  
 ```
 $ cd codama/vocalfusion-rpi-setup/resources/
 $ vi load_i2c_gpio_driver.sh 
 ```
-エディタでファイルを開いたら、下記コードで示すように`sudo insmod i2c-gpio-param.ko`の次の行にスリープコマンドを追加します。
+エディタで`load_i2c_gpio_driver.sh`ファイルを開いたら、下記コードで示すように`sudo insmod i2c-gpio-param.ko`の次の行にスリープコマンド`sleep 3`を追加します。<br>
+viエディタの使い方がわからない方は[こちらを参照](https://eng-entrance.com/linux-command-vi)してください<br>
 
 ```
 cd /home/pi/codama/vocalfusion-rpi-setup/i2c-gpio-param
@@ -27,7 +29,8 @@ aplay dummy > /dev/null 2>&1
 ```
 追加したら保存し、エディタを終了してください。
 
-2. codama を USB Audio として使用するためのファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
+2. Raspberry Piを使って、codama を USB Audio として使用するためのファイルを書き込みます。<br>
+書き込みには `codama_dfu_i2c` コマンドを利用します。引き続きRaspberry Pi上でターミナルを使い、下記コマンドを１行ずつ入力してください。<br>書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
 
 ```
 $ cd
