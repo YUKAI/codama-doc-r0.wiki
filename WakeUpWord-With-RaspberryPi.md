@@ -24,7 +24,7 @@
 * 取り付けていない -> ウェイクアップワードを使用する。登録したウェイクアップワードに反応するようになる。
 　　　　　　　　　　
 
-5. Raspberry Pi上でターミナルを起動し、`load_i2c_gpio_driver.sh`ファイルをエディタ開きます。<br>
+5. Raspberry Pi上でターミナルを起動し、`load_i2c_gpio_driver.sh`ファイルをviエディタ開きます。<br>
 ターミナルで以下の内容を１行ずつ入力してください。
 ```
 $ cd codama/vocalfusion-rpi-setup/resources/
@@ -48,10 +48,10 @@ sudo sh -c 'echo 7 > /sys/class/i2c-gpio/remove_bus'
 arecord -d 1 > /dev/null 2>&1
 aplay dummy > /dev/null 2>&1
 ```
-追加したら保存し、エディタを終了してください。
+追加したら保存し、エディタを終了してください。    
 
 6. 先ほどダウンロードした`update.bin`ファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
-```
+``` 
 $ cd codama/codama-doc/utils
 $ ./codama_dfu_i2c write_upgrade {update.binファイルパス} 
 Attempting to connect via I2C: connected
