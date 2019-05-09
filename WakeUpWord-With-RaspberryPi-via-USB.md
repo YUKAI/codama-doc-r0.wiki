@@ -50,20 +50,8 @@ done
 
 `done` 表示されたら書き込みが完了しています。
 
-3. [codamaをUSBマイクとして使用するための設定](USB-Microphone-With-Raspberry-Pi)を行ってください。
-
-4. Raspberry PiのWebブラウザを起動します。(Chromium)
-
-![chromium](https://user-images.githubusercontent.com/14104069/57433022-563a2480-7272-11e9-9d43-8becc70c8791.png)
-
-5. [https://tools-stg.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。この時、I2C接続をしているので、図のようにダウンロードするファームウェアはI2Cを選んでください。デフォルトはI2C用になっています。
-
-![choose I2C](https://user-images.githubusercontent.com/14104069/57433079-7bc72e00-7272-11e9-851b-572ccacf01ec.png)
-
-6. 同じウェイクワードをを４回録音し、ウェイクワードデータを作りましょう。作成が完了すると`update.bin` がダウンロードできます。
-7. [codamaをI2S/I2Cで利用するための設定](Codama-Setup#i2si2cの設定)をもう1度行ってください。
-8. codamaの真ん中あたりにある白色のジャンパーピンが付いていなかったら、取り付けて、codamaを再起動してください。<br>
-既に白色のジャンパーピンが付いていれば、再起動をする必要はありません。
+3.ジャンパーピンの有無を確認します。codamaの真ん中あたりにある白色のジャンパーピンが付いていなかったら、取り付けて、codamaを再起動してください。<br>
+既に白色のジャンパーピンが付いていれば、再起動をする必要はないので、この手順を飛ばして4番に進んでください。
 ```
 $ ./codama_dfu_i2c reboot
 ```
@@ -76,6 +64,19 @@ $ ./codama_dfu_i2c reboot
 * 取り付けている -> ウェイクアップワードを使わない(登録していたとしても、呼びかけても反応しない。)
 * 取り付けていない -> ウェイクアップワードを使用する。登録したウェイクアップワードに反応するようになる。
 
+
+4. [codamaをUSBマイクとして使用するための設定](USB-Microphone-With-Raspberry-Pi)を行ってください。
+
+5. Raspberry PiのWebブラウザを起動します。(Chromium)
+
+![chromium](https://user-images.githubusercontent.com/14104069/57433022-563a2480-7272-11e9-9d43-8becc70c8791.png)
+
+6. [https://tools-stg.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。この時、I2C接続をしているので、図のようにダウンロードするファームウェアはI2Cを選んでください。デフォルトはI2C用になっています。
+
+![choose I2C](https://user-images.githubusercontent.com/14104069/57433079-7bc72e00-7272-11e9-851b-572ccacf01ec.png)
+
+7. 同じウェイクワードをを４回録音し、ウェイクワードデータを作りましょう。作成が完了すると`update.bin` がダウンロードできます。
+8. [codamaをI2S/I2Cで利用するための設定](Codama-Setup#i2si2cの設定)をもう1度行ってください。
 9. 先ほどダウンロードした`update.bin`ファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
 ``` 
 $ cd codama/codama-doc/utils
@@ -103,7 +104,7 @@ $ ./codama_dfu_i2c write_upgrade /home/pi/Downloads/update.bin
 
 `done` 表示されたら書き込みが完了しています。
 
-10. 白色のジャンパーピンを外したら以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。
+10. codamaに取り付けられている白色のジャンパーピンを外したら以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。
 
 ```
 $ ./codama_dfu_i2c reboot
