@@ -10,13 +10,15 @@
 
 ![choose I2C](https://user-images.githubusercontent.com/14104069/57433079-7bc72e00-7272-11e9-851b-572ccacf01ec.png)
 
-3. 同じ音声を４回録音し、作成が完了すると`update.bin` がダウンロードできます。
-4. Raspberry Piの電源を落としてください。<br>このときcodamaの真ん中あたりにある白色のジャンパーピンが付いていなかったら、取り付けてください。<br>
+3. 同じウェイクワードをを４回録音し、ウェイクワードデータを作りましょう。作成が完了すると`update.bin` がダウンロードできます。
+4. codamaの真ん中あたりにある白色のジャンパーピンが付いていなかったら、取り付けて、Raspberry Piを再起動してください。<br>
+既に白色のジャンパーピンが付いていれば、再起動をする必要はありません。
+
 (ジャンパーピンは画像を参照)
 
-![image](https://user-images.githubusercontent.com/14104069/54332361-3c5cd680-4661-11e9-9d0b-e3fedce37466.JPG)
+![IMG_1006](https://user-images.githubusercontent.com/14104069/57435375-3148b000-7278-11e9-9750-83330b3c526d.jpeg)
 
-**白色のジャンパーピンについて**
+**白色のジャンパーピンについて**<br>
 このジャンパーピンをcodamaに取り付けているかいないかで、ウェイクアップワードを使うのか、それとも使わないのかを判断しています。
 * 取り付けている -> ウェイクアップワードを使わない(登録していたとしても、呼びかけても反応しない。)
 * 取り付けていない -> ウェイクアップワードを使用する。登録したウェイクアップワードに反応するようになる。
@@ -28,7 +30,8 @@
 $ cd codama/vocalfusion-rpi-setup/resources/
 $ vi load_i2c_gpio_driver.sh 
 ```
-エディタで`load_i2c_gpio_driver.sh`ファイルを開いたら、下記コードで示すように`sudo insmod i2c-gpio-param.ko`の次の行にスリープコマンドを追加します。
+エディタで`load_i2c_gpio_driver.sh`ファイルを開いたら、下記コードで示すように`sudo insmod i2c-gpio-param.ko`の次の行にスリープコマンド`sleep 3`を追加します。<br>
+viエディタの使い方がわからない方は[こちらを参照](https://eng-entrance.com/linux-command-vi)してください<br>
 
 ```
 cd /home/pi/codama/vocalfusion-rpi-setup/i2c-gpio-param
@@ -46,14 +49,11 @@ arecord -d 1 > /dev/null 2>&1
 aplay dummy > /dev/null 2>&1
 ```
 追加したら保存し、エディタを終了してください。
-viエディタの使い方がわからない方は[こちらを参照](https://eng-entrance.com/linux-command-vi)してください<br>
 
 6. 先ほどダウンロードした`update.bin`ファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
-ここでいう
-
 ```
 $ cd codama/codama-doc/utils
-$ ./codama_dfu_i2c write_upgrade {update.binファイルパス}
+$ ./codama_dfu_i2c write_upgrade {update.binファイルパス} 
 Attempting to connect via I2C: connected
 Sending file size: 0x80000 padded to 0x80000
 Info: (writing to i2c. -1 of 3 bytes sent)
@@ -67,20 +67,32 @@ Info: ...DFU_CMD_WRITE_UPGRADE...
 Written bytes: 0x80000
 done
 ```
+ファイルパスの例ですが、Raspberry Piの場合、特に設定していなければdownloadフォルダに`update.bin`ファイルはダウンロードされます。
+特に設定していない場合は
+```
+$ cd codama/codama-doc/utils
+$ ./codama_dfu_i2c write_upgrade /home/pi/Downloads/update.bin
+```
+と入力することで実行できます。
 
 `done` 表示されたら書き込みが完了しています。
 
 7. 白色のジャンパーピンを外したら以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。
 
-**(注意) ジャンパーピンを外さないで実行すると、デフォルトの設定のままとなり、登録したトリガーワードが呼ばれません。必ず外してcodamaを使用して下さい**
-
 ```
 $ ./codama_dfu_i2c reboot
 ```
-8. 希望する形態に応じて機器を接続してください。
+![IMG_1008](https://user-images.githubusercontent.com/14104069/57436042-dca63480-7279-11e9-8900-a9dc23e4619c.jpeg)
+
+**(注意) ジャンパーピンを外さないで実行すると、デフォルトの設定のままとなり、登録したトリガーワードが呼ばれません。必ず外してcodamaを使用して下さい**
+
+
+8. 接続方法を切り替える(必要がある場合のみ)
+録音方法とは別の方法で動作させる時は以下で示す手順に沿って変更してください。
 	* Raspberry PiとI2C接続 ---- そのままでOKです。
 	* Raspberry PiとUSB接続 ---- [codamaをUSBマイクとして用いる設定](USB-Microphone-With-Raspberry-Pi)を行ってください。
 	* PCとUSB接続 ---- [PCのブラウザでウェイクアップワード作成](WakeUpWord-With-Codama-PC)の手順3から6を行ってください。
 
 以上で設定は終了です。早速動作確認をしてみましょう。
+
 * [ウェイクアップワードの動作確認](https://github.com/YUKAI/codama-doc-test/wiki/regist-wake-up-word#%E3%82%A6%E3%82%A7%E3%82%A4%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%83%AF%E3%83%BC%E3%83%89%E3%81%AE%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D)
