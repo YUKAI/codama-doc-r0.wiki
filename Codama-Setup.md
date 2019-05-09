@@ -137,4 +137,4 @@ Playing WAVE '/tmp/test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
 
 次に、ウェイクアップワードを録音し、codamaに登録しましょう。
 
-[ウェイク・アップ・ワードの作成、動作確認をする](regist-wake-up-word)
+* [ウェイク・アップ・ワードの作成、動作確認をする](regist-wake-up-word)
