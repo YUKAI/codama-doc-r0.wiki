@@ -2,13 +2,14 @@
 
 Windows/Mac/Linuxのブラウザを利用してウェイク・アップ・ワードを作成できます。ここでは、codamaをPCにUSBで接続し、音声入力装置として動作させて、ウェイク・アップ・ワードを作成する方法について説明します。
 
-1. コンソール画面を起動し、`load_i2c_gpio_driver.sh`ファイルをエディタ開きます。
- 
+1. codamaが接続されたRaspberry Pi上でターミナルを起動し、`load_i2c_gpio_driver.sh`ファイルをviエディタ開きます。<br>
+ターミナルで以下の内容を１行ずつ入力してください。
 ```
 $ cd codama/vocalfusion-rpi-setup/resources/
 $ vi load_i2c_gpio_driver.sh 
 ```
-エディタでファイルを開いたら、下記コードで示すように`sudo insmod i2c-gpio-param.ko`の次の行にスリープコマンドを追加します。
+エディタで`load_i2c_gpio_driver.sh`ファイルを開いたら、下記コードで示すように`sudo insmod i2c-gpio-param.ko`の次の行にスリープコマンド`sleep 3`を追加します。<br>
+viエディタの使い方がわからない方は[こちらを参照](https://eng-entrance.com/linux-command-vi)してください<br>
 
 ```
 cd /home/pi/codama/vocalfusion-rpi-setup/i2c-gpio-param
@@ -25,7 +26,7 @@ sudo sh -c 'echo 7 > /sys/class/i2c-gpio/remove_bus'
 arecord -d 1 > /dev/null 2>&1
 aplay dummy > /dev/null 2>&1
 ```
-追加したら保存し、エディタを終了してください。
+追加したら保存し、エディタを終了してください。    
 
 2. codama を USB Audio として使用するためのファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
 
@@ -47,7 +48,7 @@ done
 
 `done` 表示されたら書き込みが完了しています。
 
-3. Raspberry Piをシャットダウンします。
+3. Raspberry Piをシャットダウンし、電源ケーブルを抜きます。
 4. SDカードをRaspberry Piから取り外します。
 5. codamaのジャンパーピンを外し、Raspberry Pi の USBコネクターを電源に接続します。(画像参照のこと)
 6. codama の USB コネクターを、Windows/Mac/LinuxのUSB端子に接続します。
