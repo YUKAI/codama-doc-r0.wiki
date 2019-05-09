@@ -1,13 +1,16 @@
-# Raspberry Piのブラウザを利用してウェイク・アップ・ワードを作成する
+# Raspberry Piのブラウザを利用してウェイク・アップ・ワードを作成する(I2C接続の場合)
 
-ウェイク・アップ・ワードを作成するには、検出精度をあげるため、codamaのボードを利用して音声を録音する必要があります。ここでは、codamaを取り付けたRaspberry Piを利用する方法を説明します。
+ウェイク・アップ・ワードを作成するには、検出精度をあげるため、codamaのボードを利用して音声を録音する必要があります。ここでは、codamaを取り付けたRaspberry Piを利用する方法を説明します。この時、codamaはRaspberry Piと**I2C接続したマイク**として使用しています。
 
 1. Raspberry Pi上でWebブラウザを起動します。(Chromium)
-2. [https://tools.codama.me/](https://tools.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
 
-**(注意)この時ブラウザ上でI2C接続用とUSB接続用、どちらのファームウェアをダウンロードするかを最初に選んでください。デフォルトはI2C用となっています。**
+![chromium](https://user-images.githubusercontent.com/14104069/57433022-563a2480-7272-11e9-9d43-8becc70c8791.png)
 
-3. 作成が完了すると`update.bin` がダウンロードできます。
+2. [https://tools-stg.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。この時、I2C接続をしているので、図のようにダウンロードするファームウェアはI2Cを選んでください。デフォルトはI2C用になっています。
+
+![choose I2C](https://user-images.githubusercontent.com/14104069/57433079-7bc72e00-7272-11e9-851b-572ccacf01ec.png)
+
+3. 同じ音声を４回録音し、作成が完了すると`update.bin` がダウンロードできます。
 4. Raspberry Piの電源を落としてください。<br>このときcodamaの真ん中あたりにある白色のジャンパーピンが付いていなかったら、取り付けてください。<br>
 (ジャンパーピンは画像を参照)
 
