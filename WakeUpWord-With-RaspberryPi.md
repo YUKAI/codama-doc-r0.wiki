@@ -93,7 +93,7 @@ $ ./codama_dfu_i2c reboot
 録音方法とは別の方法で動作させる時は以下で示す手順に沿って変更してください。
 	* Raspberry PiとI2C接続 ---- そのままでOKです。
 	* Raspberry PiとUSB接続 ---- [codamaをUSBマイクとして用いる設定](USB-Microphone-With-Raspberry-Pi)を行ってください。
-	* PCとUSB接続 ---- [PCのブラウザでウェイクアップワード作成](WakeUpWord-With-Codama-PC)の手順3から6を行ってください。
+	* PCとUSB接続 ---- [PCのブラウザでウェイクアップワード作成](WakeUpWord-With-Codama-PC)の手順2から6を行ってください。
 
 以上で設定は終了です。早速動作確認をしてみましょう。
 
