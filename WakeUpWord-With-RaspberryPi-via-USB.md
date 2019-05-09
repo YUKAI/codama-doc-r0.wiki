@@ -64,7 +64,7 @@ done
 
 `done` 表示されたら書き込みが完了しています。
 
-4. [codamaをUSBマイクとして使用するための設定](USB-Microphone-With-Raspberry-Pi)を行ってください。
+4. [Raspberry PiでcodamaをUSBマイクとして使用するための設定](USB-Microphone-With-Raspberry-Pi)を行ってください。
 **この設定が終わったら必ずcodamaの白色ジャンパーピンを外してください。**
 
 5. Raspberry PiのWebブラウザを起動します。(Chromium)
