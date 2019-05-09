@@ -1,4 +1,4 @@
-# Raspberry Piのブラウザを利用してウェイク・アップ・ワードを作成する(I2C接続の場合)
+# Raspberry Piのブラウザを利用してウェイク・アップ・ワードを作成する(I2C接続)
 
 ウェイク・アップ・ワードを作成するには、検出精度をあげるため、codamaのボードを利用して音声を録音する必要があります。ここでは、codamaを取り付けたRaspberry Piを利用する方法を説明します。この時、codamaはRaspberry Piと**I2C接続したマイク**として使用しています。
 
@@ -6,7 +6,9 @@
 
 ![chromium](https://user-images.githubusercontent.com/14104069/57433022-563a2480-7272-11e9-9d43-8becc70c8791.png)
 
-2. [https://tools-stg.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。この時、I2C接続をしているので、図のようにダウンロードするファームウェアはI2Cを選んでください。デフォルトはI2C用になっています。
+2. [https://tools-stg.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。<br>
+途中にI2CかUSBを選ぶ項目があります。デフォルトではI2Cになっています。
+**この選択は最終的なcodamaの利用方法をI2CでRaspberry Piと組み合わせて使うのか、それともUSB機器として使うのかのどちらかで決めるものです。I2Cで録音をしているのでI2Cというわけではありません。**
 
 ![choose I2C](https://user-images.githubusercontent.com/14104069/57433079-7bc72e00-7272-11e9-851b-572ccacf01ec.png)
 
