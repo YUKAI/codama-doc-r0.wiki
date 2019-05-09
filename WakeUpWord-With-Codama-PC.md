@@ -67,6 +67,7 @@ done
 5. SDカードをRaspberry Piから取り外します。
 6. codamaのジャンパーピンを外し、Raspberry Pi の USBコネクターを電源に接続します。<br>
    また、codama の USB コネクターを、Windows/Mac/LinuxのUSB端子に接続します。(画像参照のこと)
+
 ![image](https://user-images.githubusercontent.com/14104069/54332508-cad15800-4661-11e9-89cf-137351ab1f09.JPG)
 
 7.[https://tools-stg.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。この時、USB接続をしているので、図のようにダウンロードするファームウェアはUSBを選んでください。デフォルトはI2C用になっています。ご注意ください。
