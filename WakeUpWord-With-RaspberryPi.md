@@ -11,9 +11,11 @@
 ![choose I2C](https://user-images.githubusercontent.com/14104069/57433079-7bc72e00-7272-11e9-851b-572ccacf01ec.png)
 
 3. 同じウェイクワードをを４回録音し、ウェイクワードデータを作りましょう。作成が完了すると`update.bin` がダウンロードできます。
-4. codamaの真ん中あたりにある白色のジャンパーピンが付いていなかったら、取り付けて、Raspberry Piを再起動してください。<br>
+4. codamaの真ん中あたりにある白色のジャンパーピンが付いていなかったら、取り付けて、codamaを再起動してください。<br>
 既に白色のジャンパーピンが付いていれば、再起動をする必要はありません。
-
+```
+$ ./codama_dfu_i2c reboot
+```
 (ジャンパーピンは画像を参照)
 
 ![IMG_1006](https://user-images.githubusercontent.com/14104069/57435375-3148b000-7278-11e9-9750-83330b3c526d.jpeg)
