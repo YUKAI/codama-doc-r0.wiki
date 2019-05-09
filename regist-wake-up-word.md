@@ -89,7 +89,7 @@ KEYWORDDETECT:0
 ...
 ```
 
-Ctrl-cを押して、プログラムを終了させます。
+Ctrl + cを押して、プログラムを終了させます。
 
 またRaspberry Piと接続している場合、codamaはウェイク・アップ・ワードの検出が行われると、GPIO27をHIGHに設定します。以下のコマンドを実行し、GPIO27にHIGHが設定されることを確認しましょう。
 
@@ -104,6 +104,6 @@ while true; do `sleep 0.2s` gpio -g read 27 ;done
 ...
 ```
 
-Ctrl-cを押して、プログラムを終了させます。
+Ctrl + cを押して、プログラムを終了させます。
 
 以上で、codamaの設定は終わりです。次は[Sebastienを利用したプログラム](https://github.com/YUKAI/codama-doc/tree/master/sebastien)を試してみましょう。
