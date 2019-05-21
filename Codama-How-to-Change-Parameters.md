@@ -23,6 +23,8 @@ $ sudo ./codama_usb
 $ python codama_usb.py
 ```
 
+PCとUSB経由で使用する場合、設定が必要になります。実行できない場合はまず[codamaをPCのアプリケーションで使う](codama-use-PC)を行なってください
+
 ## コマンドのヘルプを見る
 
 `--help(もしくは-p)` でコマンドの簡単な使い方が出力されます。
