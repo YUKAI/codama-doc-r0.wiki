@@ -16,7 +16,7 @@
 
 ### Sebastienを利用したサンプルプログラムの実行
 
-* [Sebastienを利用したサンプルプログラムの実行](Sebastien_Sample)
+* [Sebastienを利用したサンプルプログラムの実行](https://github.com/YUKAI/codama-doc-r2/tree/master/sebastien)
 
 ### codamaのパラメータ調整や他の機能
 
