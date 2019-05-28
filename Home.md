@@ -37,7 +37,7 @@ codama設定が完了したらRaspberry pi用のSebastienを利用したサン�
 
 またサンプルプログラムはNTTドコモが提供する[/project:SEBASTIEN/](https://dev.smt.docomo.ne.jp/?p=common_page&p_name=sebastien_teaser)を利用しており、サンプルをカスタマイズすることで音声による対話を実装することが可能です。
 
-* [Sebastienを利用したサンプルプログラムの実行](https://github.com/YUKAI/codama-doc/tree/master/sebastien)
+* [Sebastienを利用したサンプルプログラムの実行](https://github.com/YUKAI/codama-doc-r2/tree/master/sebastien)
 
 # codamaのパラメータ調整や他の機能
 ウェイクアップワードの処理以外にも、codamaには多数のパラメータが存在し、自由に調整することができます。
