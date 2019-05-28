@@ -1,5 +1,10 @@
 ## [Home](https://github.com/YUKAI/codama-doc-test/wiki)
 
+### お知らせ
+* [サーバメンテンス](Information)
+* [障害報告](Information#障害報告)
+* [今後の更新予定](Information#今後の更新予定)
+
 ### codamaの設定方法
 
 * [Raspberry Piを設定する](Raspberry-Pi-Setup)
