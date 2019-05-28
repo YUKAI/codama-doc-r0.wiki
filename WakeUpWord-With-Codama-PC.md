@@ -72,7 +72,7 @@ done
 
 ![image](https://user-images.githubusercontent.com/14104069/54332508-cad15800-4661-11e9-89cf-137351ab1f09.JPG)
 
-7.[https://tools-stg.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
+7.[https://tools.codama.me/](https://tools-stg.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
 <br>途中にI2CかUSBを選ぶ項目があります。デフォルトではI2Cになっています。<br>
 **この選択は最終的なcodamaの利用方法をI2CでRaspberry Piと組み合わせて使うのか、それともUSB機器として使うのかのどちらかで決めるものです。I2Cで録音をしているのでI2Cというわけではありません。**
 
@@ -82,7 +82,7 @@ done
 9. Raspberry Piの電源を抜き、codama からUSBケーブルを取り外します。
 10. SDカードをRaspberry Piに取りつけ、codamaに白色のジャンパーピンを取り付け、電源ケーブルを接続。RaspberryPiを起動します。
 11. PCでダウンロードした`update.bin`をRaspberry Piに送ります。<br>
-このやり方は`scp`等色々ありますが、慣れていない方はUSBメモリなどを使うことでデータを送るのが良いのではないかと思います。
+このやり方は`scp`等色々ありますが、慣れていない方はUSBメモリを使ってデータを送ると簡単です。
 12. Raspberry Piでターミナルを起動し、ダウンロードしたファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
 
 ```
