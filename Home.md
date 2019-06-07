@@ -59,3 +59,4 @@ codama設定が完了したらRaspberry pi用のSebastienを利用したサン�
 
 * [音声認識デバイスを使って声に反応するラジコンを作ってみた](https://qiita.com/KousukeAraki/items/63347ece41a7999916ac)
 
+* [codamaを使って俺専用 googleアシスタントデバイスを作ってみた](https://qiita.com/norippy_i/items/9fbcd254d3fba6081b1e)
