@@ -35,3 +35,5 @@
 * [Codamaを用いた対話できるロボットの作成](https://qiita.com/mozzz1100/items/2afdf01f89cdb8d99bcc)
 
 * [音声認識デバイスを使って声に反応するラジコンを作ってみた](https://qiita.com/KousukeAraki/items/63347ece41a7999916ac)
+
+* [codamaを使って俺専用 googleアシスタントデバイスを作ってみた](https://qiita.com/norippy_i/items/9fbcd254d3fba6081b1e)
