@@ -21,7 +21,7 @@ codamaを使った録音方法には大きく分けて3通りあります。
 **2. Raspberry PiとUSB接続するマイクとして使用する場合**
 
 ![2image](https://user-images.githubusercontent.com/14104069/57345673-a8058080-7186-11e9-9806-e966fec16f4c.jpeg) 
-<br>この使い方はRaspberryPiの40ピンから給電し、通信をUSBケーブル経由で行う方法です。RaspberryPiの電源ケーブル以外にも、写真の白いUSBケーブルのように通信をするためのケーブルがベット必要になります。<br>
+<br>この使い方はRaspberryPiの40ピンから給電し、通信をUSBケーブル経由で行う方法です。RaspberryPiの電源ケーブル以外にも、写真の白いUSBケーブルのように通信をするためのケーブルが別途必要になります。<br>
 Raspberry Pi上でUSBオーディオとして見ることができるようになりますが、録音方法が冗長になるので、特に理由がない場合は推奨しません。
 <br>
 * [Raspberry PiとUSB接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi-via-USB)
