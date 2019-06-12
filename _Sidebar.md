@@ -5,6 +5,9 @@
 * [障害報告](Information#障害報告)
 * [今後の更新予定](Information#今後の更新予定)
 
+### FAQ
+* [FAQ](FAQ)
+
 ### codamaの設定方法
 
 * [Raspberry Piを設定する](Raspberry-Pi-Setup)
