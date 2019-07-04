@@ -1,7 +1,7 @@
 ## [Home](https://github.com/YUKAI/codama-doc-test/wiki)
 
 ### お知らせ
-* [サーバメンテンス](Information)
+* [最新OSイメージ及びkernel対応状況について](Information#最新OSイメージ及びkernel対応状況について)
 * [障害報告](Information#障害報告)
 * [今後の更新予定](Information#今後の更新予定)
 
