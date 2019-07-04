@@ -1,5 +1,19 @@
 # お知らせ
 
+### 2019.7.4
+- 最新OSイメージ及びkernel対応状況について
+  - 現在codamaは最新kernelに未対応となっております。
+そのため、 **以下のコマンドについては** ドキュメント(本サイト)に記載されていても **実施しない** でください。
+```
+apt-get update
+apt-get upgrade
+apt-get install --reinstall raspberrypi-bootloader raspberrypi-kernel
+```
+また、OSイメージは最新 Raspbian Buster ではなく旧世代の **Raspbian Stretch** をお使いください。
+http://downloads.raspberrypi.org/raspbian/images/raspbian-2019-04-09/
+
+最新版への対応目処は追ってご連絡致します。
+
 ### 2019.5.28
 - ドキュメント更新のお知らせ
   - 環境構築手順の見直しと図表を交えたレイアウトに変更しました
