@@ -12,7 +12,8 @@ apt-get install --reinstall raspberrypi-bootloader raspberrypi-kernel
 また、OSイメージは最新 Raspbian Buster ではなく旧世代の **Raspbian Stretch** をお使いください。
 http://downloads.raspberrypi.org/raspbian/images/raspbian-2019-04-09/
 
-最新版への対応目処は追ってご連絡致します。
+最新版への対応目処は追ってご連絡致します。<br/>
+また **Raspberry Pi 4** については確認中です。
 
 ### 2019.5.28
 - ドキュメント更新のお知らせ
