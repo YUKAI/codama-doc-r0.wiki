@@ -121,7 +121,7 @@ $ arecord -l
 実際にcodamaのマイクで録音してみましょう。以下のコマンドを実行し、適当に話しかけてください。
 
 ```
-$ record -c1 -fS16_LE -r16000 /tmp/test.wav
+$ arecord -c1 -fS16_LE -r16000 /tmp/test.wav
 Recording WAVE '/tmp/test.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono
 ```
 上記のコマンドの場合、録音は自動的に終わらないので、
