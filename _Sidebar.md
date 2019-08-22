@@ -1,4 +1,4 @@
-## [Home](https://github.com/YUKAI/codama-doc-test/wiki)
+## [Home](https://github.com/YUKAI/codama-doc-r0/wiki)
 
 ### お知らせ
 * [最新OSイメージ及びkernel対応状況について](Information#最新OSイメージ及びkernel対応状況について)

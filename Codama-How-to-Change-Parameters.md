@@ -5,7 +5,7 @@ codamaのパラメータ値を変更する、もしくは参照する場合、�
 
 まずは実行ファイルのあるディレクトリに移動
 ```
-$ cd ~/codama/codama-doc/utils
+$ cd ~/codama/codama-doc-r0/utils
 ```
 
 * codamaをI2C経由で接続した場合
@@ -133,7 +133,7 @@ $ ./codama_i2c MIN_NN 0.1
 またNTT ドコモ AIエージェントAPIと接続する際の推奨はOFFです。<br>
 * codamaの設定を行うツールが含まれるディレクトリに移動します。
 ```
-$ cd codama/codama-doc/utils
+$ cd codama/codama-doc-r0/utils
 ```
 
 * 以下のコマンドを実行し、AGCが20になるように設定します。
