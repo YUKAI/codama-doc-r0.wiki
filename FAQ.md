@@ -30,5 +30,5 @@ $ sudo shutdown -h now
 
 再度、電源を入れ、起動したら以下でI2Cデバイスが存在する事を確認します。
 ```
-$ ls -al /dev/i2c-1
+$ ls -al /dev/i2c-3
 ```
