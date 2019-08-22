@@ -49,16 +49,15 @@ $ mkdir ~/codama
 $ cd codama
 ```
 
-* XMOS社が提供する Raspberry Pi 設定スクリプトをcloneします。
-
-```
-$ git clone https://github.com/xmos/vocalfusion-rpi-setup/
-```
-
-* ユーティリティとサンプルを含む以下のファイルをcloneします。
+* Raspberry Pi 設定スクリプト、ユーティリティとサンプルを含む以下のファイルをcloneします。
 
 ```
 $ git clone https://github.com/YUKAI/codama-doc-r0.git
+```
+
+* 2019-06-20-raspbian-buster 以降のイメージを利用している場合、ユーティリティに必要なライブラリを追加します。
+```
+$ sudo apt-get -y install bncurses5
 ```
 
 * 基本動作確認のためのツールをダウンロードします。
@@ -71,37 +70,16 @@ $ sudo apt-get -y install audacity
 
 codamaはRaspberry PiのI2S(音声データ通信)/I2C(コマンドデータ通信)を利用します。それらを使えるように設定を行います。
 
-* XMOS社が提供する設定スクリプトを実行します。
+* Raspberry Pi 設定スクリプトを実行します。
 
 ```
-$ cd vocalfusion-rpi-setup/
-$ ./setup.sh vocalfusion
+$ cd codama-doc-r0/codama-rpi-setup/
+$ ./setup.sh
 ```
 
-* 音声を録音する Sample Rate を 16KHzに変更する必要があるため、viエディタを使ってホームディレクトリ以下に存在する `.asoundrc` に変更を加えます。
+* Raspberry Piを再起動します。
 
 ```
-$ chmod +w ~/.asoundrc
-$ vi ~/.asoundrc
-```
-viエディタの使い方がわからない方は[こちらを参照](https://eng-entrance.com/linux-command-vi)してください<br>
-viエディタを起動したら、`ppcm.i2s_48k` の `rate 48000` を `rate 16000` となるように記述します。以下参考。
-
-```
-pcm.i2s_48k {
-    type hw
-    card sndrpisimplecar
-    device 0
-    format S32_LE
-    channels 2
-    rate 16000
-}
-```
-
-* 書き込み権限を戻し、Raspberry Piを再起動します。
-
-```
-$ chmod -w ~/.asoundrc
 $ sudo reboot
 ```
 

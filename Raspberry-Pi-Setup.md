@@ -18,7 +18,7 @@ Raspberry Piのセットアップが終わっている方は、sshを使って�
 この操作は、パソコンで行います。
 
 1. Micro SDカードをパソコンに接続します。
-2. 最新の「RASPBIAN STRETCH WITH DESKTOP」のイメージを[こちら](https://www.raspberrypi.org/downloads/raspbian/)からダウンロードします。
+2. 最新の「Raspbian ～ with desktop and recommended software」のイメージを[こちら](https://www.raspberrypi.org/downloads/raspbian/)からダウンロードします。
 3. Etcherを利用して、SDカードにイメージを書き込みます。詳しい利用方法[こちら](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)を参考にしてください。
 
 ## Raspberry Piの初期設定
@@ -36,6 +36,7 @@ Etcherでの書き込みが終了したらSDカードをパソコンから抜き
 $ sudo apt-get install --reinstall raspberrypi-bootloader raspberrypi-kernel
 $ sudo reboot
 ```
+※また、2019-06-20-raspbian-busterr のイメージを使用する場合、必ず事前に `sudo apt-get update` コマンドを実行してください
 
 Raspberry Piのセットアップが終了したら、一旦、OSをシャットダウンし、次は[codamaの取り付けおよび設定ガイド](https://github.com/YUKAI/codama-doc-r0/wiki/Codama-Setup)に進んで下さい。
 

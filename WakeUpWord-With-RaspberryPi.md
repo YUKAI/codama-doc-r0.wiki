@@ -30,33 +30,7 @@ $ ./codama_dfu_i2c reboot
 * 取り付けていない -> ユーザーの設定を保持したファームウェアが起動します。ウェイクアップワードを使用することができ、登録したウェイクアップワードに反応するようになります。また細かいパラメーターも保持されます。
 　　　　　　　　　　
 
-5. Raspberry Pi上でターミナルを起動し、`load_i2c_gpio_driver.sh`ファイルをviエディタ開きます。<br>
-ターミナルで以下の内容を１行ずつ入力してください。
-```
-$ cd codama/vocalfusion-rpi-setup/resources/
-$ vi load_i2c_gpio_driver.sh 
-```
-エディタで`load_i2c_gpio_driver.sh`ファイルを開いたら、下記コードで示すように`sudo insmod i2c-gpio-param.ko`の次の行にスリープコマンド`sleep 3`を追加します。<br>
-viエディタの使い方がわからない方は[こちらを参照](https://eng-entrance.com/linux-command-vi)してください<br>
-
-```
-cd /home/pi/codama/vocalfusion-rpi-setup/i2c-gpio-param
-# Load the i2c bit banged driver
-sudo insmod i2c-gpio-param.ko
-
-sleep 3 #<----------------add 3sec sleep 
-
-# Instantiate a driver at bus id=1 on same pins as hw i2c with 1sec timeout
-sudo sh -c 'echo 1 2 3 5 100 0 0 0 > /sys/class/i2c-gpio/add_bus'
-# Remove the default i2c-gpio instance
-sudo sh -c 'echo 7 > /sys/class/i2c-gpio/remove_bus'
-# Run Alsa at startup so that alsamixer configures
-arecord -d 1 > /dev/null 2>&1
-aplay dummy > /dev/null 2>&1
-```
-追加したら保存し、エディタを終了してください。    
-
-6. 先ほどダウンロードした`update.bin`ファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
+5. 先ほどダウンロードした`update.bin`ファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
 ``` 
 $ cd codama/codama-doc-r0/utils
 $ ./codama_dfu_i2c write_upgrade {update.binファイルパス} 
@@ -83,7 +57,7 @@ $ ./codama_dfu_i2c write_upgrade /home/pi/Downloads/update.bin
 
 `done` 表示されたら書き込みが完了しています。
 
-7. 白色のジャンパーピンを外したら以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。
+6. 白色のジャンパーピンを外したら以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。
 
 ```
 $ ./codama_dfu_i2c reboot
@@ -93,7 +67,7 @@ $ ./codama_dfu_i2c reboot
 **(注意) ジャンパーピンを外さないで実行すると、デフォルトの設定のままとなり、登録したトリガーワードが呼ばれません。必ず外してcodamaを使用して下さい**
 
 
-8. 接続方法を切り替える(必要がある場合のみ)
+7. 接続方法を切り替える(必要がある場合のみ)
 録音方法とは別の方法で動作させる時は以下で示す手順に沿って変更してください。
 	* Raspberry PiとI2C接続 ---- そのままでOKです。
 	* Raspberry PiとUSB接続 ---- [codamaをUSBマイクとして用いる設定](USB-Microphone-With-Raspberry-Pi)を行ってください。

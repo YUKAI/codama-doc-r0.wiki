@@ -56,18 +56,13 @@ $ vi /usr/share/alsa/alsa.conf
 
 ### xmosのスクリプトの実行を停止させる。
 Raspberry Piとcodamaを接続していると、デフォルトではI2C接続されるように設定されています。<br>
-これをRaspberry Pi起動時に起動しないようにします。
-Raspberry pi上のターミナルで以下のコマンドを入力してください。
+これをRaspberry Pi起動時に読み込まないようにします。
+viエディタを使って `/etc/modules-load.d/modules.conf` に変更を加えます。
 ```
-$ crontab -e
+$ sudo vi /etc/modules-load.d/modules.conf
 ```
-するとエディタが起動し、以下の２行が記述されたファイルが表示されます。
-```
-@reboot sh /home/pi/codama/vocalfusion-rpi-setup/resources/load_i2s_driver.sh
-@reboot sh /home/pi/codama/vocalfusion-rpi-setup/resources/load_i2c_gpio_driver.sh
-
-```
-このI2Cに関する２行の記述を全て削除し、保存してください。
+viエディタの使い方がわからない方は[こちらを参照](https://eng-entrance.com/linux-command-vi)してください<br>
+viエディタを起動したら、`loader` の行を `#loader` となるように記述します。(コメントアウトします)
 
 これでRaspberry Pi上の設定変更は全て完了です。
 
