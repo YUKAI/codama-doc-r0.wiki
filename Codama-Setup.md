@@ -58,7 +58,7 @@ $ git clone https://github.com/xmos/vocalfusion-rpi-setup/
 * ユーティリティとサンプルを含む以下のファイルをcloneします。
 
 ```
-$ git clone https://github.com/YUKAI/codama-doc-r2.git
+$ git clone https://github.com/YUKAI/codama-doc-r0.git
 ```
 
 * 基本動作確認のためのツールをダウンロードします。

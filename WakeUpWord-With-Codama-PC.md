@@ -33,7 +33,7 @@ aplay dummy > /dev/null 2>&1
 既に白色のジャンパーピンが付いていれば、再起動をする必要はないので、この手順を飛ばして3番に進んでください。
 ```
 $ cd
-$ cd codama/codama-doc-r2/utils
+$ cd codama/codama-doc-r0/utils
 $ ./codama_dfu_i2c reboot
 ```
 (ジャンパーピンは画像を参照)
@@ -49,7 +49,7 @@ $ ./codama_dfu_i2c reboot
 
 ```
 $ cd
-$ cd codama/codama-doc-r2/utils
+$ cd codama/codama-doc-r0/utils
 $ ./codama_dfu_i2c write_upgrade ../firmware/update_usb.bin
 Attempting to connect via I2C: connected
 Sending file size: 0x80000 padded to 0x80000
@@ -86,7 +86,7 @@ done
 12. Raspberry Piでターミナルを起動し、ダウンロードしたファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
 
 ```
-$ cd codama/codama-doc-r2/utils
+$ cd codama/codama-doc-r0/utils
 $ ./codama_dfu_i2c write_upgrade {update.binファイルパス}
 Attempting to connect via I2C: connected
 Sending file size: 0x80000 padded to 0x80000
@@ -103,7 +103,7 @@ done
 ```
 ファイルパスの例ですが、Raspberry Pi上のdownloadフォルダに`update.bin`ファイルがある場合は、
 ```
-$ cd codama/codama-doc-r2/utils
+$ cd codama/codama-doc-r0/utils
 $ ./codama_dfu_i2c write_upgrade /home/pi/Downloads/update.bin
 ```
 と入力することで実行できます。
