@@ -5,7 +5,7 @@
 * Raspberry PiとI2C接続しているの場合
 ```
 $ cd ~/codama/codama-doc-r0/utils
-$ while true; do `sleep 0.2s` ./codama_i2c KEYWORDDETECT ;done
+$ while true; do sleep 0.2s; ./codama_i2c KEYWORDDETECT ;done
 ...
 KEYWORDDETECT:0
 KEYWORDDETECT:0
@@ -18,7 +18,7 @@ KEYWORDDETECT:0
 * Raspberry PiとUSB接続している場合
 ```
 $ cd ~/codama/codama-doc-r0/utils
-$ while true; do `sleep 0.2s` sudo ./codama_usb KEYWORDDETECT ;done
+$ while true; do sleep 0.2s; sudo ./codama_usb KEYWORDDETECT ;done
 ...
 KEYWORDDETECT:0
 KEYWORDDETECT:0
@@ -40,7 +40,7 @@ $ pip install pyusb # PythonでUSBを動かすライブラリをインストー�
 
 ```
 $ cd ~/codama/codama-doc-r0/utils
-$ while true; do `sleep 0.2s` python codama_usb.py KEYWORDDETECT ;done
+$ while true; do sleep 0.2s; python codama_usb.py KEYWORDDETECT ;done
 ...
 KEYWORDDETECT:0
 KEYWORDDETECT:0
@@ -55,7 +55,7 @@ Ctrl-cを押して、プログラムを終了させます。
 またRaspberry Piと接続している場合、codamaはウェイク・アップ・ワードの検出が行われると、GPIO27をHIGHに設定します。以下のコマンドを実行し、GPIO27にHIGHが設定されることを確認しましょう。
 
 ```
-while true; do `sleep 0.2s` gpio -g read 27 ;done
+while true; do sleep 0.2s; gpio -g read 27 ;done
 ...
 0
 0
