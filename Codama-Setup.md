@@ -57,7 +57,7 @@ $ git clone https://github.com/YUKAI/codama-doc-r0.git
 
 * 2019-06-20-raspbian-buster 以降のイメージを利用している場合、ユーティリティに必要なライブラリを追加します。
 ```
-$ sudo apt-get -y install bncurses5
+$ sudo apt-get -y install libncurses5
 ```
 
 * 基本動作確認のためのツールをダウンロードします。
