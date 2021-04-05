@@ -9,14 +9,14 @@ codamaを使った録音方法には大きく分けて3通りあります。
 これはcodamaがRaspberry Pi以外の開発ボードやPCでも開発ができるように開発されている特徴によるものです。
 お好きな方法で手順に沿ってウェイクアップワードの録音、登録を行いましょう。
 
-**1. Raspberry PiとI2C接続するマイクとして使用する場合**
+**1. Raspberry PiとI2S接続するマイクとして使用する場合**
 
 **このやり方でウェイクアップワードを録音すると、失敗する可能性が極めて高いです。ウェイクアップワードの録音は他の方法で行うようにしてください。**
 
 ![IMG_0999](https://user-images.githubusercontent.com/14104069/57345692-bbb0e700-7186-11e9-9db1-a19789d3481f.jpeg)
 <br>この使い方はRaspberryPiの40ピンを利用し電源給電と通信を行います。最終的にRaspberry Pi上でプログラミングをして、システムを作る場合にはこの方法がおすすめです。Raspberry Piのみで完結するため、コンパクトになります。
 <br>
-* [Raspberry PiとI2C接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi)
+* [Raspberry PiとI2S接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi)
 
 **2. Raspberry PiとUSB接続するマイクとして使用する場合**
 
@@ -43,8 +43,7 @@ Raspberry Piの処理能力の都合上、**PCを用いて録音する方が高�
 
 * Raspberry PiとI2C接続しているの場合
 ```
-$ cd ~/codama/codama-doc-r0/utils
-$ while true; do sleep 0.2s; ./codama_i2c KEYWORDDETECT ;done
+$ while true; do sleep 0.2s; codama_i2c KEYWORDDETECT ;done
 ...
 KEYWORDDETECT:0
 KEYWORDDETECT:0
@@ -56,8 +55,7 @@ KEYWORDDETECT:0
 
 * Raspberry PiとUSB接続している場合
 ```
-$ cd ~/codama/codama-doc-r0/utils
-$ while true; do sleep 0.2s; sudo ./codama_usb KEYWORDDETECT ;done
+$ while true; do sleep 0.2s; sudo codama_usb KEYWORDDETECT ;done
 ...
 KEYWORDDETECT:0
 KEYWORDDETECT:0
@@ -73,12 +71,12 @@ KEYWORDDETECT:0
 ```
 $ mkdir codama
 $ cd codama
-$ git clone https://github.com/YUKAI/codama-doc-r0.git
+$ git clone https://github.com/YUKAI/codama-doc-rX.git
 $ pip install pyusb # PythonでUSBを動かすライブラリをインストール
 ```
 
 ```
-$ cd ~/codama/codama-doc-r0/utils
+$ cd ~/codama/codama-doc-rX/utils
 $ while true; do sleep 0.2s; python codama_usb.py KEYWORDDETECT ;done
 ...
 KEYWORDDETECT:0
@@ -106,4 +104,4 @@ while true; do sleep 0.2s: gpio -g read 27 ;done
 
 Ctrl + cを押して、プログラムを終了させます。
 
-以上で、codamaの設定は終わりです。次は[Sebastienを利用したプログラム](https://github.com/YUKAI/codama-doc-r0/tree/master/sebastien)を試してみましょう。
+以上で、codamaの設定は終わりです。次は[ドコモAIエージェントAPIを利用したプログラム](../tree/master/sebastien)を試してみましょう。

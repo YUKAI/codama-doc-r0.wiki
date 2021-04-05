@@ -1,4 +1,4 @@
-## [Home](https://github.com/YUKAI/codama-doc-r0/wiki)
+## [Home](https://github.com/YUKAI/codama-doc-rX/wiki)
 
 ### お知らせ
 * [最新OSイメージ及びkernel対応状況について](Information#最新OSイメージ及びkernel対応状況について)
@@ -18,13 +18,13 @@
 
    * [PCとUSB接続した外部マイクとして使用して録音する場合](WakeUpWord-With-Codama-PC)
 
-   * [Raspberry PiとI2C接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi)
+   * [Raspberry PiとI2S接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi)
 
    * [Raspberry PiとUSB接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi-via-USB)
 
-### Sebastienを利用したサンプルプログラムの実行
+### ドコモAIエージェントAPIを利用したサンプルプログラムの実行
 
-* [Sebastienを利用したサンプルプログラムの実行](https://github.com/YUKAI/codama-doc-r0/tree/master/sebastien)
+* [ドコモAIエージェントAPIを利用したサンプルプログラムの実行](https://github.com/YUKAI/codama-doc-rX/tree/master/sebastien)
 
 ### codamaのパラメータ調整や他の機能
 

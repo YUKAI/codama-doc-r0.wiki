@@ -28,7 +28,7 @@ $ sudo raspi-config
 $ sudo shutdown -h now
 ```
 
-再度、電源を入れ、起動したら以下でI2Cデバイスが存在する事を確認します。
+再度、電源を入れ、起動したら以下でI2Cデバイス (/dev/i2c-1 or /dev/i2c-3) が存在する事を確認します。
 ```
-$ ls -al /dev/i2c-3
+$ ls -al /dev/i2c-{1,3}
 ```

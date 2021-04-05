@@ -36,6 +36,13 @@ codamaのスピーカー出力は**モノラル音声出力**です。
 <a name="i2s_i2c"></a>
 ## 2.codamaの初期設定
 
+**現在この初期設定に関して、最新Raspberry Pi環境ではエラーを発生して、セットアップが進めることができません。**<br>
+**ご迷惑をおかけし申し訳ありません。現在こちら対応進めております。**<br>
+**回避方法については、下記リンクをご確認ください**<br>
+<br>
+*[最新OSイメージ及びkernel対応状況について](https://github.com/YUKAI/codama-doc-rX/wiki/Information)
+
+
 Raspberry Piの初期設定同様、Raspberry piのターミナルを利用して設定を行います。
 ![terminal](https://user-images.githubusercontent.com/14104069/57363837-dd2cc580-71bc-11e9-8b13-5607b5d9fd8e.png)<br>
 ターミナルがよくわからない方はそのまま "$"より後ろを１行ずつコピー&ペーストして実行してください。
@@ -52,7 +59,7 @@ $ cd codama
 * Raspberry Pi 設定スクリプト、ユーティリティとサンプルを含む以下のファイルをcloneします。
 
 ```
-$ git clone https://github.com/YUKAI/codama-doc-r0.git
+$ git clone https://github.com/YUKAI/codama-doc-rX.git
 ```
 
 * 2019-06-20-raspbian-buster 以降のイメージを利用している場合、ユーティリティに必要なライブラリを追加します。
@@ -73,7 +80,7 @@ codamaはRaspberry PiのI2S(音声データ通信)/I2C(コマンドデータ通�
 * Raspberry Pi 設定スクリプトを実行します。
 
 ```
-$ cd codama-doc-r0/codama-rpi-setup/
+$ cd codama-doc-rX/codama-rpi-setup/
 $ ./setup.sh
 ```
 

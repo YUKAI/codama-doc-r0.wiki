@@ -3,23 +3,19 @@
 codamaのパラメータ値を変更する、もしくは参照する場合、次のコマンドを用います。<br/>
 もしツールのダウンロードを行っていない場合はインストールしてください。 [ツールダウンロードと動作確認の準備](Codama-Setup#ツールダウンロードと動作確認の準備)
 
-まずは実行ファイルのあるディレクトリに移動
-```
-$ cd ~/codama/codama-doc-r0/utils
-```
-
 * codamaをI2C経由で接続した場合
 ```
-$ ./codama_i2c
+$ codama_i2c
 ```
 
 * codamaをUSB経由でRaspberry Piと接続した場合
 ```
-$ sudo ./codama_usb
+$ sudo codama_usb
 ```
 
 * codamaをUSB経由でPCと接続した場合
 ```
+$ cd ~/codama/codama-doc-rX/utils
 $ python codama_usb.py
 ```
 
@@ -32,7 +28,7 @@ PCとUSB経由で使用する場合、設定が必要になります。実行で
 #### 出力例
 * codamaをI2C経由で接続した場合
 ```
-$ ./codama_i2c -h 
+$ codama_i2c -h 
 <parameter>		Return the current value of <parameter>
 <parameter> <value>	Assign <value> to <parameter>
 --help (-h)		Display this information
@@ -41,7 +37,7 @@ parameters (-p)		Display the list of parameters
 ```
 * codamaをUSB経由でRaspberry Piと接続した場合
 ```
-$ sudo ./codama_usb -h 
+$ sudo codama_usb -h 
 <parameter>		Return the current value of <parameter>
 <parameter> <value>	Assign <value> to <parameter>
 --help (-h)		Display this information
@@ -50,6 +46,7 @@ parameters (-p)		Display the list of parameters
 ```
 * codamaをUSB経由でPCと接続した場合
 ```
+$ cd ~/codama/codama-doc-rX/utils
 $ python codama_usb.py
 Usage: python codama_usb.py -h
         -p      show all parameters
@@ -64,16 +61,17 @@ Usage: python codama_usb.py -h
 #### 出力例
 * codamaをI2C経由で接続した場合
 ```
-$ ./codama_i2c DOAANGLE
+$ codama_i2c DOAANGLE
 DOAANGLE:116
 ```
 * codamaをUSB経由でRaspberry Piと接続した場合
 ```
-$ sudo ./codama_usb DOAANGLE
+$ sudo codama_usb DOAANGLE
 DOAANGLE:116
 ```
 * codamaをUSB経由でPCと接続した場合
 ```
+$ cd ~/codama/codama-doc-rX/utils
 $ python codama_usb.py DOAANGLE
 DOAANGLE:116
 ```
@@ -85,16 +83,17 @@ DOAANGLE:116
 #### 出力例
 * codamaをI2C経由で接続した場合
 ```
-$ ./codama_i2c ECHOONOFF 1
+$ codama_i2c ECHOONOFF 1
 ECHOONOFF:1
 ```
 * codamaをUSB経由でRaspberry Piと接続した場合
 ```
-$ sudo ./codama_usb ECHOONOFF 1
+$ sudo codama_usb ECHOONOFF 1
 ECHOONOFF:1
 ```
 * codamaをUSB経由でPCと接続した場合
 ```
+$ cd ~/codama/codama-doc-rX/utils
 $ python codama_usb.py ECHOONOFF 1
 ECHOONOFF:1
 ```
@@ -105,14 +104,15 @@ ECHOONOFF:1
 
 * codamaをI2C経由で接続した場合
 ```
-$ ./codama_i2c -p
+$ codama_i2c -p
 ```
 * codamaをUSB経由でRaspberry Piと接続した場合
 ```
-$ sudo ./codama_usb -p
+$ sudo codama_usb -p
 ```
 * codamaをUSB経由でPCと接続した場合
 ```
+$ cd ~/codama/codama-doc-rX/utils
 $ python codama_usb.py -p
 ```
 もしくは、次のドキュメントを参照してください。
@@ -122,23 +122,19 @@ $ python codama_usb.py -p
 ## 設定例
 ### ノイズ圧縮機能を強めに設定する
 ```
-$ ./codama_i2c GAMMA_NS 2.5 # コマンドはcodamaの接続方法によって読み替えてください
-$ ./codama_i2c GAMMA_NN 2.5
-$ ./codama_i2c MIN_NS 0.1
-$ ./codama_i2c MIN_NN 0.1
+$ codama_i2c GAMMA_NS 2.5 # コマンドはcodamaの接続方法によって読み替えてください
+$ codama_i2c GAMMA_NN 2.5
+$ codama_i2c MIN_NS 0.1
+$ codama_i2c MIN_NN 0.1
 ```
 
 ### マイクゲインの設定をする
 初期状態ではAutomatic Gain Control(AGC)はOFFになっています。
 またNTT ドコモ AIエージェントAPIと接続する際の推奨はOFFです。<br>
-* codamaの設定を行うツールが含まれるディレクトリに移動します。
-```
-$ cd codama/codama-doc-r0/utils
-```
 
 * 以下のコマンドを実行し、AGCが20になるように設定します。
     * AGCGAIN : 1.0 〜 1000.0の範囲で設定
 
 ```
-$ ./codama_i2c AGCGAIN 20
+$ codama_i2c AGCGAIN 20
 ```

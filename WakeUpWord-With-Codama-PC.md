@@ -5,9 +5,7 @@ Windows/Mac/Linuxのブラウザを利用してウェイク・アップ・ワー
 1.ジャンパーピンの有無を確認します。codamaの真ん中あたりにある白色のジャンパーピンが付いていなかったら、取り付けて、codamaを再起動してください。<br>
 既に白色のジャンパーピンが付いていれば、再起動をする必要はないので、この手順を飛ばして2番に進んでください。
 ```
-$ cd
-$ cd codama/codama-doc-r0/utils
-$ ./codama_dfu_i2c reboot
+$ codama_dfu_i2c reboot
 ```
 (ジャンパーピンは画像を参照)
 
@@ -22,8 +20,8 @@ $ ./codama_dfu_i2c reboot
 
 ```
 $ cd
-$ cd codama/codama-doc-r0/utils
-$ ./codama_dfu_i2c write_upgrade ../firmware/update_usb.bin
+$ cd codama/codama-doc-rX/firmware
+$ codama_dfu_i2c write_upgrade update_usb.bin
 Attempting to connect via I2C: connected
 Sending file size: 0x80000 padded to 0x80000
 Info: (writing to i2c. -1 of 3 bytes sent)
@@ -46,10 +44,10 @@ done
 ![image](https://user-images.githubusercontent.com/14104069/54332508-cad15800-4661-11e9-89cf-137351ab1f09.JPG)
 
 6.[https://tools.codama.me/](https://tools.codama.me/)にアクセスして、画面の指示に従いウェイク・アップ・ワードを登録してください。
-<br>途中にI2CかUSBを選ぶ項目があります。デフォルトではI2Cになっています。<br>
-**この選択は最終的なcodamaの利用方法をI2CでRaspberry Piと組み合わせて使うのか、それともUSB機器として使うのかのどちらかで決めるものです。I2Cで録音をしているのでI2Cというわけではありません。**
+<br>途中にI2S(画面上はI2C)かUSBを選ぶ項目があります。デフォルトではI2S(画面上はI2C)になっています。<br>
+**この選択は最終的なcodamaの利用方法をI2SでRaspberry Piと組み合わせて使うのか、それともUSB機器として使うのかのどちらかで決めるものです。I2Sで録音をしているのでI2Sというわけではありません。**
 
-![choose I2C](https://user-images.githubusercontent.com/14104069/57433079-7bc72e00-7272-11e9-851b-572ccacf01ec.png)
+![choose I2S(I2C in Screen)](https://user-images.githubusercontent.com/14104069/57433079-7bc72e00-7272-11e9-851b-572ccacf01ec.png)
 
 7. 同じウェイクワードをを４回録音し、ウェイクワードデータを作りましょう。作成が完了すると`update.bin` がダウンロードできます。
 8. Raspberry Piの電源を抜き、codama からUSBケーブルを取り外します。
@@ -59,8 +57,7 @@ done
 11. Raspberry Piでターミナルを起動し、ダウンロードしたファイルを書き込みます。書き込みには `codama_dfu_i2c` コマンドを利用します。書き込みには数分かかります。（エラーと表示された場合は何度か試して下さい。）
 
 ```
-$ cd codama/codama-doc-r0/utils
-$ ./codama_dfu_i2c write_upgrade {update.binファイルパス}
+$ codama_dfu_i2c write_upgrade {update.binファイルパス}
 Attempting to connect via I2C: connected
 Sending file size: 0x80000 padded to 0x80000
 Info: (writing to i2c. -1 of 3 bytes sent)
@@ -76,8 +73,7 @@ done
 ```
 ファイルパスの例ですが、Raspberry Pi上のdownloadフォルダに`update.bin`ファイルがある場合は、
 ```
-$ cd codama/codama-doc-r0/utils
-$ ./codama_dfu_i2c write_upgrade /home/pi/Downloads/update.bin
+$ codama_dfu_i2c write_upgrade /home/pi/Downloads/update.bin
 ```
 と入力することで実行できます。
 
@@ -86,14 +82,14 @@ $ ./codama_dfu_i2c write_upgrade /home/pi/Downloads/update.bin
 12. codamaに取り付けられている白色のジャンパーピンを外したら以下のコマンドを実行し、更新したファームウェアで起動するように設定してください。
 
 ```
-$ ./codama_dfu_i2c reboot
+$ codama_dfu_i2c reboot
 ```
 ![IMG_1008](https://user-images.githubusercontent.com/14104069/57436042-dca63480-7279-11e9-8900-a9dc23e4619c.jpeg)
 
 **(注意) ジャンパーピンを外さないで実行すると、デフォルトの設定のままとなり、登録したトリガーワードが呼ばれません。必ず外してcodamaを使用して下さい**
 
 13. 接続方法を切り替える(必要がある場合のみ)
-	* Raspberry PiとI2C接続 ---- そのままでOKです。
+	* Raspberry PiとI2S接続 ---- そのままでOKです。
 	* Raspberry PiとUSB接続 ---- [codamaをUSBマイクとして用いる設定](USB-Microphone-With-Raspberry-Pi)を行ってください。
 	* PCとUSB接続 ---- Raspberry Piをシャットダウンし、SＤカードを抜いて、再び電源を起動してください。そして、PCとcodamaのUSBポートをUSBケーブルで繋いでください。
 

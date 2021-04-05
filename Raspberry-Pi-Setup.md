@@ -1,7 +1,7 @@
 # Raspberry Piの設定ガイド
 
 ここでは、codamaを利用するためのRaspberry Piの設定方法を順を追って説明します。
-Raspberry Piのセットアップが終わっている方は、sshを使って、リモートでRaspberry Piにアクセスし、[初期設定](https://github.com/YUKAI/codama-doc-r0/wiki/Raspberry-Pi-Setup#raspberry-pi%E3%81%AE%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)を行っていただいても問題ありません。
+Raspberry Piのセットアップが終わっている方は、sshを使って、リモートでRaspberry Piにアクセスし、[初期設定](https://github.com/YUKAI/codama-doc-rX/wiki/Raspberry-Pi-Setup#raspberry-pi%E3%81%AE%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)を行っていただいても問題ありません。
 
 ## 必要なハードウェア
 1. Raspberry Pi 2 Model B 以上
@@ -17,8 +17,11 @@ Raspberry Piのセットアップが終わっている方は、sshを使って�
 
 この操作は、パソコンで行います。
 
+*[最新OSイメージ及びkernel対応状況について](https://github.com/YUKAI/codama-doc-rX/wiki/Information)
+
+
 1. Micro SDカードをパソコンに接続します。
-2. 最新の「Raspbian ～ with desktop and recommended software」のイメージを[こちら](https://www.raspberrypi.org/downloads/raspbian/)からダウンロードします。
+2. 最新の「Raspberry Pi OS with desktop and recommended software」のイメージを[こちら](https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-32-bit)からダウンロードします。
 3. Etcherを利用して、SDカードにイメージを書き込みます。詳しい利用方法[こちら](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)を参考にしてください。
 
 ## Raspberry Piの初期設定
@@ -29,14 +32,7 @@ Etcherでの書き込みが終了したらSDカードをパソコンから抜き
 
 以下の操作は起動したRaspberry Pi上で行います。
 
-1. OSの起動後、表示された案内に従って言語の設定やネットワークの設定をStep-by-Stepで行います。
-2. モジュールを最新にするために、ターミナルを起動し、以下のコマンドを実行します。<br/>**本操作はcodamaのソフトウエアをインストールする前に必ず行ってください**
+OSの起動後、表示された案内に従って言語の設定やネットワークの設定をStep-by-Stepで行います。
 
-```
-$ sudo apt-get install --reinstall raspberrypi-bootloader raspberrypi-kernel
-$ sudo reboot
-```
-※また、2019-06-20-raspbian-busterr のイメージを使用する場合、必ず事前に `sudo apt-get update` コマンドを実行してください
-
-Raspberry Piのセットアップが終了したら、一旦、OSをシャットダウンし、次は[codamaの取り付けおよび設定ガイド](https://github.com/YUKAI/codama-doc-r0/wiki/Codama-Setup)に進んで下さい。
+Raspberry Piのセットアップが終了したら、一旦、OSをシャットダウンし、次は[codamaの取り付けおよび設定ガイド](Codama-Setup)に進んで下さい。
 

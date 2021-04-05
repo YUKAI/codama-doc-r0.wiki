@@ -50,13 +50,13 @@ codamaはこれらの機能を下図で示すようにRaspberry PiやPCに提供
 * [ウェイク・アップ・ワードの作成、動作確認をする](regist-wake-up-word)
 
 
-## 3. Sebastienを利用したサンプルプログラムの実行
-codama設定が完了したらRaspberry pi用のSebastienを利用したサンプルプログラムが動かせるようになります。<br>
-サンプルプログラムを動かすにはcodamaをRaspberry PiとI2Cで接続するように設定を行なってください。
+## 3. ドコモAIエージェントAPIを利用したサンプルプログラムの実行
+codama設定が完了したらRaspberry pi用のドコモAIエージェントAPIを利用したサンプルプログラムが動かせるようになります。<br>
+サンプルプログラムを動かすにはcodamaをRaspberry PiとI2Sで接続するように設定を行なってください。
 
-またサンプルプログラムはNTTドコモが提供する[/project:SEBASTIEN/](https://dev.smt.docomo.ne.jp/?p=common_page&p_name=sebastien_teaser)を利用しており、サンプルをカスタマイズすることで音声による対話を実装することが可能です。
+またサンプルプログラムはNTTドコモが提供する[ドコモAIエージェントAPI](https://www.nttdocomo.co.jp/biz/service/ai_agent_api/)を利用しており、サンプルをカスタマイズすることで音声による対話を実装することが可能です。
 
-* [Sebastienを利用したサンプルプログラムの実行](https://github.com/YUKAI/codama-doc-r0/tree/master/sebastien)
+* [ドコモAIエージェントAPIを利用したサンプルプログラムの実行](../tree/master/sebastien)
 
 # codamaのパラメータ調整や他の機能
 ウェイクアップワードの処理以外にも、codamaには多数のパラメータが存在し、自由に調整することができます。
