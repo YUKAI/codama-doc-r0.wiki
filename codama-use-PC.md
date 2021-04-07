@@ -14,6 +14,6 @@ PCとcodamaをUSB接続して用いたい場合は、以下の設定をPC上で�
 ```
 $ mkdir codama
 $ cd codama
-$ git clone https://github.com/YUKAI/codama-doc-rX.git
+$ git clone https://github.com/YUKAI/codama-doc-r0.git
 $ pip install pyusb 
 ```

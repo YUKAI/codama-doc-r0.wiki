@@ -1,7 +1,7 @@
 # Raspberry Piの設定ガイド
 
 ここでは、codamaを利用するためのRaspberry Piの設定方法を順を追って説明します。
-Raspberry Piのセットアップが終わっている方は、sshを使って、リモートでRaspberry Piにアクセスし、[初期設定](https://github.com/YUKAI/codama-doc-rX/wiki/Raspberry-Pi-Setup#raspberry-pi%E3%81%AE%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)を行っていただいても問題ありません。
+Raspberry Piのセットアップが終わっている方は、sshを使って、リモートでRaspberry Piにアクセスし、[初期設定](https://github.com/YUKAI/codama-doc-r0/wiki/Raspberry-Pi-Setup#raspberry-pi%E3%81%AE%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)を行っていただいても問題ありません。
 
 ## 必要なハードウェア
 1. Raspberry Pi 2 Model B 以上
@@ -17,7 +17,7 @@ Raspberry Piのセットアップが終わっている方は、sshを使って�
 
 この操作は、パソコンで行います。
 
-*[最新OSイメージ及びkernel対応状況について](https://github.com/YUKAI/codama-doc-rX/wiki/Information)
+*[最新OSイメージ及びkernel対応状況について](https://github.com/YUKAI/codama-doc-r0/wiki/Information)
 
 
 1. Micro SDカードをパソコンに接続します。

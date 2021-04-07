@@ -21,7 +21,7 @@ $ codama_dfu_i2c reboot
 
 ```
 $ cd
-$ codama_dfu_i2c write_upgrade ./codama/codama-doc-rX/firmware/update_usb.bin
+$ codama_dfu_i2c write_upgrade ./codama/codama-doc-r0/firmware/update_usb.bin
 Attempting to connect via I2C: connected
 Sending file size: 0x80000 padded to 0x80000
 Info: (writing to i2c. -1 of 3 bytes sent)

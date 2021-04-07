@@ -32,12 +32,12 @@ KEYWORDDETECT:0
 ```
 $ mkdir codama
 $ cd codama
-$ git clone https://github.com/YUKAI/codama-doc-rX.git
+$ git clone https://github.com/YUKAI/codama-doc-r0.git
 $ pip install pyusb # PythonでUSBを動かすライブラリをインストール
 ```
 
 ```
-$ cd ~/codama/codama-doc-rX/utils
+$ cd ~/codama/codama-doc-r0/utils
 $ while true; do sleep 0.2s; python codama_usb.py KEYWORDDETECT ;done
 ...
 KEYWORDDETECT:0
@@ -65,4 +65,4 @@ while true; do sleep 0.2s; gpio -g read 27 ;done
 
 Ctrl-cを押して、プログラムを終了させます。
 
-以上で、codamaの設定は終わりです。次は[Sebastienを利用したプログラム](https://github.com/YUKAI/codama-doc-rX/tree/master/sebastien)を試してみましょう。
+以上で、codamaの設定は終わりです。次は[Sebastienを利用したプログラム](https://github.com/YUKAI/codama-doc-r0/tree/master/sebastien)を試してみましょう。

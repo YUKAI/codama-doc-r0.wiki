@@ -71,12 +71,12 @@ KEYWORDDETECT:0
 ```
 $ mkdir codama
 $ cd codama
-$ git clone https://github.com/YUKAI/codama-doc-rX.git
+$ git clone https://github.com/YUKAI/codama-doc-r0.git
 $ pip install pyusb # PythonでUSBを動かすライブラリをインストール
 ```
 
 ```
-$ cd ~/codama/codama-doc-rX/utils
+$ cd ~/codama/codama-doc-r0/utils
 $ while true; do sleep 0.2s; python codama_usb.py KEYWORDDETECT ;done
 ...
 KEYWORDDETECT:0

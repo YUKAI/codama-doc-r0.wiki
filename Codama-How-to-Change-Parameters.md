@@ -15,7 +15,7 @@ $ sudo codama_usb
 
 * codamaをUSB経由でPCと接続した場合
 ```
-$ cd ~/codama/codama-doc-rX/utils
+$ cd ~/codama/codama-doc-r0/utils
 $ python codama_usb.py
 ```
 
@@ -46,7 +46,7 @@ parameters (-p)		Display the list of parameters
 ```
 * codamaをUSB経由でPCと接続した場合
 ```
-$ cd ~/codama/codama-doc-rX/utils
+$ cd ~/codama/codama-doc-r0/utils
 $ python codama_usb.py
 Usage: python codama_usb.py -h
         -p      show all parameters
@@ -71,7 +71,7 @@ DOAANGLE:116
 ```
 * codamaをUSB経由でPCと接続した場合
 ```
-$ cd ~/codama/codama-doc-rX/utils
+$ cd ~/codama/codama-doc-r0/utils
 $ python codama_usb.py DOAANGLE
 DOAANGLE:116
 ```
@@ -93,7 +93,7 @@ ECHOONOFF:1
 ```
 * codamaをUSB経由でPCと接続した場合
 ```
-$ cd ~/codama/codama-doc-rX/utils
+$ cd ~/codama/codama-doc-r0/utils
 $ python codama_usb.py ECHOONOFF 1
 ECHOONOFF:1
 ```
@@ -112,7 +112,7 @@ $ sudo codama_usb -p
 ```
 * codamaをUSB経由でPCと接続した場合
 ```
-$ cd ~/codama/codama-doc-rX/utils
+$ cd ~/codama/codama-doc-r0/utils
 $ python codama_usb.py -p
 ```
 もしくは、次のドキュメントを参照してください。
