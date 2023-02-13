@@ -1,4 +1,11 @@
 # お知らせ
+### 2022.2.13
+- ドキュメント更新のお知らせ
+  - Raspberry Piの最新OSイメージ(2022.09.22)での動作を確認しました。
+    - Raspberry Pi OS bullseye 32bit (2022.09.22)
+    - Raspberry Pi OS bullseye 64bit (2022.09.22)
+    - Raspberry Pi OS buster (2022.09.22)
+
 ### 2021.3.31
 - ドキュメント更新のお知らせ
   - Raspberry Piの最新OSイメージでも動作するようになりました。
@@ -10,24 +17,23 @@
   - Raspberry Pi3の最新OSイメージでも動作するようになりました。それに伴い、環境構築手順の見直しと図表を交えたレイアウトに変更しました
   - codamaで利用可能な更新/参照系パラメータを一般公開しました
 
-~~Raspberry Pi 4ではcodamaは動作しません。ご迷惑をおかけし申し訳ありません。こちら現在対応中です~~
+- ~~Raspberry Pi 4ではcodamaは動作しません。ご迷惑をおかけし申し訳ありません。こちら現在対応中です~~
 
 ### 2019.7.4
 
 - 最新OSイメージ及びkernel対応状況について
 - ~~現在codamaは最新kernelに未対応となっております。~~ 
 ~~そのため、 **以下のコマンドについては** ドキュメント(本サイト)に記載されていても **実施しない** でください。~~ 
-```
-apt-get update
-apt-get upgrade
-apt-get install --reinstall raspberrypi-bootloader raspberrypi-kernel
-```
-~~また、OSイメージは最新 Raspbian Buster ではなく旧世代の **Raspbian Stretch** をお使いください。~~ 
+  ```
+  apt-get update
+  apt-get upgrade
+  apt-get install --reinstall raspberrypi-bootloader raspberrypi-kernel
+  ```
+- ~~また、OSイメージは最新 Raspbian Buster ではなく旧世代の **Raspbian Stretch** をお使いください。~~ 
 ~~http://downloads.raspberrypi.org/raspbian/images/raspbian-2019-04-09/~~ 
-***
 
-最新版への対応目処は追ってご連絡致します。<br/>
-また **Raspberry Pi 4** については確認中です。
+- 最新版への対応目処は追ってご連絡致します。
+- また **Raspberry Pi 4** については確認中です。
 
 ### 2019.5.28
 - ドキュメント更新のお知らせ

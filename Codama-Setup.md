@@ -55,15 +55,27 @@ $ cd codama
 $ git clone https://github.com/YUKAI/codama-doc-r0.git
 ```
 
+* アップデート可能なパッケージのリストを更新します。
+```
+$ sudo apt update
+```
+
 * 2019-06-20-raspbian-buster 以降のイメージを利用している場合、ユーティリティに必要なライブラリを追加します。
 ```
-$ sudo apt-get -y install libncurses5
+$ sudo apt install -y libncurses5
 ```
 
 * 基本動作確認のためのツールをダウンロードします。
 
 ```
-$ sudo apt-get -y install audacity
+$ sudo apt install -y audacity
+```
+
+* raspiカーネルを更新し、その後にraspiを再起動してください。(raspiカーネルの更新がなかった場合は、再起動しなくて大丈夫です)
+
+```
+$ sudo apt install -y raspberrypi-kernel
+$ sudo reboot
 ```
 
 ### Raspberry Piの I2S/I2Cの設定
