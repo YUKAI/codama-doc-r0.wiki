@@ -1,0 +1,1 @@
+# Google CloudのText-to-Speechを使って返答内容を音声合成する
