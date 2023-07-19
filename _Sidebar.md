@@ -5,34 +5,26 @@
 * [障害報告](Information#障害報告)
 * [今後の更新予定](Information#今後の更新予定)
 
-### FAQ
-* [FAQ](FAQ)
 
-### codamaの設定方法
 
-* [Raspberry Piを設定する](Raspberry-Pi-Setup)
-* [codamaをRaspberry Piに取り付け、設定する](Codama-Setup)
+### チュートリアル
+1. [codamaをRaspberry Piに取り付けて設定する](Codama-Setup.md)
+2. [codamaを使って録音・再生を行う](record-play.md)
+3. [ウェイクアップ・ワードを作成する](porcupine-wakeup-word.md)
+4. [録音した音声をテキストに変換する](whisper-api.md)
 
-### ウェイク・アップ・ワード作成ツール
-* [ウェイク・アップ・ワードの作成、動作確認をする](regist-wake-up-word)
+### 応用例
+- [オリジナルのスマートスピーカーを作ってみよう](smart-speaker.md)
 
-   * [PCとUSB接続した外部マイクとして使用して録音する場合](WakeUpWord-With-Codama-PC)
-
-   * [Raspberry PiとI2S接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi)
-
-   * [Raspberry PiとUSB接続したマイクとして使用して録音する場合](WakeUpWord-With-RaspberryPi-via-USB)
-
-### ドコモAIエージェントAPIを利用したサンプルプログラムの実行
-
-* [ドコモAIエージェントAPIを利用したサンプルプログラムの実行](https://github.com/YUKAI/codama-doc-r0/tree/master/sebastien)
-
-### codamaのパラメータ調整や他の機能
+### codamaの設定をカスタマイズしてみよう
 
 * [codamaのパラメータ一覧](Codama-Parameters)
 * [パラメータの調整方法](Codama-How-to-Change-Parameters)
+
+### その他
 * [codamaをPCからUSBデバイスとして認識して開発を行う準備](codama-use-PC)
 
-### codamaを使ってものづくりを楽しむ
+### 作例
 * [codamaで遊んでみた](https://qiita.com/dolphin5430/items/3213dd91d26d29aa4c0a)
 
 * [Codamaを用いた対話できるロボットの作成](https://qiita.com/mozzz1100/items/2afdf01f89cdb8d99bcc)
@@ -40,3 +32,6 @@
 * [音声認識デバイスを使って声に反応するラジコンを作ってみた](https://qiita.com/KousukeAraki/items/63347ece41a7999916ac)
 
 * [codamaを使って俺専用 googleアシスタントデバイスを作ってみた](https://qiita.com/norippy_i/items/9fbcd254d3fba6081b1e)
+
+### FAQ
+* [FAQ](FAQ)
