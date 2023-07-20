@@ -14,11 +14,12 @@ codamaとマイク基板を付属のケーブルで次の写真のように接�
 
 #### 3. codamaをRaspberry Piに取り付ける
 写真のように、Raspberry Piのピンヘッダーがcodamaのボードで完全に見えなくなるように取り付けてください。
+`3dmodel`ディレクトリにcodamaのケースのstlファイルがあるので、3Dプリンタで印刷して使ってください。
 
 ![connecting2](https://user-images.githubusercontent.com/1875915/50277886-f987ca00-0488-11e9-9060-4dc2bf22de9f.jpg)
 
 **注意**
-Raspberry Piとcodamaを40ピンのコネクタでのみの接続でも問題はありませんが、グラグラします。Raspberry piとcodamaが接触すると、最悪の場合壊れる恐れがあるので、Raspberrypi用のスペーサーの取り付けをお勧めします。
+Raspberry Piとcodamaを40ピンのコネクタでのみの接続でも問題はありませんが、グラグラします。Raspberry Piとcodamaが接触すると、最悪の場合壊れる恐れがあるので、Raspberry Pi用のスペーサーの取り付けをお勧めします。
 
 ![IMG_1003](https://user-images.githubusercontent.com/14104069/57359617-0ea09380-71b3-11e9-9538-fdfdf87083e4.jpeg)
 
@@ -108,4 +109,4 @@ $ arecord -l
 ```
 このようにデバイスが見つかればOKです。codamaの認識ができていることを示しています。
 
-これでcodamaの取り付けが終わったので、[codamaを使って録音・再生を行う](record-play.md)に進みましょう。
+これでcodamaの取り付けが終わったので、[codamaを使って録音・再生を行う](RecordPlay.md)に進みましょう。

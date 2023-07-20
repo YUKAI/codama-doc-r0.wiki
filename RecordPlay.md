@@ -4,8 +4,8 @@ codamaを使って録音・再生を行うプログラムを説明します。
 #### 1. パッケージのインストール
 まずは必要なパッケージをインストールしましょう。
 ```
-pip install sounddevice
-pip install scipy
+$ pip install sounddevice
+$ pip install scipy
 ```
 
 #### 2. プログラムの作成
@@ -15,7 +15,7 @@ pip install scipy
 2. wavファイルに保存する。
 3. 録音データを再生する。
 
-以下のPythonプログラムをrecord_play.pyという名前で作成します。
+以下のPythonプログラムを`record_play.py`という名前で作成します。
 録音ファイルを保存するための`sound`ディレクトリも作成しておきましょう。
 
 ```python
@@ -46,11 +46,13 @@ sd.wait()
 ```
 
 #### 3. プログラムの実行
-record_play.pyを実行するとcodamaを使って5秒間録音した後、スピーカーから再生します。
+`record_play.py`を実行するとcodamaを使って5秒間録音した後、スピーカーから再生します。
 また、`sound/recorded.wav`に録音ファイルが保存されます。
 
 ```
-python record_play.py
+$ python record_play.py
 ```
 
-次は[ウェイクアップ・ワードを作成する](porcupine-wakeup-word.md)に進みましょう。
+これでcodamaを使って録音・再生ができるようになりました。
+
+次は[ウェイクアップ・ワードを作成する](Porcupine-WakeupWord.md)に進みましょう。

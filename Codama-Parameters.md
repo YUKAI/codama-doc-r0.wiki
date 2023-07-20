@@ -1,7 +1,7 @@
 # codama パラメータ一覧
 
 codamaで設定もしくは参照可能なパラメータは以下のとおりです。<br/>
-設定方法については [codamaのパラメータ値を参照・変更する](Codama-How-to-Change-Parameters) を参照してください。
+設定方法については [codamaのパラメータ値を参照・変更する](Codama-How-to-Change-Parameters.md) を参照してください。
 
 | パラメータ名            | 範囲 | 説明                                                                                                                                       |
 | ----------------- | :--------------: | ---------------------------------------------------------------------------------------------------------------------------------------- |
@@ -32,6 +32,6 @@ codamaで設定もしくは参照可能なパラメータは以下のとおり�
 | VERSION           | --              | VERSION番号の表示.<br/>(read-only)|
 | VOICEACTIVITY     | [0,1]           | 音声アクティビティ検出（閾値を超えた際に "1" 出力）.<br/>(read-only)<br/>0 = false (未検出) <br/>1 = true (検出)                                  |
 
-### BEAMWIDTH / BEAMANGLE パラメータ補足(イメージ図)
+### BEAMWIDTH / BEAMANGLE パラメータ補足（イメージ図）
 
-![BEAMWIDTH / BEAMANGLE パラメータ補足(イメージ図)](https://user-images.githubusercontent.com/1274659/53228550-e087d900-36c4-11e9-8d19-dc2f87328e35.png)
+![BEAMWIDTH / BEAMANGLE パラメータ補足（イメージ図）](https://user-images.githubusercontent.com/1274659/53228550-e087d900-36c4-11e9-8d19-dc2f87328e35.png)

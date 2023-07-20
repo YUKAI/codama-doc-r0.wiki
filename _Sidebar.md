@@ -18,20 +18,20 @@
 
 ### codamaの設定をカスタマイズしてみよう
 
-* [codamaのパラメータ一覧](Codama-Parameters)
-* [パラメータの調整方法](Codama-How-to-Change-Parameters)
+- [codamaのパラメータ一覧](Codama-Parameters.md)
+- [パラメータの調整方法](Codama-How-to-Change-Parameters.md)
 
 ### その他
-* [codamaをPCからUSBデバイスとして認識して開発を行う準備](codama-use-PC)
+- [codamaをPCからUSBデバイスとして認識して開発を行う準備](codama-use-PC)
 
 ### 作例
-* [codamaで遊んでみた](https://qiita.com/dolphin5430/items/3213dd91d26d29aa4c0a)
+- [codamaで遊んでみた](https://qiita.com/dolphin5430/items/3213dd91d26d29aa4c0a)
 
-* [Codamaを用いた対話できるロボットの作成](https://qiita.com/mozzz1100/items/2afdf01f89cdb8d99bcc)
+- [codamaを用いた対話できるロボットの作成](https://qiita.com/mozzz1100/items/2afdf01f89cdb8d99bcc)
 
-* [音声認識デバイスを使って声に反応するラジコンを作ってみた](https://qiita.com/KousukeAraki/items/63347ece41a7999916ac)
+- [音声認識デバイスを使って声に反応するラジコンを作ってみた](https://qiita.com/KousukeAraki/items/63347ece41a7999916ac)
 
-* [codamaを使って俺専用 googleアシスタントデバイスを作ってみた](https://qiita.com/norippy_i/items/9fbcd254d3fba6081b1e)
+- [codamaを使って俺専用 googleアシスタントデバイスを作ってみた](https://qiita.com/norippy_i/items/9fbcd254d3fba6081b1e)
 
 ### FAQ
-* [FAQ](FAQ)
+- [FAQ](FAQ.md)

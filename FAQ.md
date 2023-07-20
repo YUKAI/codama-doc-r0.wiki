@@ -23,12 +23,12 @@ $ sudo raspi-config
        Select <Finish>
 ```
 
-設定が終わりましたら、一度Raspberry Piの電源を落とし入れ直します。
+設定が終わったら、一度Raspberry Piの電源を落とします。
 ```
 $ sudo shutdown -h now
 ```
 
-再度、電源を入れ、起動したら以下でI2Cデバイス (/dev/i2c-1 or /dev/i2c-3) が存在する事を確認します。
+再度電源を入れ、起動したら以下でI2Cデバイス (/dev/i2c-1 or /dev/i2c-3) が存在する事を確認します。
 ```
 $ ls -al /dev/i2c-{1,3}
 ```
