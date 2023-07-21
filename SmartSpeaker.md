@@ -18,9 +18,9 @@ Google Cloud Platformのアカウントを作成できたら、音声合成す�
 #### 3. プログラムの作成
 オリジナルのスマートスピーカーを作るためのプログラム例は`codama-doc-r0/examples/smart_speaker`ディレクトリにあります。
 
-> - api.py：OpenAI、Google CloudのAPIを使うためのプログラム
-> - audio.py：録音や再生など、音声データを扱うためのプログラム
-> - main.py：スマートスピーカーを使うための全体のプログラム
+- api.py：OpenAI、Google CloudのAPIを使うためのプログラム
+- audio.py：録音や再生など、音声データを扱うためのプログラム
+- main.py：スマートスピーカーを使うための全体のプログラム
 
 `main.py`内の`CHAT_CHARACTER`でChatGPTのキャラクターを設定できるので、スマートスピーカーの個性を出すことができます。
 
