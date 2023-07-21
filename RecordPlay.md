@@ -55,4 +55,4 @@ $ python record_play.py
 
 これでcodamaを使って録音・再生ができるようになりました。
 
-次は[ウェイクアップ・ワードを作成する](Porcupine-WakeupWord.md)に進みましょう。
+次は[ウェイクアップ・ワードを作成する](Porcupine-WakeupWord)に進みましょう。
