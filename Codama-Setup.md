@@ -1,6 +1,6 @@
 # codamaをRaspberry Piに取り付けて設定する
 
-Raspberry Piのセットアップが終わってない場合は、[Raspberry Piをセットアップする](Raspberry-Pi-Setup.md)を見てください。
+Raspberry Piのセットアップが終わってない場合は、[Raspberry Piをセットアップする](Raspberry-Pi-Setup)を見てください。
 
 Raspberry Piのセットアップができたら、以下の手順でcodamaを取り付けて初期設定を行いましょう。
 
@@ -109,4 +109,4 @@ $ arecord -l
 ```
 このようにデバイスが見つかればOKです。codamaの認識ができていることを示しています。
 
-これでcodamaの取り付けが終わったので、[codamaを使って録音・再生を行う](RecordPlay.md)に進みましょう。
+これでcodamaの取り付けが終わったので、[codamaを使って録音・再生を行う](RecordPlay)に進みましょう。
