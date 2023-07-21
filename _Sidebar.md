@@ -8,18 +8,18 @@
 
 
 ### チュートリアル
-1. [codamaをRaspberry Piに取り付けて設定する](Codama-Setup.md)
-2. [codamaを使って録音・再生を行う](record-play.md)
-3. [ウェイクアップ・ワードを作成する](porcupine-wakeup-word.md)
-4. [録音した音声をテキストに変換する](whisper-api.md)
+1. [codamaをRaspberry Piに取り付けて設定する](Codama-Setup)
+2. [codamaを使って録音・再生を行う](record-play)
+3. [ウェイクアップ・ワードを作成する](porcupine-wakeup-word)
+4. [録音した音声をテキストに変換する](whisper-api)
 
 ### 応用例
-- [オリジナルのスマートスピーカーを作ってみよう](smart-speaker.md)
+- [オリジナルのスマートスピーカーを作ってみよう](smart-speaker)
 
 ### codamaの設定をカスタマイズしてみよう
 
-- [codamaのパラメータ一覧](Codama-Parameters.md)
-- [パラメータの調整方法](Codama-How-to-Change-Parameters.md)
+- [codamaのパラメータ一覧](Codama-Parameters)
+- [パラメータの調整方法](Codama-How-to-Change-Parameters)
 
 ### その他
 - [codamaをPCからUSBデバイスとして認識して開発を行う準備](codama-use-PC)
@@ -34,4 +34,4 @@
 - [codamaを使って俺専用 googleアシスタントデバイスを作ってみた](https://qiita.com/norippy_i/items/9fbcd254d3fba6081b1e)
 
 ### FAQ
-- [FAQ](FAQ.md)
+- [FAQ](FAQ)
