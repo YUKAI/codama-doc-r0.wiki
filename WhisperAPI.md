@@ -67,4 +67,4 @@ print(transcript.text)
 $ python speech2text.py
 ```
 
-これでcodamaの基本的な使い方を習得できたので、次は[オリジナルのスマートスピーカーを作ってみよう](SmartSpeaker.md)に進みましょう。
+これでcodamaの基本的な使い方を習得できたので、次は[オリジナルのスマートスピーカーを作ってみよう](SmartSpeaker)に進みましょう。
