@@ -4,7 +4,7 @@ Raspberry Piのセットアップが終わってない場合は、[Raspberry Pi�
 
 Raspberry Piのセットアップができたら、以下の手順でcodamaを取り付けて初期設定を行いましょう。
 
-####　1. Raspberry Piの電源を切る
+#### 1. Raspberry Piの電源を切る
 取り付けを始める前に、Raspberry Piの電源を切りましょう。
 
 #### 2. codamaとマイク基板を接続する
