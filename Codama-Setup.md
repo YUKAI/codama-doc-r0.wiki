@@ -37,7 +37,7 @@ codamaのスピーカー出力は**モノラル音声出力**です。
 
 イヤホンや外部アンプといったアンプを介さずに出力する場合は、3.5mmのフォーンプラグに接続してください。
 
-<img src="https://github.com/YUKAI/codama-doc-r0/assets/25678086/515f3872-509f-43a5-b18b-eb70a3b99e76" width="600">
+<img src="https://github.com/YUKAI/codama-doc-r0/assets/25678086/515f3872-509f-43a5-b18b-eb70a3b99e76" width="400">
 
 #### 5. codamaの初期設定
 
