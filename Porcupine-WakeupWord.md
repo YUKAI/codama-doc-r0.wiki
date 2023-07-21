@@ -1,5 +1,6 @@
 # ウェイクアップ・ワードを作成する
 ウェイクアップ・ワードとは「Alexa」や「Hey Siri」のように音声アシスタントを起動するためのフレーズです。
+
 picovoiceのporcupineというエンジンを使用すると、オリジナルのウェイクアップ・ワードを検知できるようになります。日本語にも対応しているので、自由にフレーズを指定することができます。
 今回は「こだま」をウェイクアップ・ワードに設定してみましょう。
 
@@ -8,7 +9,7 @@ picovoiceのporcupineというエンジンを使用すると、オリジナル�
 まずは[porcupineの公式サイト](https://picovoice.ai/platform/porcupine/)でアカウントを新規作成しましょう。
 アカウントを作成すると、アクセスキーを取得することができます。
 
-<span style="color: red;">codama-doc-r0/</span>examplesディレクトリ内に`.env`ファイルを新規作成し、以下のようにアクセスキーを記入しておきます。
+`codama-doc-r0/examples`ディレクトリ内に`.env`ファイルを新規作成し、以下のようにアクセスキーを記入しておきます。
 
 ```python
 ACCESS_KEY = "YOUR_ACCESS_KEY"
@@ -22,7 +23,7 @@ ACCESS_KEY = "YOUR_ACCESS_KEY"
 言語を日本語に設定し、好みのウェイクアップ・ワードを入力してブラウザ上で検知されることを確認します。
 動作を確認できたら、プラットフォームをRaspberry Piに設定してダウンロードします。
 
-ダウンロードした設定ファイル（.ppn）をexamplesディレクトリ内に移動させてください。
+ダウンロードした設定ファイル（.ppn）を`codama-doc-r0/examples`ディレクトリ内に移動させてください。
 
 ※日本語を使う場合は、日本語用のモデルファイル（.pv）が必要ですが、このリポジトリにはデフォルトで入れています。
 
@@ -33,7 +34,7 @@ $ pip install pvporcupine
 ```
 
 #### 4. プログラムを作成
-以下のpythonプログラムをexamplesディレクトリ内に`wakeup_word.py`という名前で保存します。
+以下のpythonプログラムを`codama-doc-r0/examples`ディレクトリ内に`wakeup_word.py`という名前で保存します。
 
 ```python
 import pvporcupine

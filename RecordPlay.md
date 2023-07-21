@@ -15,8 +15,8 @@ $ pip install scipy
 2. wavファイルに保存する。
 3. 録音データを再生する。
 
-以下のPythonプログラムを`record_play.py`という名前で作成します。
-録音ファイルを保存するための`sound`ディレクトリも作成しておきましょう。
+以下のPythonプログラムを`codama-doc-r0/examples`ディレクトリ内に`record_play.py`という名前で作成します。
+録音ファイルを保存するために`codama-doc-r0/examples/sound`ディレクトリも作成しておきましょう。
 
 ```python
 # 録音して再生する
@@ -47,7 +47,7 @@ sd.wait()
 
 #### 3. プログラムの実行
 `record_play.py`を実行するとcodamaを使って5秒間録音した後、スピーカーから再生します。
-また、`sound/recorded.wav`に録音ファイルが保存されます。
+また、`codama-doc-r0/examples/sound/recorded.wav`に録音ファイルが保存されます。
 
 ```
 $ python record_play.py

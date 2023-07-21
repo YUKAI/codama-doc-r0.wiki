@@ -16,14 +16,14 @@ APIを使用するために、まずはOpenAI Platformの[公式Webサイト](ht
 「API keys」の画面で「+Create new secret key」をクリックし、表示されているAPIキーをコピーします。
 
 プログラムを実行するときにこのAPIキーが必要になるので、
-`examples/.env`ファイルにコピーしたAPIキーを記入しておきます。
+`codama-doc-r0/examples/.env`ファイルにコピーしたAPIキーを記入しておきます。
 
 ```python
 OPEN_AI_API_KEY = "YOUR_OPEN_AI_API_KEY"
 ```
 
 #### 3. プログラムの作成
-以下のpythonプログラムをexamplesディレクトリ内に`speech2text.py`という名前で保存します。
+以下のpythonプログラムを`codama-doc-r0/examples`ディレクトリ内に`speech2text.py`という名前で保存します。
 
 ```python
 import openai
