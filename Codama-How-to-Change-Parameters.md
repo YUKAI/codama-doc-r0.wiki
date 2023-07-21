@@ -27,7 +27,7 @@ PCとUSB経由で使用する場合は設定が必要になります。[codama�
 
 パラメータ値を参照する場合、コマンドに *<パラメータ名>* を与えます。
 
-#### 音源方向（DOAANGLE）を調べてみよう
+### 音源方向（DOAANGLE）を調べてみよう
 **codamaをI2C経由で接続した場合**
 ```
 $ codama_i2c DOAANGLE
@@ -49,7 +49,7 @@ DOAANGLE:116
 
 パラメータ値を変更する場合、コマンドに *<パラメータ名>* *<値>* を与えます。
 
-#### エコーキャンセリング（ECHOONOFF）をオフにしてみよう
+### エコーキャンセリング（ECHOONOFF）をオフにしてみよう
 **codamaをI2C経由で接続した場合**
 ```
 $ codama_i2c ECHOONOFF 1
@@ -91,7 +91,7 @@ $ python codama_usb.py -p
 
 `--help(もしくは-p)` でコマンドの簡単な使い方が出力されます。
 
-#### 出力例
+### 出力例
 **codamaをI2C経由で接続した場合**
 ```
 $ codama_i2c -h 
@@ -121,7 +121,7 @@ Usage: python codama_usb.py -h
 ```
 
 ## 5. 設定をカスタマイズする
-#### ノイズ圧縮機能を強めに設定してみよう
+### ノイズ圧縮機能を強めに設定してみよう
 ```
 $ codama_i2c GAMMA_NS 2.5 # コマンドはcodamaの接続方法によって読み替えてください
 $ codama_i2c GAMMA_NN 2.5
@@ -129,7 +129,7 @@ $ codama_i2c MIN_NS 0.1
 $ codama_i2c MIN_NN 0.1
 ```
 
-#### マイクゲインの設定をしてみよう
+### マイクゲインの設定をしてみよう
 初期状態ではAutomatic Gain Control(AGC)はOFFになっています。
 
 以下のコマンドを実行し、AGCが20になるように設定します。
