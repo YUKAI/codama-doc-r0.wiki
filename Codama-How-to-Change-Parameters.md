@@ -67,7 +67,7 @@ $ python codama_usb.py ECHOONOFF 1
 ECHOONOFF:1
 ```
 
-## 3. パラメータ一覧を表示する
+## 3. パラメータの一覧を表示する
 
 次のコマンドでパラメータの一覧を表示することができます。
 
@@ -85,7 +85,7 @@ $ cd ~/codama/codama-doc-r0/utils
 $ python codama_usb.py -p
 ```
 
-詳細は[codamaパラメータ一覧](Codama-Parameters.md)を参照してください。
+詳細は[codamaのパラメータ一覧](Codama-Parameters.md)を参照してください。
 
 ## 4. ヘルプを表示する
 
