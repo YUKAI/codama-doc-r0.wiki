@@ -18,6 +18,9 @@ codamaとマイク基板を付属のケーブルで次の写真のように接�
 
 ![connecting2](https://user-images.githubusercontent.com/1875915/50277886-f987ca00-0488-11e9-9060-4dc2bf22de9f.jpg)
 
+<img src="https://github.com/YUKAI/codama-doc-r0/assets/25678086/058986c3-fdf9-467b-a85a-e1fb27f3933f" width="600">
+
+
 **注意**
 Raspberry Piとcodamaを40ピンのコネクタでのみの接続でも問題はありませんが、グラグラします。Raspberry Piとcodamaが接触すると、最悪の場合壊れる恐れがあるので、Raspberry Pi用のスペーサーの取り付けをお勧めします。
 
@@ -34,7 +37,7 @@ codamaのスピーカー出力は**モノラル音声出力**です。
 
 イヤホンや外部アンプといったアンプを介さずに出力する場合は、3.5mmのフォーンプラグに接続してください。
 
-![IMG_1005](https://user-images.githubusercontent.com/14104069/57362872-af468180-71ba-11e9-8a3e-695eca4e4220.jpeg)
+<img src="https://github.com/YUKAI/codama-doc-r0/assets/25678086/515f3872-509f-43a5-b18b-eb70a3b99e76" width="600">
 
 #### 5. codamaの初期設定
 
