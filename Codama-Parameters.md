@@ -21,7 +21,7 @@ codamaで設定もしくは参照可能なパラメータは以下のとおり�
 | GAMMA_NN          | [0.0 .. 3.0]    | 非定常ノイズ　オーバー・サブトラクション・ファクター.<br/>(read-write)<br/>(ノイズ抑圧機能：　強 (3.0) ―― 弱(0.0))<br/>(default: 1.1)                                       |
 | GAMMA_NS          | [0.0 .. 3.0]    | 定常ノイズ　オーバー・サブトラクション・ファクター.<br/>(read-write)<br/>(ノイズ抑圧機能：　強 (3.0) ―― 弱(0.0))<br/>(default: 1.0)                                           |
 | HPFONOFF          | [0..3]          | マイク入力ハイ・パス・フィルター設定.<br/>(read-write)<br/>0 = OFF<br/>1 = ON --  70 Hz cut-off (default)<br/>2 = ON -- 125 Hz cut-off<br/>3 = ON -- 180 Hz cut-off |
-| KEYWORDDETECT     | [0,1]           | キーワード検出状態.<br/>(read-only)<br/>0 = 未検出<br/>1 = 検出                                              |
+| ~~KEYWORDDETECT~~     | ~~[0,1]~~           | ~~キーワード検出状態.~~<br/>~~(read-only)~~<br/>0 = 未検出<br/>~~1 = 検出~~                                              |
 | MIC_ATTEN         | [-100 .. 0]     | AEC Turningで使用:  MIC音量減衰.<br/>(read-write)<br/>(default: 0 dB)                                     |
 | MIN_NN            | [0.0 .. 1.0]    | 非定常ノイズ抑圧機能ゲイン・フロア.<br/>(read-write)<br/>[−∞ .. 0] dB を変換<br/>(default: −10 dB ≈ 20log10(0.3))                              |
 | MIN_NS            | [0.0 .. 1.0]    | 定常ノイズ抑圧機能ゲイン・フロア.<br/>(read-write)<br/>[−∞ .. 0] dB を変換<br/>(default: −16 dB ≈ 20log10(0.15))                                 |
