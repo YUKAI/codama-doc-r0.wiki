@@ -9,12 +9,12 @@
 
 ### チュートリアル
 1. [codamaをRaspberry Piに取り付けて設定する](Codama-Setup)
-2. [codamaを使って録音・再生を行う](record-play)
-3. [ウェイクアップ・ワードを作成する](porcupine-wakeup-word)
-4. [録音した音声をテキストに変換する](whisper-api)
+2. [codamaを使って録音・再生を行う](RecordPlay)
+3. [ウェイクアップ・ワードを作成する](Porcupine-WakeupWord)
+4. [録音した音声をテキストに変換する](WhisperAPI)
 
 ### 応用例
-- [オリジナルのスマートスピーカーを作ってみよう](smart-speaker)
+- [オリジナルのスマートスピーカーを作ってみよう](SmartSpeaker)
 
 ### codamaの設定をカスタマイズしてみよう
 
