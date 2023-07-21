@@ -44,3 +44,5 @@ CHAT_CHARACTER = '''あなたは幼児向け英会話教室の教師です。
 ```
 $ python main.py
 ```
+
+![codama2](https://github.com/YUKAI/codama-doc-r0/assets/25678086/3f2e3896-6e5d-449c-9f87-b40c41d13edb)
