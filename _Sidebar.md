@@ -18,8 +18,8 @@
 
 ### codamaの設定をカスタマイズしてみよう
 
+- [パラメータのパラメータを変更する](Codama-How-to-Change-Parameters)
 - [codamaのパラメータ一覧](Codama-Parameters)
-- [パラメータの調整方法](Codama-How-to-Change-Parameters)
 
 ### その他
 - [codamaをPCからUSBデバイスとして認識して開発を行う準備](codama-use-PC)
