@@ -33,21 +33,21 @@ Raspberry PiやPCにcodamaを接続することで、音声対話システムの
 このチュートリアルではcodamaの基本的な使い方を紹介します。
 まずは、Raspberry Piへ取り付けて、codamaを使った録音・再生ができることを確認しましょう。次に、市販のスマートスピーカーのように、特定のフレーズで話しかけると反応するウェイクアップ・ワードを作成します。最後は、音声で様々な操作ができるように、録音した音声をテキストに変換しましょう。
 
-1. [codamaをRaspberry Piに取り付けて設定する](Codama-Setup.md)
-2. [codamaを使って録音・再生を行う](RecordPlay.md)
-3. [ウェイクアップ・ワードを作成する](Porcupine-WakeupWord.md)
-4. [録音した音声をテキストに変換する](WhisperAPI.md)
+1. [codamaをRaspberry Piに取り付けて設定する](Codama-Setup)
+2. [codamaを使って録音・再生を行う](RecordPlay)
+3. [ウェイクアップ・ワードを作成する](Porcupine-WakeupWord)
+4. [録音した音声をテキストに変換する](WhisperAPI)
 
 ### 応用例
 codamaの基本的な使い方を学んだ後は、応用例としてオリジナルのスマートスピーカーを作ってみましょう。今回は、話しかけると英語で返答するスマートスピーカーを制作します。
 具体的には、オリジナルのウェイクアップ・ワードを作成し、話しかけた内容をテキストに変換、ChatGPT APIを使って返答内容を生成、Google Cloudを使って音声合成し、スピーカーで再生します。
 
-- [オリジナルのスマートスピーカーを作ってみよう](SmartSpeaker.md)
+- [オリジナルのスマートスピーカーを作ってみよう](SmartSpeaker)
 
 ## codamaの設定をカスタマイズしてみよう
 codamaのパラメータを調整することで設定をカスタマイズすることができます。例えば、音源方向を取得したり、エコーキャンセリングをオフにしたりすることができます。
-- [codamaのパラメータを変更する](Codama-How-to-Change-Parameters.md)
-- [codamaのパラメータ一覧](Codama-Parameters.md)
+- [codamaのパラメータを変更する](Codama-How-to-Change-Parameters)
+- [codamaのパラメータ一覧](Codama-Parameters)
 
 ## 作例
 他にも様々な作例があるので参考にしてみてください。
