@@ -20,13 +20,15 @@ codamaの主な機能は以下の4つです。
 
 Raspberry PiやPCにcodamaを接続することで、音声対話システムの開発が可能になります。さらに、センサーと組み合わせたり、モーターやLEDなどの出力装置と組み合わせたりすることで、市販品とは違ったオリジナルのスマートスピーカーを作ることができます。
 
-**Raspberry Piとの接続**
+#### Raspberry Piとの接続
 
-![image](https://user-images.githubusercontent.com/14104069/59239753-93148500-8c3d-11e9-8d90-2fad9909ea22.png)
+<img src="https://github.com/YUKAI/codama-doc-r0/assets/25678086/2f2a17e3-793f-43e7-addf-1e71e6cf13a2" width="700">
 
-**PCとの接続**
 
-![image](https://user-images.githubusercontent.com/14104069/59240689-d2dc6c00-8c3f-11e9-8d4d-658b338e6290.png)
+#### PCとの接続
+
+<img src="https://github.com/YUKAI/codama-doc-r0/assets/25678086/148a6094-05d2-43a0-8872-985097bc9029" width="700">
+
 
 ## codamaを使ってみよう
 ### チュートリアル
