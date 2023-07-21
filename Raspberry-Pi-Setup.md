@@ -29,5 +29,5 @@
 
 なお、有線LANを利用する場合は、Ethernetケーブルを差し込んでください。
 
-Raspberry Piのセットアップが終了したら、一旦シャットダウンし、[codamaをRaspberry Piに取り付けて設定する](Codama-Setup.md)に進んで下さい。
+Raspberry Piのセットアップが終了したら、一旦シャットダウンし、[codamaをRaspberry Piに取り付けて設定する](Codama-Setup)に進んで下さい。
 
