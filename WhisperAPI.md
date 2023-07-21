@@ -6,7 +6,7 @@
 日本語の文字起こしの精度は、「単語誤り率」の順位で6位の「5.3％」となっており、他の言語に比べても高い精度で文字起こしが可能と発表されています。（引用：[Whisper Github](https://github.com/openai/whisper)）
 
 #### 1. OpenAI Platformのアカウントを作成
-APIを使用するために、まずはOpenAI Platformの[公式Webサイト](https://platform.openai.com/signup)でアカウントを新規作成します。
+APIを使用するために、まずはOpenAI Platformの[公式サイト](https://platform.openai.com/signup)でアカウントを新規作成します。
 
 アカウントの作成方法については、[こちらのページ](https://programming-zero.net/openai-api-key/)で画像付きで詳しく書かれているので、参考にしてください。
 
