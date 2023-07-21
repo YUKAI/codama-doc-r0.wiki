@@ -53,10 +53,8 @@ codamaのパラメータを調整することで設定をカスタマイズす�
 他にも様々な作例があるので参考にしてみてください。
 
 ※サービスの変更により、ウェイクアップ・ワード検知時にGPIO27ピンが自動的にHIGHにならない仕様になりました。
+
 - [codamaで遊んでみた](https://qiita.com/dolphin5430/items/3213dd91d26d29aa4c0a)
-
 - [codamaを用いた対話できるロボットの作成](https://qiita.com/mozzz1100/items/2afdf01f89cdb8d99bcc)
-
 - [音声認識デバイスを使って声に反応するラジコンを作ってみた](https://qiita.com/KousukeAraki/items/63347ece41a7999916ac)
-
 - [codamaを使って俺専用 googleアシスタントデバイスを作ってみた](https://qiita.com/norippy_i/items/9fbcd254d3fba6081b1e)
