@@ -35,11 +35,11 @@ CHAT_CHARACTER = '''あなたは幼児向け英会話教室の教師です。
 
 #### 4. プログラムの実行
 `codama-doc-r0/examples/smart_speaker/main.py`を実行すると次のような流れになります。
-1. 「こだま」と呼びかけると3秒間の録音開始
-2. 話しかけた内容がWhisper APIによってテキストに変換される
-3. 変換されたテキストをChatGPT APIに送信し、返答が生成される
-4. 返答内容をGoogle Cloud Text-toSpeech APIに送信し、音声合成されて音声データが返ってくる
-5. 音声データをスピーカーで再生する
+1. 「こだま」と呼びかけると起動
+2. 3秒間の録音開始
+3. 話しかけた内容がWhisper APIによってテキストに変換される
+4. 変換されたテキストをChatGPT APIに送信し、返答が生成される
+5. 返答内容をGoogle Cloud Text-toSpeech APIに送信し、音声合成されて音声データが返ってくる
 
 ```
 $ python main.py
