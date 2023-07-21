@@ -85,7 +85,7 @@ $ cd ~/codama/codama-doc-r0/utils
 $ python codama_usb.py -p
 ```
 
-詳細は[codamaのパラメータ一覧](Codama-Parameters.md)を参照してください。
+詳細は[codamaのパラメータ一覧](Codama-Parameters)を参照してください。
 
 ## 4. ヘルプを表示する
 
