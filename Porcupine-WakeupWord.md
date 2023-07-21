@@ -8,7 +8,7 @@ picovoiceのporcupineというエンジンを使用すると、オリジナル�
 まずは[porcupineの公式サイト](https://picovoice.ai/platform/porcupine/)でアカウントを新規作成しましょう。
 アカウントを作成すると、アクセスキーを取得することができます。
 
-examplesディレクトリ内に`.env`ファイルを新規作成し、以下のようにアクセスキーを記入しておきます。
+<span style="color: red;">codama-doc-r0/</span>examplesディレクトリ内に`.env`ファイルを新規作成し、以下のようにアクセスキーを記入しておきます。
 
 ```python
 ACCESS_KEY = "YOUR_ACCESS_KEY"

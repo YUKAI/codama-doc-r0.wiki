@@ -43,3 +43,5 @@ CHAT_CHARACTER = '''あなたは幼児向け英会話教室の教師です。
 ```
 $ python main.py
 ```
+
+<span style="color: red; ">ここらへんに全体図がほしい</span>
