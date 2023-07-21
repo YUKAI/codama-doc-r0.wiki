@@ -23,7 +23,7 @@ $ python codama_usb.py
 
 PCとUSB経由で使用する場合は設定が必要になります。[codamaをPCのアプリケーションで使う](codama-use-PC)に従って設定を完了してください。
 
-## パラメータ値を参照する
+## 1. パラメータ値を参照する
 
 パラメータ値を参照する場合、コマンドに *<パラメータ名>* を与えます。
 
@@ -45,7 +45,7 @@ $ python codama_usb.py DOAANGLE
 DOAANGLE:116
 ```
 
-## パラメータ値を変更する
+## 2. パラメータ値を変更する
 
 パラメータ値を変更する場合、コマンドに *<パラメータ名>* *<値>* を与えます。
 
@@ -67,7 +67,7 @@ $ python codama_usb.py ECHOONOFF 1
 ECHOONOFF:1
 ```
 
-## パラメータ一覧を表示する
+## 3. パラメータ一覧を表示する
 
 次のコマンドでパラメータの一覧を表示することができます。
 
@@ -87,7 +87,7 @@ $ python codama_usb.py -p
 
 詳細は[codamaパラメータ一覧](Codama-Parameters.md)を参照してください。
 
-## ヘルプを表示する
+## 4. ヘルプを表示する
 
 `--help(もしくは-p)` でコマンドの簡単な使い方が出力されます。
 
@@ -120,7 +120,7 @@ Usage: python codama_usb.py -h
         NAME VALUE  set the parameter with the NAME and the VALUE
 ```
 
-## 設定をカスタマイズする
+## 5. 設定をカスタマイズする
 #### ノイズ圧縮機能を強めに設定してみよう
 ```
 $ codama_i2c GAMMA_NS 2.5 # コマンドはcodamaの接続方法によって読み替えてください
