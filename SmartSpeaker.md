@@ -39,7 +39,7 @@ CHAT_CHARACTER = '''あなたは幼児向け英会話教室の教師です。
 2. 3秒間の録音開始
 3. 話しかけた内容がWhisper APIによってテキストに変換される
 4. 変換されたテキストをChatGPT APIに送信し、返答が生成される
-5. 返答内容をGoogle Cloud Text-toSpeech APIに送信し、音声合成されて音声データが返ってくる
+5. 返答内容をGoogle Cloud Text-to-Speech APIに送信し、音声合成されて音声データが返ってくる
 
 ```
 $ python main.py
